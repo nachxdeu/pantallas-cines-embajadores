@@ -8,151 +8,135 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <!--
-  PANTALLA DE SESIONES · 1920×1080 (16:9). Se escala sola a cualquier pantalla.
+  PANTALLA DE SESIONES DE HOY · VERTICAL 1080×1920 (9:16). Se escala sola a cualquier pantalla.
 
   Parámetros en la URL:
     ?cine=glorieta   → solo Embajadores Glorieta (Salas 1-3)
     ?cine=rio        → solo Embajadores Río (Salas 4-6)
-    (sin parámetro)  → los dos cines
-    &hora=18:00      → simula la hora (para probar cómo se ven las sesiones pasadas)
+    (sin parámetro)  → los dos cines, uno encima del otro
+    &fecha=AAAA-MM-DD y &hora=HH:MM → simulan el día y la hora (para probar)
 
-  Los datos están en cartelera.js. Se regeneran cada día con actualizar_cartelera.py.
+  Los datos vienen de cartelera.js (lo genera actualizar_cartelera.py).
+  Si no caben todas las películas, van pasando por páginas.
 -->
 <style>
   :root{
-    --bg:#0b0b0d;
-    --panel:#151518;
-    --line:#26262b;
-    --ink:#f4f1ea;
-    --muted:#9a968e;
-    --accent:#e8b44a;      /* dorado de marquesina */
-    --accent-ink:#1a1306;
-    --vose:#6fb3ff;
-    --past:#4a4a50;
+    --bg:#0b0b0d; --panel:#151518; --line:#26262b;
+    --ink:#f4f1ea; --muted:#9a968e; --accent:#e8b44a; --accent-ink:#1a1306; --vose:#6fb3ff;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html,body{width:100%;height:100%;background:#000;overflow:hidden}
   body{font-family:Inter,system-ui,sans-serif;color:var(--ink)}
 
   #stage{
-    width:1920px;height:1080px;position:absolute;left:50%;top:50%;
-    background:
-      radial-gradient(1200px 500px at 50% -120px, rgba(232,180,74,.10), transparent 70%),
-      var(--bg);
+    width:1080px;height:1920px;position:absolute;left:50%;top:50%;
     transform-origin:center center;transform:translate(-50%,-50%);
-    display:flex;flex-direction:column;
-    padding:44px 64px 36px;
+    background:radial-gradient(900px 600px at 50% -200px, rgba(232,180,74,.12), transparent 70%), var(--bg);
+    display:flex;flex-direction:column;padding:60px 56px 44px;
   }
 
   /* ---------- Cabecera ---------- */
-  header{
-    display:flex;align-items:flex-end;justify-content:space-between;
-    padding-bottom:26px;border-bottom:2px solid var(--line);
-  }
-  .brand{display:flex;flex-direction:column;gap:6px}
-  .brand .kicker{
-    font:600 22px/1 Inter,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--accent);
-  }
-  .brand h1{
-    font:600 84px/0.95 Oswald,"Arial Narrow",sans-serif;letter-spacing:.01em;text-transform:uppercase;
-  }
-  .brand h1 span{color:var(--muted);font-weight:400}
-  .when{text-align:right;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
-  .when .clock{font:500 92px/0.9 Oswald,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.02em}
-  .when .date{font:500 26px/1 Inter,sans-serif;color:var(--muted)}
+  header{padding-bottom:28px;border-bottom:2px solid var(--line)}
+  .top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}
+  .kicker{font:600 24px/1 Inter,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--accent)}
+  .date{font:500 26px/1 Inter,sans-serif;color:var(--muted)}
+  .bottom{display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
+  h1{font:600 86px/0.95 Oswald,"Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.01em}
+  h1 span{display:block;color:var(--muted);font-weight:400}
+  .clock{font:500 104px/0.85 Oswald,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.02em}
 
-  main{flex:1;min-height:0;padding-top:30px;display:flex;gap:56px}
+  main{flex:1;min-height:0;padding-top:30px;display:flex;flex-direction:column;gap:36px}
 
-  /* ---------- Columna de cine ---------- */
-  .venue{flex:1;min-width:0;display:flex;flex-direction:column}
-  .venue-head{
-    display:flex;align-items:baseline;justify-content:space-between;
-    margin-bottom:18px;
-  }
-  .venue-head h2{font:600 38px/1 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.04em}
-  .venue-head p{font:500 20px/1 Inter,sans-serif;color:var(--muted)}
-  .list{flex:1;min-height:0;display:grid;gap:12px}
+  /* ---------- Cine ---------- */
+  .venue{flex:1;min-height:0;display:flex;flex-direction:column}
+  .venue-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:16px}
+  .venue-head h2{font:600 42px/1 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.04em}
+  .venue-head p{font:500 21px/1 Inter,sans-serif;color:var(--muted)}
+  .list{flex:1;min-height:0;display:grid;gap:14px;align-content:start}
 
+  /* ---------- Película ---------- */
   .film{
-    display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:100%;align-items:center;gap:22px;
-    background:var(--panel);border-radius:14px;padding:0 18px 0 0;min-height:0;overflow:hidden;
-    transition:opacity .4s;
+    display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:100%;gap:26px;align-items:center;
+    background:var(--panel);border-radius:16px;overflow:hidden;min-height:0;padding-right:22px;
   }
-  .film img{height:100%;width:auto;align-self:stretch;aspect-ratio:7/10;object-fit:cover;display:block;background:#222;
-    border-radius:14px 0 0 14px;box-shadow:6px 0 18px rgba(0,0,0,.35)}
-  .film .meta{min-width:0;display:flex;flex-direction:column;gap:9px}
+  .film img{
+    height:100%;width:auto;aspect-ratio:7/10;object-fit:cover;display:block;background:#222;
+    border-radius:16px 0 0 16px;box-shadow:6px 0 18px rgba(0,0,0,.35);
+  }
+  .meta{min-width:0;display:flex;flex-direction:column;gap:14px;justify-content:center}
   .film h3{
-    font:600 36px/1.02 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.01em;
-    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+    font:600 46px/1.02 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.01em;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
   }
-  .tags{display:flex;gap:10px;align-items:center;font:600 17px/1 Inter,sans-serif;color:var(--muted)}
+  .tags{display:flex;gap:10px;align-items:center;font:600 19px/1 Inter,sans-serif;color:var(--muted)}
   .tag{padding:6px 10px;border-radius:6px;border:1.5px solid var(--line);letter-spacing:.04em}
   .tag.vose{color:var(--vose);border-color:rgba(111,179,255,.45)}
-  .tag.age{color:var(--ink);background:#2a2a30;border-color:transparent;min-width:44px;text-align:center}
+  .tag.age{color:var(--ink);background:#2a2a30;border-color:transparent;min-width:46px;text-align:center}
 
-  .times{display:flex;gap:12px;justify-content:flex-end;align-self:stretch;padding:4px 0}
+  .times{display:flex;flex-wrap:nowrap;gap:12px}
   .t{
-    display:flex;flex-direction:column;align-items:center;justify-content:center;
-    min-width:132px;padding:4px 14px;align-self:stretch;max-height:120px;margin:auto 0;border-radius:10px;border:2px solid var(--line);
-    background:#1c1c20;
+    display:flex;align-items:baseline;gap:10px;
+    padding:9px 16px 10px;border-radius:10px;border:2px solid var(--line);background:#1c1c20;
   }
-  .t b{font:600 46px/1 Oswald,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:.01em}
-  .t small{font:600 15px/1 Inter,sans-serif;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;margin-top:6px}
+  .t b{font:600 44px/1 Oswald,sans-serif;font-variant-numeric:tabular-nums}
+  .t small{font:600 16px/1 Inter,sans-serif;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
   .t.next{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
   .t.next small{color:rgba(26,19,6,.75)}
   .t.past{opacity:.28}
   .t.past b{text-decoration:line-through;text-decoration-thickness:3px}
-  .film.done{opacity:.35}
 
-  /* Modo un solo cine: tarjetas más grandes */
-  .single .film h3{font-size:44px}
-  .single .t{min-width:150px}
-  .single .t b{font-size:54px}
+  /* Dos cines a la vez: filas más bajas */
+  .dos .film{gap:22px}
+  .dos .film h3{font-size:38px;-webkit-line-clamp:1;white-space:nowrap;text-overflow:ellipsis;display:block}
+  .dos .meta{gap:10px}
+  .dos .tags{font-size:16px}
+  .dos .t{padding:5px 12px 6px;gap:8px}
+  .dos .t b{font-size:34px}
+  .dos .t small{font-size:13px}
 
-  /* Muchas filas: hora y sala en una sola línea */
-  .compact .t{flex-direction:row;gap:8px;min-width:0;padding:0 12px}
-  .compact .times{gap:8px}
-  .compact .t b{font-size:40px}
-  .compact .t small{margin-top:4px;font-size:14px;letter-spacing:.06em}
-  .compact .film h3{font-size:32px}
-  main:not(.single):not(.compact) .times.muchas{display:grid;grid-template-columns:repeat(2,auto);gap:8px;align-content:center;align-self:center}
-  main:not(.single):not(.compact) .times.muchas .t{align-self:auto;padding:3px 12px;min-width:110px;border-width:1.5px}
-  main:not(.single):not(.compact) .times.muchas .t b{font-size:30px}
-  main:not(.single):not(.compact) .times.muchas .t small{margin-top:2px;font-size:12px}
-  /* 4 o más sesiones en una fila estrecha: dos filas de horas más pequeñas */
-  .compact .times.muchas{display:grid;grid-template-columns:repeat(2,auto);gap:4px 8px;padding:2px 0}
-  .compact .times.muchas .t{padding:0 10px;border-width:1.5px;border-radius:7px}
-  .compact .times.muchas .t b{font-size:27px}
-  .compact .times.muchas .t small{margin-top:2px;font-size:12px}
+  /* 4 o más sesiones: horas más pequeñas para que quepan en una línea */
+  .times.muchas{gap:8px}
+  .times.muchas .t{padding:7px 11px 8px;gap:7px}
+  .times.muchas .t b{font-size:36px}
+  .times.muchas .t small{font-size:13px;letter-spacing:.06em}
+  .dos .times.muchas .t{padding:5px 9px 6px}
+  .dos .times.muchas .t b{font-size:30px}
+  .dos .times.muchas .t small{font-size:12px}
 
   footer{
-    display:flex;justify-content:space-between;align-items:center;
-    padding-top:22px;font:500 19px/1 Inter,sans-serif;color:var(--muted);
+    display:flex;flex-direction:column;gap:14px;padding-top:24px;border-top:2px solid var(--line);margin-top:24px;
+    font:500 20px/1 Inter,sans-serif;color:var(--muted);
   }
+  footer .row{display:flex;justify-content:space-between;align-items:center}
   footer .legend{display:flex;gap:28px;align-items:center}
   footer .dot{display:inline-block;width:16px;height:16px;border-radius:4px;vertical-align:-2px;margin-right:8px}
-  .empty{color:var(--muted);font:500 30px/1.3 Inter,sans-serif;padding:40px 0}
+  .dots{display:flex;gap:8px}
+  .dots i{width:13px;height:13px;border-radius:50%;background:#33333a}
+  .dots i.on{background:var(--accent)}
+  .empty{color:var(--muted);font:500 32px/1.3 Inter,sans-serif;padding:30px 0}
 </style>
 </head>
 <body>
 <div id="stage">
   <header>
-    <div class="brand">
+    <div class="top">
       <div class="kicker">Cartelera de hoy</div>
-      <h1 id="title">Cines Embajadores</h1>
-    </div>
-    <div class="when">
-      <div class="clock" id="clock">--:--</div>
       <div class="date" id="date"></div>
+    </div>
+    <div class="bottom">
+      <h1 id="title">Cines Embajadores</h1>
+      <div class="clock" id="clock">--:--</div>
     </div>
   </header>
   <main id="main"></main>
   <footer>
-    <div class="legend">
-      <span><i class="dot" style="background:var(--accent)"></i>Próxima sesión</span>
-      <span><i class="dot" style="background:transparent;border:2px solid var(--vose)"></i>VOSE · Versión original subtitulada</span>
+    <div class="row">
+      <div class="legend">
+        <span><i class="dot" style="background:var(--accent)"></i>Próxima sesión</span>
+        <span><i class="dot" style="border:2px solid var(--vose)"></i>VOSE · Versión original subtitulada</span>
+      </div>
+      <div class="dots" id="dots"></div>
     </div>
-    <div id="paginas" style="color:var(--accent)"></div>
     <div>Entradas en taquilla y en cinesembajadores.es</div>
   </footer>
 </div>
@@ -161,72 +145,62 @@
 <script>document.write('<script src="cartelera.js?t=' + Date.now() + '"><\/script>');</script>
 <script>
 /* ===================== DATOS DEL DÍA =====================
-   cartelera.js (lo genera actualizar_cartelera.py) trae la semana entera;
-   aquí nos quedamos con las sesiones de hoy. ?fecha=AAAA-MM-DD para probar otro día. */
+   cartelera.js trae la semana entera; aquí nos quedamos con las sesiones de hoy. */
 const DATOS = window.CARTELERA || {};
-const hoyLocal = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`; };
-const FECHA = new URLSearchParams(location.search).get("fecha") || hoyLocal();
+const params = new URLSearchParams(location.search);
+const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const FECHA = params.get("fecha") || iso(new Date());
 const PELICULAS = (DATOS.peliculas || [])
   .map(p => ({...p, sesiones: p.sesiones.filter(s => (s.fecha || DATOS.fecha) === FECHA)}))
   .filter(p => p.sesiones.length);
 
 const CINES = {
-  glorieta: { nombre: "Embajadores Glorieta", dir: "Gta. Sta. Mª de la Cabeza, 5", sala: s => "Sala " + s.replace("Emb","") },
-  rio:      { nombre: "Embajadores Río",      dir: "C/ Ercilla, 53",               sala: s => "Sala " + s.replace("RIO ","") },
+  glorieta: { nombre: "Embajadores Glorieta", dir: "Gta. Sta. Mª de la Cabeza, 5" },
+  rio:      { nombre: "Embajadores Río",      dir: "C/ Ercilla, 53" },
 };
-
-
-/* ===================== LÓGICA ===================== */
-const params = new URLSearchParams(location.search);
 const soloCine = CINES[params.get("cine")] ? params.get("cine") : null;
 const horaSimulada = params.get("hora");
 
+const POR_PAGINA = soloCine ? 6 : 4;   // películas por cine y página; si hay más, van rotando
+const SEGUNDOS_PAGINA = 12;
+
+/* ===================== LÓGICA ===================== */
 const toMin = h => { const [a,b] = h.split(":").map(Number); return a*60 + b; };
-function ahoraMin(){
-  if (horaSimulada) return toMin(horaSimulada);
-  const d = new Date(); return d.getHours()*60 + d.getMinutes();
-}
+const ahoraMin = () => horaSimulada ? toMin(horaSimulada) : (d => d.getHours()*60 + d.getMinutes())(new Date());
 const edadTxt = e => e === "tp" ? "TP" : e ? e + "+" : "";
+const sala = s => "Sala " + (s.match(/\d+/) || [s])[0];
 
 function filmsDe(cine){
+  const now = ahoraMin();
   return PELICULAS
-    .map(p => ({...p, ses: p.sesiones.filter(s => s.cine === cine).sort((a,b)=>toMin(a.hora)-toMin(b.hora))}))
+    .map(p => ({...p, ses: p.sesiones.filter(s => s.cine === cine).sort((a,b) => toMin(a.hora) - toMin(b.hora))}))
     .filter(p => p.ses.length)
-    .filter(p => p.ses.some(s => toMin(s.hora) >= ahoraMin() - 15))
+    // una película desaparece 15 min después de empezar su última sesión
+    .filter(p => p.ses.some(s => toMin(s.hora) >= now - 15))
     .sort((a,b) => toMin(a.ses[0].hora) - toMin(b.ses[0].hora));
 }
 
-const POR_PAGINA = soloCine ? 10 : 6;   // películas por pantalla; si hay más, van rotando
-const SEGUNDOS_PAGINA = 12;
 let pagina = 0;
-
 function render(){
   const now = ahoraMin();
   const cines = soloCine ? [soloCine] : Object.keys(CINES);
   const main = document.getElementById("main");
-  const listas = Object.fromEntries(cines.map(c => [c, filmsDe(c)]));
-  // filas por página: se reparten por igual (11 películas en páginas de 10 → 6 + 5)
-  const tamPagina = n => n ? Math.ceil(n / Math.ceil(n / POR_PAGINA)) : 0;
-  const filas = Math.max(...cines.map(c => tamPagina(listas[c].length)));
-  const dosColumnas = soloCine && filas > 5;
-  main.className = soloCine ? (dosColumnas ? "" : "single") : (filas > 6 ? "compact" : "");
-  const corto = main.className === "compact";
+  main.className = soloCine ? "uno" : "dos";
   document.getElementById("title").innerHTML = soloCine
     ? CINES[soloCine].nombre.replace("Embajadores ", "Embajadores <span>") + "</span>"
-    : "Cines Embajadores";
+    : "Cines <span>Embajadores</span>";
 
-  let hayPaginas = false;
+  let maxPaginas = 1, pagActual = 0;
   main.innerHTML = cines.map(c => {
-    const todas = listas[c];
+    const todas = filmsDe(c);
     const paginas = Math.max(1, Math.ceil(todas.length / POR_PAGINA));
-    if (paginas > 1) hayPaginas = true;
     const pag = pagina % paginas;
-    // reparto equilibrado: 11 películas en 2 páginas → 6 + 5
-    const tam = Math.ceil(todas.length / paginas);
+    if (paginas > maxPaginas){ maxPaginas = paginas; pagActual = pag; }
+    const tam = Math.ceil(todas.length / paginas) || 1;   // reparto equilibrado entre páginas
     const fs = todas.slice(pag * tam, pag * tam + tam);
-    // la próxima sesión de este cine (la más cercana que aún no ha empezado)
-    const proximas = todas.flatMap(f => f.ses).filter(s => toMin(s.hora) >= now).map(s => toMin(s.hora));
+    const proximas = todas.flatMap(f => f.ses).map(s => toMin(s.hora)).filter(m => m >= now);
     const siguiente = proximas.length ? Math.min(...proximas) : null;
+
     const rows = fs.map(f => {
       // con muchas sesiones se quitan las ya empezadas para que quepa todo
       let ses = f.ses;
@@ -234,8 +208,7 @@ function render(){
       const tiempos = ses.map(s => {
         const m = toMin(s.hora);
         const cls = m < now ? "past" : (m === siguiente ? "next" : "");
-        const sala = CINES[c].sala(s.sala);
-        return `<div class="t ${cls}"><b>${s.hora}</b><small>${corto ? sala.replace("Sala ", "Sala&nbsp;") : sala}</small></div>`;
+        return `<div class="t ${cls}"><b>${s.hora}</b><small>${sala(s.sala)}</small></div>`;
       }).join("");
       return `<article class="film">
         <img src="${f.cartel}" alt="">
@@ -246,46 +219,40 @@ function render(){
             ${f.edad ? `<span class="tag age">${edadTxt(f.edad)}</span>` : ""}
             ${f.duracion ? `<span>${f.duracion} min</span>` : ""}
           </div>
+          <div class="times ${ses.length > 3 ? "muchas" : ""}">${tiempos}</div>
         </div>
-        <div class="times ${ses.length > 3 ? "muchas" : ""}">${tiempos}</div>
       </article>`;
     }).join("");
-    const filasLista = dosColumnas ? Math.ceil(filas / 2) : filas;
-    const estilo = `align-content:start;grid-template-rows:repeat(${Math.max(filasLista, dosColumnas ? 3 : 4)},minmax(0,1fr));` +
-      (dosColumnas ? "grid-auto-flow:column;grid-template-columns:1fr 1fr;column-gap:28px;" : "");
-    const indicador = paginas > 1 ? ` · ${pag + 1}/${paginas}` : "";
+
     return `<section class="venue">
-      ${soloCine ? "" : `<div class="venue-head"><h2>${CINES[c].nombre}</h2><p>${CINES[c].dir}${indicador}</p></div>`}
-      <div class="list" style="${estilo}">
+      ${soloCine ? "" : `<div class="venue-head"><h2>${CINES[c].nombre}</h2><p>${CINES[c].dir}</p></div>`}
+      <div class="list" style="grid-template-rows:repeat(${POR_PAGINA},minmax(0,1fr))">
         ${rows || `<p class="empty">No quedan más sesiones hoy. ¡Hasta mañana!</p>`}
       </div>
     </section>`;
   }).join("");
 
-  const pie = document.getElementById("paginas");
-  pie.textContent = soloCine && hayPaginas
-    ? `Página ${pagina % Math.ceil(listas[soloCine].length / POR_PAGINA) + 1} de ${Math.ceil(listas[soloCine].length / POR_PAGINA)}` : "";
+  document.getElementById("dots").innerHTML = maxPaginas > 1
+    ? Array.from({length: maxPaginas}, (_, i) => `<i class="${i === pagActual ? "on" : ""}"></i>`).join("") : "";
 }
 
 function tick(){
-  const d = new Date();
   document.getElementById("clock").textContent = horaSimulada ||
-    d.toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit"});
-  const f = new Date(FECHA + "T12:00:00");
-  document.getElementById("date").textContent =
-    (t => t.charAt(0).toUpperCase() + t.slice(1))(f.toLocaleDateString("es-ES",{weekday:"long",day:"numeric",month:"long"}));
+    new Date().toLocaleTimeString("es-ES", {hour: "2-digit", minute: "2-digit"});
+  const t = new Date(FECHA + "T12:00:00").toLocaleDateString("es-ES", {weekday: "long", day: "numeric", month: "long"});
+  document.getElementById("date").textContent = t.charAt(0).toUpperCase() + t.slice(1);
   render();
 }
 
 function fit(){
-  const s = Math.min(innerWidth/1920, innerHeight/1080);
+  const s = Math.min(innerWidth / 1080, innerHeight / 1920);
   document.getElementById("stage").style.transform = `translate(-50%,-50%) scale(${s})`;
 }
 addEventListener("resize", fit);
 fit(); tick();
-setInterval(tick, 30 * 1000);              // refresca hora y sesiones pasadas
-setInterval(() => { pagina++; render(); }, SEGUNDOS_PAGINA * 1000); // rota páginas si no cabe todo
-setTimeout(() => location.reload(), 15*60*1000); // recarga por si se actualiza el archivo
+setInterval(tick, 30 * 1000);                                        // hora y sesiones pasadas
+setInterval(() => { pagina++; render(); }, SEGUNDOS_PAGINA * 1000);  // rota páginas si no cabe todo
+setTimeout(() => location.reload(), 15 * 60 * 1000);                 // recarga para coger datos nuevos
 </script>
 </body>
 </html>

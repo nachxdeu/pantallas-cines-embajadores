@@ -4,7 +4,7 @@
 
 | Archivo | Para qué sirve |
 |---|---|
-| `pantalla.html` | Pantalla 16:9 con las sesiones de **hoy**. |
+| `pantalla.html` | Pantalla **vertical** (9:16, 1080×1920) con las sesiones de **hoy**. |
 | `semana.html` | Pantalla 16:9 con las sesiones de **toda la semana** (hoy y los 6 días siguientes). |
 | `cartelera.js` | Las sesiones de la semana. **Lo genera el script; no hay que tocarlo.** |
 | `actualizar_cartelera.py` | Lee cinesembajadores.es/madrid y regenera `cartelera.js` y los carteles. |
@@ -25,8 +25,8 @@ Las pantallas están publicadas con GitHub Pages y se actualizan solas cada hora
 
 Abre la pantalla en el navegador a pantalla completa (modo quiosco). Hay dos:
 
-- **Hoy:** `pantalla.html`. Muestra las sesiones de hoy, marca en dorado la próxima y quita las que ya han pasado.
-- **Semana:** `semana.html`. Muestra una tabla de películas × días que va pasando de página cada 15 segundos.
+- **Hoy:** `pantalla.html`, para una pantalla **en vertical**. Muestra las sesiones de hoy, marca en dorado la próxima y quita las que ya han pasado.
+- **Semana:** `semana.html`, para una pantalla **en horizontal**. Muestra una tabla de películas × días que va pasando de página cada 15 segundos.
 
 Las dos aceptan los mismos parámetros:
 
