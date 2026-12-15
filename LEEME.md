@@ -7,7 +7,7 @@
 | `pantalla.html` | La pantalla 16:9 que se abre en el navegador de cada pantalla. |
 | `cartelera.js` | Los datos del día. **Lo genera el script; no hay que tocarlo.** |
 | `actualizar_cartelera.py` | Lee cinesembajadores.es/madrid y regenera `cartelera.js` y los carteles. |
-| `carteles/` | Los carteles descargados (los que no se usan se borran a los 14 días). |
+| `carteles/` | Los carteles de la cartelera del día (los que dejan de usarse se borran solos). |
 
 Todo tiene que estar en la misma carpeta.
 
@@ -35,22 +35,47 @@ python3 actualizar_cartelera.py
 
 Necesita Python 3, sin instalar nada más. Si la web no responde, deja la cartelera que había.
 
-## Que se actualice solo (cada hora)
+## Actualización automática (GitHub Actions)
 
-Conviene ejecutarlo cada hora y no solo una vez al día. Así cambia de día pasada la medianoche y recoge los cambios de última hora que se hagan en la web.
+En GitHub, la Action `.github/workflows/actualizar-cartelera.yml` ejecuta el script **cada hora** y sube a este repositorio la cartelera y los carteles nuevos. Solo hace commit si algo ha cambiado.
 
-**Mac o Linux / Raspberry Pi (cron).** Ejecuta `crontab -e` y añade esta línea, cambiando la ruta:
+- **Ver cómo va:** pestaña **Actions** → "Actualizar cartelera".
+- **Lanzarla a mano:** botón **Run workflow**.
+- **Aviso:** GitHub puede retrasar unos minutos las ejecuciones programadas.
+
+### Llevar la cartelera a las pantallas
+
+El ordenador de cada pantalla necesita una copia del repositorio que se actualice sola.
+
+**Mac o Linux / Raspberry Pi.** Clónalo una vez:
+
+```
+git clone https://github.com/nachxdeu/pantallas-cines-embajadores.git
+```
+
+Luego ejecuta `crontab -e` y añade:
+
+```
+15 * * * * cd /ruta/a/pantallas-cines-embajadores && git pull -q
+```
+
+**Windows.** Crea en el Programador de tareas una tarea que se repita cada hora:
+
+- Programa: `git`
+- Argumentos: `pull -q`
+- Iniciar en: la carpeta del repositorio
+
+Como el repositorio es privado, ese ordenador necesita acceso de lectura. Con `gh auth login` basta, o también con una *deploy key* de solo lectura.
+
+### Sin GitHub (opcional)
+
+También puedes ejecutar el script directamente en el ordenador de la pantalla con cron:
 
 ```
 5 * * * * /usr/bin/python3 /ruta/a/la/carpeta/actualizar_cartelera.py >> /ruta/a/la/carpeta/actualizar.log 2>&1
 ```
 
-**Windows (Programador de tareas).** Crea una tarea básica que se repita cada hora:
-
-- Programa: `python`
-- Argumentos: `"C:\ruta\a\la\carpeta\actualizar_cartelera.py"`
-
 ## Si algo falla
 
-- Mira `actualizar.log`.
+- Mira la pestaña **Actions** de GitHub, o `actualizar.log` si lo ejecutas en local.
 - Si pone que "la web ha cambiado de formato", es que han rediseñado cinesembajadores.es y hay que adaptar el script.

@@ -3,7 +3,8 @@
 Actualiza la cartelera de las pantallas de Cines Embajadores (Madrid).
 
 Lee https://cinesembajadores.es/madrid/, se queda con las sesiones de HOY,
-descarga los carteles que falten y escribe cartelera.js junto a pantalla.html.
+descarga los carteles que falten, borra los que ya no se usan y escribe
+cartelera.js junto a pantalla.html (solo si algo ha cambiado).
 
 Uso:
     python3 actualizar_cartelera.py              # cartelera de hoy
@@ -132,18 +133,30 @@ def bajar_carteles(peliculas):
     return usados
 
 
-def borrar_carteles_viejos(usados, dias=14):
-    """Borra carteles que no se usan hoy y llevan más de `dias` días sin tocarse."""
-    limite = time.time() - dias * 86400
+def borrar_carteles_sin_usar(usados):
+    """Borra los carteles que no salen en la cartelera generada."""
     for f in os.listdir(CARTELES):
         ruta = os.path.join(CARTELES, f)
-        if f not in usados and os.path.isfile(ruta) and os.path.getmtime(ruta) < limite:
+        if f not in usados and os.path.isfile(ruta):
             os.remove(ruta)
-    for f in usados:  # los usados hoy se marcan como recientes
-        os.utime(os.path.join(CARTELES, f))
+            log(f"Cartel borrado (ya no se usa): {f}")
+
+
+def datos_actuales():
+    """Lee cartelera.js tal como está ahora, o None si no existe o no se entiende."""
+    try:
+        with open(SALIDA, encoding="utf-8") as f:
+            m = re.search(r"window\.CARTELERA = (.*);\s*$", f.read(), flags=re.S)
+        return json.loads(m.group(1)) if m else None
+    except (OSError, ValueError):
+        return None
 
 
 def escribir(dia, peliculas):
+    """Escribe cartelera.js. Devuelve False si no había nada nuevo (no toca el archivo)."""
+    anterior = datos_actuales()
+    if anterior and anterior.get("fecha") == dia.isoformat() and anterior.get("peliculas") == peliculas:
+        return False
     datos = {
         "fecha": dia.isoformat(),
         "actualizado": dt.datetime.now().isoformat(timespec="minutes"),
@@ -155,6 +168,7 @@ def escribir(dia, peliculas):
     with os.fdopen(fd, "w", encoding="utf-8") as f:
         f.write(js)
     os.replace(tmp, SALIDA)  # cambio atómico: la pantalla nunca lee un archivo a medias
+    return True
 
 
 def main():
@@ -178,10 +192,12 @@ def main():
         log(f"Aviso: no hay sesiones para el {dia:%d/%m}.")
 
     usados = bajar_carteles(peliculas)
-    borrar_carteles_viejos(usados)
-    escribir(dia, peliculas)
+    borrar_carteles_sin_usar(usados)
     n = sum(len(p["sesiones"]) for p in peliculas)
-    log(f"Cartelera del {dia:%d/%m/%Y} actualizada: {len(peliculas)} películas, {n} sesiones.")
+    if escribir(dia, peliculas):
+        log(f"Cartelera del {dia:%d/%m/%Y} actualizada: {len(peliculas)} películas, {n} sesiones.")
+    else:
+        log(f"Sin cambios en la cartelera del {dia:%d/%m/%Y} ({len(peliculas)} películas, {n} sesiones).")
     return 0
 
 
