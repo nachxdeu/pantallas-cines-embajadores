@@ -1,0 +1,189 @@
+#!/usr/bin/env python3
+"""
+Actualiza la cartelera de las pantallas de Cines Embajadores (Madrid).
+
+Lee https://cinesembajadores.es/madrid/, se queda con las sesiones de HOY,
+descarga los carteles que falten y escribe cartelera.js junto a pantalla.html.
+
+Uso:
+    python3 actualizar_cartelera.py              # cartelera de hoy
+    python3 actualizar_cartelera.py --dia 2026-12-16   # otro día de la semana
+
+Solo usa la biblioteca estándar de Python 3 (no hay que instalar nada).
+Si la web no responde o no se puede leer, NO toca la cartelera que ya había.
+"""
+import argparse
+import datetime as dt
+import html
+import json
+import os
+import re
+import sys
+import tempfile
+import time
+import urllib.request
+
+URL = "https://cinesembajadores.es/madrid/"
+CARPETA = os.path.dirname(os.path.abspath(__file__))
+CARTELES = os.path.join(CARPETA, "carteles")
+SALIDA = os.path.join(CARPETA, "cartelera.js")
+UA = {"User-Agent": "Mozilla/5.0 (pantallas-cartelera)"}
+
+
+def log(msg):
+    print(time.strftime("%Y-%m-%d %H:%M:%S"), msg, flush=True)
+
+
+def descargar(url, intentos=3):
+    for i in range(intentos):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read()
+        except Exception as e:  # noqa: BLE001
+            if i == intentos - 1:
+                raise
+            log(f"Reintentando {url} ({e})")
+            time.sleep(5 * (i + 1))
+
+
+def atributos(tag):
+    """Devuelve los atributos data-* de una etiqueta como diccionario."""
+    return {k: html.unescape(v) for k, v in re.findall(r'data-([a-z]+)="([^"]*)"', tag)}
+
+
+def limpiar_titulo(t):
+    t = html.unescape(t).strip()
+    t = re.sub(r"\s*\((VOSE|DOBLADA AL ESPA[ÑN]OL|V\.?O\.?S\.?E\.?)\)\s*$", "", t, flags=re.I)
+    return t
+
+
+def nombre_cartel(url):
+    base = url.split("?")[0].rsplit("/", 1)[-1]
+    nombre, _, ext = base.rpartition(".")
+    nombre = re.sub(r"[^a-z0-9]+", "-", nombre.lower()).strip("-") or "cartel"
+    return f"{nombre}.{ext.lower() or 'jpg'}"
+
+
+def leer_cartelera(pagina, dia):
+    clave = dia.strftime("%d/%m")
+    peliculas = []
+    for bloque in re.split(r'<li class="movie"', pagina)[1:]:
+        m = re.search(r"<h2>\s*<a[^>]*>([^<]*)</a>", bloque)
+        if not m:
+            continue
+        titulo_web = html.unescape(m.group(1)).strip()
+
+        sesiones = []
+        for tag in re.findall(r"<p\s[^>]*data-hora=[^>]*>", bloque, flags=re.S):
+            a = atributos(tag)
+            if a.get("dia") != clave or not a.get("hora"):
+                continue
+            recinto = a.get("recinto", "")
+            cine = "rio" if ("Río" in recinto or "Rio" in recinto or a.get("sala", "").upper().startswith("RIO")) else "glorieta"
+            sesiones.append({"hora": a["hora"], "sala": a.get("sala", ""), "cine": cine})
+        if not sesiones:
+            continue
+
+        poster = re.search(r'<div class="poster">.*?<img[^>]*\ssrc="([^"]+)"', bloque, flags=re.S)
+        dur = re.search(r"(\d+)\s*min\.", bloque)
+        dob = re.search(r'class="doblaje">([^<]*)<', bloque)
+        edad = re.search(r'class="ages"[^>]*>\s*<img[^>]*src="[^"]*/([a-z0-9]+)\.png"', bloque)
+
+        es_vose = "VOSE" in titulo_web.upper() or (dob and "O.S" in dob.group(1).upper())
+        edad_txt = ""
+        if edad:
+            e = edad.group(1).lower()
+            edad_txt = "tp" if e == "tp" else re.sub(r"\D", "", e)
+
+        sesiones.sort(key=lambda s: s["hora"])
+        peliculas.append({
+            "titulo": limpiar_titulo(titulo_web),
+            "version": "VOSE" if es_vose else "Castellano",
+            "duracion": int(dur.group(1)) if dur else None,
+            "edad": edad_txt,
+            "poster_url": html.unescape(poster.group(1)) if poster else "",
+            "sesiones": sesiones,
+        })
+    return peliculas
+
+
+def bajar_carteles(peliculas):
+    os.makedirs(CARTELES, exist_ok=True)
+    usados = set()
+    for p in peliculas:
+        url = p.pop("poster_url")
+        p["cartel"] = ""
+        if not url:
+            continue
+        nombre = nombre_cartel(url)
+        ruta = os.path.join(CARTELES, nombre)
+        if not os.path.exists(ruta):
+            try:
+                datos = descargar(url)
+                with open(ruta, "wb") as f:
+                    f.write(datos)
+                log(f"Cartel descargado: {nombre}")
+            except Exception as e:  # noqa: BLE001
+                log(f"AVISO: no se pudo bajar el cartel de «{p['titulo']}»: {e}")
+                continue
+        p["cartel"] = f"carteles/{nombre}"
+        usados.add(nombre)
+    return usados
+
+
+def borrar_carteles_viejos(usados, dias=14):
+    """Borra carteles que no se usan hoy y llevan más de `dias` días sin tocarse."""
+    limite = time.time() - dias * 86400
+    for f in os.listdir(CARTELES):
+        ruta = os.path.join(CARTELES, f)
+        if f not in usados and os.path.isfile(ruta) and os.path.getmtime(ruta) < limite:
+            os.remove(ruta)
+    for f in usados:  # los usados hoy se marcan como recientes
+        os.utime(os.path.join(CARTELES, f))
+
+
+def escribir(dia, peliculas):
+    datos = {
+        "fecha": dia.isoformat(),
+        "actualizado": dt.datetime.now().isoformat(timespec="minutes"),
+        "peliculas": peliculas,
+    }
+    js = ("// Generado automáticamente por actualizar_cartelera.py. No editar a mano.\n"
+          "window.CARTELERA = " + json.dumps(datos, ensure_ascii=False, indent=1) + ";\n")
+    fd, tmp = tempfile.mkstemp(dir=CARPETA, suffix=".tmp")
+    with os.fdopen(fd, "w", encoding="utf-8") as f:
+        f.write(js)
+    os.replace(tmp, SALIDA)  # cambio atómico: la pantalla nunca lee un archivo a medias
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--dia", help="Día a generar (AAAA-MM-DD). Por defecto, hoy.")
+    args = ap.parse_args()
+    dia = dt.date.fromisoformat(args.dia) if args.dia else dt.date.today()
+
+    try:
+        pagina = descargar(URL).decode("utf-8", errors="replace")
+    except Exception as e:  # noqa: BLE001
+        log(f"ERROR: no se pudo leer {URL}: {e}. Se mantiene la cartelera anterior.")
+        return 1
+
+    peliculas = leer_cartelera(pagina, dia)
+    if not peliculas:
+        if '<li class="movie"' not in pagina:
+            log("ERROR: la web ha cambiado de formato y no se encuentran películas. "
+                "Se mantiene la cartelera anterior.")
+            return 2
+        log(f"Aviso: no hay sesiones para el {dia:%d/%m}.")
+
+    usados = bajar_carteles(peliculas)
+    borrar_carteles_viejos(usados)
+    escribir(dia, peliculas)
+    n = sum(len(p["sesiones"]) for p in peliculas)
+    log(f"Cartelera del {dia:%d/%m/%Y} actualizada: {len(peliculas)} películas, {n} sesiones.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
