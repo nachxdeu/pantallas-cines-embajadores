@@ -19,6 +19,7 @@ import html
 import json
 import os
 import re
+import ssl
 import sys
 import tempfile
 import time
@@ -30,6 +31,14 @@ CARTELES = os.path.join(CARPETA, "carteles")
 SALIDA = os.path.join(CARPETA, "cartelera.js")
 UA = {"User-Agent": "Mozilla/5.0 (pantallas-cartelera)"}
 
+# La web del cine no envía su certificado intermedio (Sectigo DV R36). Los Mac lo
+# completan solos, pero Linux (y GitHub Actions) no; por eso lo llevamos aquí.
+# La verificación SSL sigue activa: solo se añade ese intermedio público.
+SSL_CTX = ssl.create_default_context()
+_INTERMEDIO = os.path.join(CARPETA, "certificados", "sectigo-dv-r36.pem")
+if os.path.exists(_INTERMEDIO):
+    SSL_CTX.load_verify_locations(cafile=_INTERMEDIO)
+
 
 def log(msg):
     print(time.strftime("%Y-%m-%d %H:%M:%S"), msg, flush=True)
@@ -39,7 +48,7 @@ def descargar(url, intentos=3):
     for i in range(intentos):
         try:
             req = urllib.request.Request(url, headers=UA)
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with urllib.request.urlopen(req, timeout=30, context=SSL_CTX) as r:
                 return r.read()
         except Exception as e:  # noqa: BLE001
             if i == intentos - 1:
