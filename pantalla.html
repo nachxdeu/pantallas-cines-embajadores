@@ -75,10 +75,11 @@
 
   .film{
     display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-rows:100%;align-items:center;gap:22px;
-    background:var(--panel);border-radius:14px;padding:10px 18px 10px 10px;min-height:0;overflow:hidden;
+    background:var(--panel);border-radius:14px;padding:0 18px 0 0;min-height:0;overflow:hidden;
     transition:opacity .4s;
   }
-  .film img{height:100%;width:auto;align-self:stretch;aspect-ratio:7/10;object-fit:cover;border-radius:8px;display:block;background:#222}
+  .film img{height:100%;width:auto;align-self:stretch;aspect-ratio:7/10;object-fit:cover;display:block;background:#222;
+    border-radius:14px 0 0 14px;box-shadow:6px 0 18px rgba(0,0,0,.35)}
   .film .meta{min-width:0;display:flex;flex-direction:column;gap:9px}
   .film h3{
     font:600 36px/1.02 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.01em;
@@ -115,8 +116,9 @@
   .compact .t small{margin-top:4px;font-size:14px;letter-spacing:.06em}
   .compact .film h3{font-size:32px}
   main:not(.single):not(.compact) .times.muchas{display:grid;grid-template-columns:repeat(2,auto);gap:8px;align-content:center;align-self:center}
-  main:not(.single):not(.compact) .times.muchas .t{align-self:auto;padding:6px 14px;min-width:120px}
-  main:not(.single):not(.compact) .times.muchas .t b{font-size:38px}
+  main:not(.single):not(.compact) .times.muchas .t{align-self:auto;padding:3px 12px;min-width:110px;border-width:1.5px}
+  main:not(.single):not(.compact) .times.muchas .t b{font-size:30px}
+  main:not(.single):not(.compact) .times.muchas .t small{margin-top:2px;font-size:12px}
   /* 4 o más sesiones en una fila estrecha: dos filas de horas más pequeñas */
   .compact .times.muchas{display:grid;grid-template-columns:repeat(2,auto);gap:4px 8px;padding:2px 0}
   .compact .times.muchas .t{padding:0 10px;border-width:1.5px;border-radius:7px}
@@ -158,10 +160,14 @@
 <script src="cartelera.js"></script>
 <script>
 /* ===================== DATOS DEL DÍA =====================
-   FECHA y PELICULAS vienen de cartelera.js, que genera actualizar_cartelera.py */
+   cartelera.js (lo genera actualizar_cartelera.py) trae la semana entera;
+   aquí nos quedamos con las sesiones de hoy. ?fecha=AAAA-MM-DD para probar otro día. */
 const DATOS = window.CARTELERA || {};
-const FECHA = DATOS.fecha || new Date().toISOString().slice(0,10);
-const PELICULAS = DATOS.peliculas || [];
+const hoyLocal = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`; };
+const FECHA = new URLSearchParams(location.search).get("fecha") || hoyLocal();
+const PELICULAS = (DATOS.peliculas || [])
+  .map(p => ({...p, sesiones: p.sesiones.filter(s => (s.fecha || DATOS.fecha) === FECHA)}))
+  .filter(p => p.sesiones.length);
 
 const CINES = {
   glorieta: { nombre: "Embajadores Glorieta", dir: "Gta. Sta. Mª de la Cabeza, 5", sala: s => "Sala " + s.replace("Emb","") },
@@ -189,7 +195,7 @@ function filmsDe(cine){
     .sort((a,b) => toMin(a.ses[0].hora) - toMin(b.ses[0].hora));
 }
 
-const POR_PAGINA = soloCine ? 12 : 8;   // películas por pantalla; si hay más, van rotando
+const POR_PAGINA = soloCine ? 10 : 6;   // películas por pantalla; si hay más, van rotando
 const SEGUNDOS_PAGINA = 12;
 let pagina = 0;
 
@@ -198,7 +204,9 @@ function render(){
   const cines = soloCine ? [soloCine] : Object.keys(CINES);
   const main = document.getElementById("main");
   const listas = Object.fromEntries(cines.map(c => [c, filmsDe(c)]));
-  const filas = Math.min(POR_PAGINA, Math.max(...cines.map(c => listas[c].length)));
+  // filas por página: se reparten por igual (11 películas en páginas de 10 → 6 + 5)
+  const tamPagina = n => n ? Math.ceil(n / Math.ceil(n / POR_PAGINA)) : 0;
+  const filas = Math.max(...cines.map(c => tamPagina(listas[c].length)));
   const dosColumnas = soloCine && filas > 5;
   main.className = soloCine ? (dosColumnas ? "" : "single") : (filas > 6 ? "compact" : "");
   const corto = main.className === "compact";
@@ -242,7 +250,7 @@ function render(){
       </article>`;
     }).join("");
     const filasLista = dosColumnas ? Math.ceil(filas / 2) : filas;
-    const estilo = `align-content:start;grid-template-rows:repeat(${Math.max(filasLista, 4)},minmax(0,1fr));` +
+    const estilo = `align-content:start;grid-template-rows:repeat(${Math.max(filasLista, dosColumnas ? 3 : 4)},minmax(0,1fr));` +
       (dosColumnas ? "grid-auto-flow:column;grid-template-columns:1fr 1fr;column-gap:28px;" : "");
     const indicador = paginas > 1 ? ` · ${pag + 1}/${paginas}` : "";
     return `<section class="venue">

@@ -4,25 +4,33 @@
 
 | Archivo | Para qué sirve |
 |---|---|
-| `pantalla.html` | La pantalla 16:9 que se abre en el navegador de cada pantalla. |
-| `cartelera.js` | Los datos del día. **Lo genera el script; no hay que tocarlo.** |
+| `pantalla.html` | Pantalla 16:9 con las sesiones de **hoy**. |
+| `semana.html` | Pantalla 16:9 con las sesiones de **toda la semana** (hoy y los 6 días siguientes). |
+| `cartelera.js` | Las sesiones de la semana. **Lo genera el script; no hay que tocarlo.** |
 | `actualizar_cartelera.py` | Lee cinesembajadores.es/madrid y regenera `cartelera.js` y los carteles. |
-| `carteles/` | Los carteles de la cartelera del día (los que dejan de usarse se borran solos). |
+| `carteles/` | Los carteles de las películas de la semana (los que dejan de usarse se borran solos). |
+| `certificados/` | Certificado intermedio que necesita el script para conectarse a la web del cine. |
 
 Todo tiene que estar en la misma carpeta.
 
-## Abrir la pantalla
+## Abrir las pantallas
 
-Abre `pantalla.html` en el navegador a pantalla completa (modo quiosco):
+Abre la pantalla en el navegador a pantalla completa (modo quiosco). Hay dos:
 
-- Solo Glorieta: `pantalla.html?cine=glorieta`
-- Solo Río: `pantalla.html?cine=rio`
-- Los dos cines: `pantalla.html`
+- **Hoy:** `pantalla.html`. Muestra las sesiones de hoy, marca en dorado la próxima y quita las que ya han pasado.
+- **Semana:** `semana.html`. Muestra una tabla de películas × días que va pasando de página cada 15 segundos.
+
+Las dos aceptan los mismos parámetros:
+
+- Solo Glorieta: `?cine=glorieta`
+- Solo Río: `?cine=rio`
+- Los dos cines: sin parámetro
+- Para probar: `&fecha=2026-12-19&hora=18:00` simula un día y una hora.
 
 Ejemplo en Chrome con modo quiosco:
 
 ```
-chrome --kiosk "file:///ruta/a/la/carpeta/pantalla.html?cine=rio"
+chrome --kiosk "file:///ruta/a/la/carpeta/semana.html?cine=rio"
 ```
 
 La pantalla se recarga sola cada 15 minutos, así que ve los datos nuevos sin hacer nada.

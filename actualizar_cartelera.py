@@ -2,13 +2,13 @@
 """
 Actualiza la cartelera de las pantallas de Cines Embajadores (Madrid).
 
-Lee https://cinesembajadores.es/madrid/, se queda con las sesiones de HOY,
-descarga los carteles que falten, borra los que ya no se usan y escribe
+Lee https://cinesembajadores.es/madrid/, se queda con las sesiones de la
+semana (hoy y los 6 días siguientes), descarga los carteles que falten, borra los que ya no se usan y escribe
 cartelera.js junto a pantalla.html (solo si algo ha cambiado).
 
 Uso:
-    python3 actualizar_cartelera.py              # cartelera de hoy
-    python3 actualizar_cartelera.py --dia 2026-12-16   # otro día de la semana
+    python3 actualizar_cartelera.py                    # semana desde hoy
+    python3 actualizar_cartelera.py --dia 2026-12-16   # semana desde otro día
 
 Solo usa la biblioteca estándar de Python 3 (no hay que instalar nada).
 Si la web no responde o no se puede leer, NO toca la cartelera que ya había.
@@ -75,8 +75,23 @@ def nombre_cartel(url):
     return f"{nombre}.{ext.lower() or 'jpg'}"
 
 
-def leer_cartelera(pagina, dia):
-    clave = dia.strftime("%d/%m")
+DIAS = 7  # hoy + 6 días
+
+
+def fecha_de(dd_mm, hoy):
+    """Convierte "02/01" en fecha, deduciendo el año (la web no lo pone)."""
+    try:
+        d, m = (int(x) for x in dd_mm.split("/"))
+        f = dt.date(hoy.year, m, d)
+    except ValueError:
+        return None
+    if f < hoy - dt.timedelta(days=180):   # p. ej. en diciembre, "02/01" es enero del año que viene
+        f = f.replace(year=hoy.year + 1)
+    return f
+
+
+def leer_cartelera(pagina, hoy):
+    fin = hoy + dt.timedelta(days=DIAS - 1)
     peliculas = []
     for bloque in re.split(r'<li class="movie"', pagina)[1:]:
         m = re.search(r"<h2>\s*<a[^>]*>([^<]*)</a>", bloque)
@@ -84,14 +99,19 @@ def leer_cartelera(pagina, dia):
             continue
         titulo_web = html.unescape(m.group(1)).strip()
 
-        sesiones = []
+        sesiones, vistas = [], set()
         for tag in re.findall(r"<p\s[^>]*data-hora=[^>]*>", bloque, flags=re.S):
             a = atributos(tag)
-            if a.get("dia") != clave or not a.get("hora"):
+            fecha = fecha_de(a.get("dia", ""), hoy)
+            if not fecha or not (hoy <= fecha <= fin) or not a.get("hora"):
                 continue
             recinto = a.get("recinto", "")
             cine = "rio" if ("Río" in recinto or "Rio" in recinto or a.get("sala", "").upper().startswith("RIO")) else "glorieta"
-            sesiones.append({"hora": a["hora"], "sala": a.get("sala", ""), "cine": cine})
+            ses = {"fecha": fecha.isoformat(), "hora": a["hora"], "sala": a.get("sala", ""), "cine": cine}
+            clave = (ses["fecha"], ses["hora"], ses["sala"])
+            if clave not in vistas:
+                vistas.add(clave)
+                sesiones.append(ses)
         if not sesiones:
             continue
 
@@ -106,7 +126,7 @@ def leer_cartelera(pagina, dia):
             e = edad.group(1).lower()
             edad_txt = "tp" if e == "tp" else re.sub(r"\D", "", e)
 
-        sesiones.sort(key=lambda s: s["hora"])
+        sesiones.sort(key=lambda s: (s["fecha"], s["hora"]))
         peliculas.append({
             "titulo": limpiar_titulo(titulo_web),
             "version": "VOSE" if es_vose else "Castellano",
@@ -167,7 +187,8 @@ def escribir(dia, peliculas):
     if anterior and anterior.get("fecha") == dia.isoformat() and anterior.get("peliculas") == peliculas:
         return False
     datos = {
-        "fecha": dia.isoformat(),
+        "fecha": dia.isoformat(),                                   # primer día de la semana
+        "hasta": (dia + dt.timedelta(days=DIAS - 1)).isoformat(),   # último día
         "actualizado": dt.datetime.now().isoformat(timespec="minutes"),
         "peliculas": peliculas,
     }
@@ -182,7 +203,7 @@ def escribir(dia, peliculas):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--dia", help="Día a generar (AAAA-MM-DD). Por defecto, hoy.")
+    ap.add_argument("--dia", help="Primer día de la semana (AAAA-MM-DD). Por defecto, hoy.")
     args = ap.parse_args()
     dia = dt.date.fromisoformat(args.dia) if args.dia else dt.date.today()
 
@@ -198,15 +219,17 @@ def main():
             log("ERROR: la web ha cambiado de formato y no se encuentran películas. "
                 "Se mantiene la cartelera anterior.")
             return 2
-        log(f"Aviso: no hay sesiones para el {dia:%d/%m}.")
+        log(f"Aviso: no hay sesiones del {dia:%d/%m} en adelante.")
 
     usados = bajar_carteles(peliculas)
     borrar_carteles_sin_usar(usados)
     n = sum(len(p["sesiones"]) for p in peliculas)
+    hoy_n = sum(1 for p in peliculas for x in p["sesiones"] if x["fecha"] == dia.isoformat())
+    resumen = f"{len(peliculas)} películas, {n} sesiones en la semana ({hoy_n} hoy)"
     if escribir(dia, peliculas):
-        log(f"Cartelera del {dia:%d/%m/%Y} actualizada: {len(peliculas)} películas, {n} sesiones.")
+        log(f"Cartelera desde el {dia:%d/%m/%Y} actualizada: {resumen}.")
     else:
-        log(f"Sin cambios en la cartelera del {dia:%d/%m/%Y} ({len(peliculas)} películas, {n} sesiones).")
+        log(f"Sin cambios en la cartelera desde el {dia:%d/%m/%Y}: {resumen}.")
     return 0
 
 
