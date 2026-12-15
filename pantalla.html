@@ -121,6 +121,7 @@
   .horizontal .clock{font-size:88px}
   .horizontal main{padding-top:24px}
   .horizontal .list{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px}
+  .horizontal .film img{max-width:215px}
   .horizontal .film{gap:22px;padding-right:16px}
   .horizontal .film h3{font-size:41px;line-height:1.13}
   .horizontal .meta{gap:12px}
@@ -254,7 +255,7 @@ function render(){
 
     return `<section class="venue">
       ${soloCine ? "" : `<div class="venue-head"><h2>${CINES[c].nombre}</h2><p>${CINES[c].dir}</p></div>`}
-      <div class="list" style="grid-template-rows:repeat(${horizontal ? POR_PAGINA / 2 : POR_PAGINA},minmax(0,1fr))">
+      <div class="list" style="grid-template-rows:repeat(${horizontal ? Math.max(2, Math.ceil(fs.length / 2)) : POR_PAGINA},minmax(0,1fr))">
         ${rows || `<p class="empty">No quedan más sesiones hoy. ¡Hasta mañana!</p>`}
       </div>
     </section>`;
