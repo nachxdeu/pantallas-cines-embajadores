@@ -114,6 +114,23 @@
   .dots i{width:13px;height:13px;border-radius:50%;background:#33333a}
   .dots i.on{background:var(--accent)}
   .empty{color:var(--muted);font:500 32px/1.3 Inter,sans-serif;padding:30px 0}
+  /* Río: cartelera diaria en monitores 16:9 */
+  #stage.horizontal{width:1920px;height:1080px;padding:38px 56px 30px}
+  .horizontal h1 span{display:inline}
+  .horizontal h1{font-size:76px}
+  .horizontal .clock{font-size:88px}
+  .horizontal main{padding-top:24px}
+  .horizontal .list{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px}
+  .horizontal .film{gap:22px;padding-right:16px}
+  .horizontal .film h3{font-size:41px;line-height:1.13}
+  .horizontal .meta{gap:12px}
+  .horizontal footer{padding-top:18px;margin-top:20px}
+  .horizontal .times.muchas{flex-wrap:wrap}
+  .horizontal .times.muchas .t{padding:5px 8px;gap:6px}
+  .horizontal .times.muchas .t b{font-size:30px}
+  .horizontal .times.muchas .t small{font-size:12px}
+  .horizontal .meta:has(.t:nth-child(5)){gap:7px}
+  .horizontal .meta:has(.t:nth-child(5)) h3{font-size:33px}
 </style>
 </head>
 <body>
@@ -159,6 +176,8 @@ const CINES = {
   rio:      { nombre: "Embajadores Río",      dir: "C/ Ercilla, 53" },
 };
 const soloCine = CINES[params.get("cine")] ? params.get("cine") : null;
+const horizontal = soloCine === "rio" && params.get("formato") === "horizontal";
+document.getElementById("stage").classList.toggle("horizontal", horizontal);
 const horaSimulada = params.get("hora");
 
 const POR_PAGINA = soloCine ? 6 : 4;   // películas por cine y página; si hay más, van rotando
@@ -235,7 +254,7 @@ function render(){
 
     return `<section class="venue">
       ${soloCine ? "" : `<div class="venue-head"><h2>${CINES[c].nombre}</h2><p>${CINES[c].dir}</p></div>`}
-      <div class="list" style="grid-template-rows:repeat(${POR_PAGINA},minmax(0,1fr))">
+      <div class="list" style="grid-template-rows:repeat(${horizontal ? POR_PAGINA / 2 : POR_PAGINA},minmax(0,1fr))">
         ${rows || `<p class="empty">No quedan más sesiones hoy. ¡Hasta mañana!</p>`}
       </div>
     </section>`;
@@ -254,7 +273,8 @@ function tick(){
 }
 
 function fit(){
-  const s = Math.min(innerWidth / 1080, innerHeight / 1920);
+  const stage = document.getElementById("stage");
+  const s = Math.min(innerWidth / stage.offsetWidth, innerHeight / stage.offsetHeight);
   document.getElementById("stage").style.transform = `translate(-50%,-50%) scale(${s})`;
 }
 addEventListener("resize", fit);
