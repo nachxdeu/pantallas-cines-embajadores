@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-16",
  "hasta": "2026-12-22",
- "actualizado": "2026-12-16T00:01",
+ "actualizado": "2026-12-16T00:09",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -914,21 +914,6 @@ window.CARTELERA = {
    "cartel": "carteles/dancer-in-the-dark-526263578-large-280x400.jpg"
   },
   {
-   "titulo": "Cortos TAI 2",
-   "version": "Castellano",
-   "duracion": null,
-   "edad": "",
-   "sesiones": [
-    {
-     "fecha": "2026-12-21",
-     "hora": "16:00",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/captura-de-pantalla-2026-12-14-a-las-13-40-29-280x400.png"
-  },
-  {
    "titulo": "Palestina en pantalla: No Other Land",
    "version": "VOSE",
    "duracion": 95,
@@ -944,21 +929,6 @@ window.CARTELERA = {
    "cartel": "carteles/no-other-land-557635922-large-280x400.jpg"
   },
   {
-   "titulo": "Cortos TAI 3",
-   "version": "Castellano",
-   "duracion": null,
-   "edad": "",
-   "sesiones": [
-    {
-     "fecha": "2026-12-21",
-     "hora": "18:00",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/captura-de-pantalla-2026-12-14-a-las-13-36-24-280x400.png"
-  },
-  {
    "titulo": "Los que se quedan",
    "version": "VOSE",
    "duracion": 133,
@@ -972,21 +942,6 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/losquesequedantheholdovers-poster-280x400.jpg"
-  },
-  {
-   "titulo": "Cortos TAI 1",
-   "version": "Castellano",
-   "duracion": null,
-   "edad": "",
-   "sesiones": [
-    {
-     "fecha": "2026-12-21",
-     "hora": "12:00",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/captura-de-pantalla-2026-12-14-a-las-13-35-19-280x400.png"
   },
   {
    "titulo": "La gran familia",
@@ -1019,21 +974,6 @@ window.CARTELERA = {
    "cartel": "carteles/ink-418903422-large-280x400.jpg"
   },
   {
-   "titulo": "Cortos TAI 4",
-   "version": "Castellano",
-   "duracion": null,
-   "edad": "",
-   "sesiones": [
-    {
-     "fecha": "2026-12-22",
-     "hora": "12:00",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/captura-de-pantalla-2026-12-14-a-las-13-38-34-280x400.png"
-  },
-  {
    "titulo": "Sesión de cortometrajes: El día más corto 2026",
    "version": "Castellano",
    "duracion": 86,
@@ -1047,21 +987,6 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/captura-de-pantalla-2026-11-19-a-las-12-01-55-280x400.png"
-  },
-  {
-   "titulo": "Cortos TAI 5",
-   "version": "Castellano",
-   "duracion": null,
-   "edad": "",
-   "sesiones": [
-    {
-     "fecha": "2026-12-22",
-     "hora": "16:00",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/captura-de-pantalla-2026-12-14-a-las-13-37-19-280x400.png"
   }
  ]
 };

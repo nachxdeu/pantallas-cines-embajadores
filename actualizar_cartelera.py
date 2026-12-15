@@ -77,6 +77,11 @@ def nombre_cartel(url):
 
 DIAS = 7  # hoy + 6 días
 
+# Películas que NO deben salir en las pantallas (se compara sin mayúsculas, al inicio del título).
+EXCLUIR = [
+    "cortos tai",
+]
+
 
 def fecha_de(dd_mm, hoy):
     """Convierte "02/01" en fecha, deduciendo el año (la web no lo pone)."""
@@ -98,6 +103,8 @@ def leer_cartelera(pagina, hoy):
         if not m:
             continue
         titulo_web = html.unescape(m.group(1)).strip()
+        if any(titulo_web.lower().startswith(x) for x in EXCLUIR):
+            continue
 
         sesiones, vistas = [], set()
         for tag in re.findall(r"<p\s[^>]*data-hora=[^>]*>", bloque, flags=re.S):
