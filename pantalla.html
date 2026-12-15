@@ -132,7 +132,7 @@
   <footer>
     <div class="row">
       <div class="legend">
-        <span><i class="dot" style="background:var(--accent)"></i>Próxima sesión</span>
+        <span><i class="dot" style="background:var(--accent)"></i>Próxima sesión por sala</span>
         <span><i class="dot" style="border:2px solid var(--vose)"></i>VOSE · Versión original subtitulada</span>
       </div>
       <div class="dots" id="dots"></div>
@@ -198,8 +198,17 @@ function render(){
     if (paginas > maxPaginas){ maxPaginas = paginas; pagActual = pag; }
     const tam = Math.ceil(todas.length / paginas) || 1;   // reparto equilibrado entre páginas
     const fs = todas.slice(pag * tam, pag * tam + tam);
-    const proximas = todas.flatMap(f => f.ses).map(s => toMin(s.hora)).filter(m => m >= now);
-    const siguiente = proximas.length ? Math.min(...proximas) : null;
+    // Comparar todas las páginas del cine antes de destacar una sesión por sala.
+    const siguientePorSala = new Map();
+    for (const f of todas) {
+      for (const s of f.ses) {
+        const m = toMin(s.hora);
+        if (m < now) continue;
+        const clave = sala(s.sala);
+        const previa = siguientePorSala.get(clave);
+        if (!previa || m < toMin(previa.hora)) siguientePorSala.set(clave, s);
+      }
+    }
 
     const rows = fs.map(f => {
       // con muchas sesiones se quitan las ya empezadas para que quepa todo
@@ -207,7 +216,7 @@ function render(){
       if (ses.length > 3) ses = ses.filter(s => toMin(s.hora) >= now - 15);
       const tiempos = ses.map(s => {
         const m = toMin(s.hora);
-        const cls = m < now ? "past" : (m === siguiente ? "next" : "");
+        const cls = m < now ? "past" : (siguientePorSala.get(sala(s.sala)) === s ? "next" : "");
         return `<div class="t ${cls}"><b>${s.hora}</b><small>${sala(s.sala)}</small></div>`;
       }).join("");
       return `<article class="film">
