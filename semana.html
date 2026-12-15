@@ -127,7 +127,8 @@
   </footer>
 </div>
 
-<script src="cartelera.js"></script>
+<!-- cartelera.js con ?t= para no usar una copia vieja guardada en caché -->
+<script>document.write('<script src="cartelera.js?t=' + Date.now() + '"><\/script>');</script>
 <script>
 const DATOS = window.CARTELERA || {};
 const params = new URLSearchParams(location.search);

@@ -1,13 +1,17 @@
-name: Actualizar cartelera
+name: Actualizar y publicar cartelera
 
 on:
   schedule:
     # Cada hora, a y 7 (GitHub usa la hora UTC; el día lo calcula el script en hora de Madrid)
     - cron: "7 * * * *"
+  push:
+    branches: [main]      # al subir cambios, se publican enseguida
   workflow_dispatch: {}   # botón "Run workflow" para lanzarla a mano
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: actualizar-cartelera
@@ -23,9 +27,10 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Leer la web y regenerar la cartelera
-        run: python3 actualizar_cartelera.py
+        # si la web del cine falla, se publica la última cartelera que había
+        run: python3 actualizar_cartelera.py || echo "::warning::No se pudo actualizar; se publica la cartelera anterior."
 
-      - name: Subir los cambios (si los hay)
+      - name: Guardar los cambios en el repositorio (si los hay)
         run: |
           git add -A cartelera.js carteles
           if git diff --cached --quiet; then
@@ -35,4 +40,24 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Cartelera del $(date +%d/%m/%Y) ($(date +%H:%M))"
+          git pull --rebase -q
           git push
+
+      - name: Preparar la web
+        run: |
+          mkdir _site
+          cp -r index.html pantalla.html semana.html cartelera.js carteles _site/
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  publicar:
+    needs: actualizar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

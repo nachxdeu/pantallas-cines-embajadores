@@ -13,6 +13,14 @@
 
 Todo tiene que estar en la misma carpeta.
 
+## Verlas en internet (lo más fácil)
+
+Las pantallas están publicadas con GitHub Pages y se actualizan solas cada hora. En el ordenador del cine solo hay que abrir el enlace y ponerlo a pantalla completa (F11):
+
+- Menú con todos los enlaces: https://nachxdeu.github.io/pantallas-cines-embajadores/
+- Hoy: https://nachxdeu.github.io/pantallas-cines-embajadores/pantalla.html
+- Semana: https://nachxdeu.github.io/pantallas-cines-embajadores/semana.html
+
 ## Abrir las pantallas
 
 Abre la pantalla en el navegador a pantalla completa (modo quiosco). Hay dos:
