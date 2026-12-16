@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-16",
  "hasta": "2026-12-22",
- "actualizado": "2026-12-16T16:26",
+ "actualizado": "2026-12-16T22:13",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -27,6 +27,12 @@ window.CARTELERA = {
      "hora": "21:20",
      "sala": "RIO 6",
      "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-19",
+     "hora": "11:45",
+     "sala": "Emb3",
+     "cine": "glorieta"
     },
     {
      "fecha": "2026-12-19",
@@ -134,15 +140,13 @@ window.CARTELERA = {
      "fecha": "2026-12-16",
      "hora": "18:20",
      "sala": "Emb3",
-     "cine": "glorieta",
-     "ultimasHasta": 1797437430
+     "cine": "glorieta"
     },
     {
      "fecha": "2026-12-16",
      "hora": "20:00",
      "sala": "Emb1",
-     "cine": "glorieta",
-     "ultimasHasta": 1797437435
+     "cine": "glorieta"
     },
     {
      "fecha": "2026-12-17",
@@ -664,6 +668,45 @@ window.CARTELERA = {
    "cartel": "carteles/lbn-ruinas-70x100-edit-003-280x400.jpg"
   },
   {
+   "titulo": "Ruega por nosotras",
+   "version": "Castellano",
+   "duracion": 136,
+   "edad": "16",
+   "sesiones": [
+    {
+     "fecha": "2026-12-16",
+     "hora": "19:45",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-17",
+     "hora": "22:00",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-18",
+     "hora": "17:20",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-19",
+     "hora": "22:35",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-22",
+     "hora": "16:00",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/ruega-por-nosotras-406628296-large-2-280x400.jpg"
+  },
+  {
    "titulo": "El mal padre",
    "version": "Castellano",
    "duracion": 120,
@@ -707,46 +750,6 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/el-mal-padre-632788069-large-1-280x400.jpg"
-  },
-  {
-   "titulo": "Ruega por nosotras",
-   "version": "Castellano",
-   "duracion": 136,
-   "edad": "16",
-   "sesiones": [
-    {
-     "fecha": "2026-12-16",
-     "hora": "19:45",
-     "sala": "RIO 6",
-     "cine": "rio",
-     "ultimasHasta": 1797437434
-    },
-    {
-     "fecha": "2026-12-17",
-     "hora": "22:00",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-18",
-     "hora": "17:20",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-19",
-     "hora": "22:35",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-22",
-     "hora": "16:00",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/ruega-por-nosotras-406628296-large-2-280x400.jpg"
   },
   {
    "titulo": "Gurú",
@@ -809,132 +812,6 @@ window.CARTELERA = {
    "cartel": "carteles/hermanas-377583177-large-280x400.jpg"
   },
   {
-   "titulo": "Querido diario (Caro diario)",
-   "version": "VOSE",
-   "duracion": 96,
-   "edad": "tp",
-   "sesiones": [
-    {
-     "fecha": "2026-12-20",
-     "hora": "20:10",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/caro-diario-poster-1.jpg"
-  },
-  {
-   "titulo": "Mi vecino Totoro",
-   "version": "Castellano",
-   "duracion": 86,
-   "edad": "tp",
-   "sesiones": [
-    {
-     "fecha": "2026-12-19",
-     "hora": "15:45",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/mi-vecino-totoro-poster-280x400.png"
-  },
-  {
-   "titulo": "El ser querido",
-   "version": "Castellano",
-   "duracion": 135,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2026-12-17",
-     "hora": "17:00",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-19",
-     "hora": "22:30",
-     "sala": "RIO 5",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/el-ser-querido-751969963-large-280x400.jpg"
-  },
-  {
-   "titulo": "Mulholland Drive",
-   "version": "VOSE",
-   "duracion": 147,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2026-12-17",
-     "hora": "22:30",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/mulholland-drive-a4-280x400.jpg"
-  },
-  {
-   "titulo": "Tres adioses",
-   "version": "VOSE",
-   "duracion": 120,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2026-12-17",
-     "hora": "18:00",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/01761142433265-280x400.png"
-  },
-  {
-   "titulo": "Fallen angels",
-   "version": "VOSE",
-   "duracion": 92,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2026-12-20",
-     "hora": "20:25",
-     "sala": "RIO 6",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/avalon-fallen-angels-poster-280x400.jpg"
-  },
-  {
-   "titulo": "El odio",
-   "version": "VOSE",
-   "duracion": 95,
-   "edad": "18",
-   "sesiones": [
-    {
-     "fecha": "2026-12-21",
-     "hora": "18:00",
-     "sala": "RIO 5",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/dqzgnixa0rbadayxvocxehonymt-280x400.webp"
-  },
-  {
-   "titulo": "Deseando amar",
-   "version": "VOSE",
-   "duracion": 95,
-   "edad": "7",
-   "sesiones": [
-    {
-     "fecha": "2026-12-18",
-     "hora": "22:35",
-     "sala": "RIO 4",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/deseando-amar-poster-280x400.jpg"
-  },
-  {
    "titulo": "La invasió dels bàrbars",
    "version": "VOSE",
    "duracion": 117,
@@ -960,6 +837,132 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/captura-de-pantalla-2026-03-16-a-las-14-56-34-280x400.png"
+  },
+  {
+   "titulo": "El odio",
+   "version": "VOSE",
+   "duracion": 95,
+   "edad": "18",
+   "sesiones": [
+    {
+     "fecha": "2026-12-21",
+     "hora": "18:00",
+     "sala": "RIO 5",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/dqzgnixa0rbadayxvocxehonymt-280x400.webp"
+  },
+  {
+   "titulo": "Fallen angels",
+   "version": "VOSE",
+   "duracion": 92,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2026-12-20",
+     "hora": "20:25",
+     "sala": "RIO 6",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/avalon-fallen-angels-poster-280x400.jpg"
+  },
+  {
+   "titulo": "Mi vecino Totoro",
+   "version": "Castellano",
+   "duracion": 86,
+   "edad": "tp",
+   "sesiones": [
+    {
+     "fecha": "2026-12-19",
+     "hora": "15:45",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/mi-vecino-totoro-poster-280x400.png"
+  },
+  {
+   "titulo": "Mulholland Drive",
+   "version": "VOSE",
+   "duracion": 147,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2026-12-17",
+     "hora": "22:30",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/mulholland-drive-a4-280x400.jpg"
+  },
+  {
+   "titulo": "Deseando amar",
+   "version": "VOSE",
+   "duracion": 95,
+   "edad": "7",
+   "sesiones": [
+    {
+     "fecha": "2026-12-18",
+     "hora": "22:35",
+     "sala": "RIO 4",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/deseando-amar-poster-280x400.jpg"
+  },
+  {
+   "titulo": "Querido diario (Caro diario)",
+   "version": "VOSE",
+   "duracion": 96,
+   "edad": "tp",
+   "sesiones": [
+    {
+     "fecha": "2026-12-20",
+     "hora": "20:10",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/caro-diario-poster-1.jpg"
+  },
+  {
+   "titulo": "Tres adioses",
+   "version": "VOSE",
+   "duracion": 120,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2026-12-17",
+     "hora": "18:00",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/01761142433265-280x400.png"
+  },
+  {
+   "titulo": "El ser querido",
+   "version": "Castellano",
+   "duracion": 135,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2026-12-17",
+     "hora": "17:00",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-19",
+     "hora": "22:30",
+     "sala": "RIO 5",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/el-ser-querido-751969963-large-280x400.jpg"
   },
   {
    "titulo": "Love Actually",
@@ -992,7 +995,8 @@ window.CARTELERA = {
      "fecha": "2026-12-18",
      "hora": "22:00",
      "sala": "RIO 5",
-     "cine": "rio"
+     "cine": "rio",
+     "ultimasHasta": 1797458245
     },
     {
      "fecha": "2026-12-19",
@@ -1103,7 +1107,8 @@ window.CARTELERA = {
      "fecha": "2026-12-21",
      "hora": "20:00",
      "sala": "RIO 4",
-     "cine": "rio"
+     "cine": "rio",
+     "ultimasHasta": 1797458282
     }
    ],
    "cartel": "carteles/losquesequedantheholdovers-poster-280x400.jpg"
