@@ -147,6 +147,8 @@ header .logo-ce{position:absolute;left:0;top:0}
 .muchas:has(.escasa) .s b{font-size:16px}
 .muchas:has(.escasa) .s small{font-size:8px}
 .muchas .avisoVenta{grid-column:1/-1;font-size:10px}
+.avisoVenta.ultimas{color:#c40014;background:#fff;border-radius:4px;padding:0 3px;font-weight:600}
+.next .avisoVenta.ultimas{color:#850000;background:transparent;padding:0}
 </style>
 </head>
 <body>
@@ -242,7 +244,7 @@ function render(){
         const ahoraVenta = Date.now() / 1000;
         const estado = s.agotadaHasta > ahoraVenta ? "Sesión agotada"
           : s.ultimasHasta > ahoraVenta ? "Últimas entradas" : "";
-        const aviso = !pasada && estado ? `<span class="avisoVenta">${estado}</span>` : "";
+        const aviso = !pasada && estado ? `<span class="avisoVenta${estado === "Últimas entradas" ? " ultimas" : ""}">${estado}</span>` : "";
         return `<div class="s ${pasada ? "past" : aviso ? "escasa" : ""}"><b>${s.hora}</b><small>${etiqueta}</small>${aviso}</div>`;
       }).join("")}</div>`;
     }).join("");
