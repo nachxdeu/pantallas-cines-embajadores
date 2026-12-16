@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-16",
  "hasta": "2026-12-22",
- "actualizado": "2026-12-16T00:09",
+ "actualizado": "2026-12-16T10:19",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -644,21 +644,6 @@ window.CARTELERA = {
    "cartel": "carteles/reseg906poster-guru-baja-280x400.jpg"
   },
   {
-   "titulo": "Wildwood (El bosque salvaje)",
-   "version": "VOSE",
-   "duracion": 130,
-   "edad": "",
-   "sesiones": [
-    {
-     "fecha": "2026-12-17",
-     "hora": "22:30",
-     "sala": "RIO 5",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/jp00002u-280x400.jpg"
-  },
-  {
    "titulo": "Charlie, el superperro",
    "version": "Castellano",
    "duracion": 91,
@@ -672,6 +657,21 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/charlie-the-wonderdog-658110004-large-280x400.jpg"
+  },
+  {
+   "titulo": "Wildwood (El bosque salvaje)",
+   "version": "VOSE",
+   "duracion": 130,
+   "edad": "",
+   "sesiones": [
+    {
+     "fecha": "2026-12-17",
+     "hora": "22:30",
+     "sala": "RIO 5",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/jp00002u-280x400.jpg"
   },
   {
    "titulo": "Mi vecino Totoro",
@@ -710,21 +710,6 @@ window.CARTELERA = {
    "cartel": "carteles/el-ser-querido-751969963-large-280x400.jpg"
   },
   {
-   "titulo": "Tres adioses",
-   "version": "VOSE",
-   "duracion": 120,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2026-12-17",
-     "hora": "18:00",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/01761142433265-280x400.png"
-  },
-  {
    "titulo": "Mulholland Drive",
    "version": "VOSE",
    "duracion": 147,
@@ -740,19 +725,19 @@ window.CARTELERA = {
    "cartel": "carteles/mulholland-drive-a4-280x400.jpg"
   },
   {
-   "titulo": "Fallen angels",
+   "titulo": "Tres adioses",
    "version": "VOSE",
-   "duracion": 92,
+   "duracion": 120,
    "edad": "12",
    "sesiones": [
     {
-     "fecha": "2026-12-20",
-     "hora": "20:25",
-     "sala": "RIO 6",
-     "cine": "rio"
+     "fecha": "2026-12-17",
+     "hora": "18:00",
+     "sala": "Emb2",
+     "cine": "glorieta"
     }
    ],
-   "cartel": "carteles/avalon-fallen-angels-poster-280x400.jpg"
+   "cartel": "carteles/01761142433265-280x400.png"
   },
   {
    "titulo": "El odio",
@@ -768,6 +753,21 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/dqzgnixa0rbadayxvocxehonymt-280x400.webp"
+  },
+  {
+   "titulo": "Fallen angels",
+   "version": "VOSE",
+   "duracion": 92,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2026-12-20",
+     "hora": "20:25",
+     "sala": "RIO 6",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/avalon-fallen-angels-poster-280x400.jpg"
   },
   {
    "titulo": "Deseando amar",
