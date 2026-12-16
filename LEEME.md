@@ -15,7 +15,7 @@ Todo tiene que estar en la misma carpeta.
 
 ## Verlas en internet (lo más fácil)
 
-Las pantallas están publicadas con GitHub Pages y se actualizan solas cada hora. En el ordenador del cine solo hay que abrir el enlace y ponerlo a pantalla completa (F11):
+Las pantallas están publicadas con GitHub Pages y se recargan automáticamente cada 15 minutos. En el ordenador del cine solo hay que abrir el enlace y ponerlo a pantalla completa (F11):
 
 - Menú con todos los enlaces: https://nachxdeu.github.io/pantallas-cines-embajadores/
 - Hoy: https://nachxdeu.github.io/pantallas-cines-embajadores/pantalla.html
@@ -53,7 +53,7 @@ Necesita Python 3, sin instalar nada más. Si la web no responde, deja la cartel
 
 ## Actualización automática (GitHub Actions)
 
-En GitHub, la Action `.github/workflows/actualizar-cartelera.yml` ejecuta el script **cada hora** y sube a este repositorio la cartelera y los carteles nuevos. Solo hace commit si algo ha cambiado.
+En GitHub, la Action `.github/workflows/actualizar-cartelera.yml` ejecuta el script **cada 15 minutos** (minutos 07, 22, 37 y 52, sujetos a retrasos de GitHub) y sube a este repositorio la cartelera y los carteles nuevos. Solo hace commit si algo ha cambiado.
 
 - **Ver cómo va:** pestaña **Actions** → "Actualizar cartelera".
 - **Lanzarla a mano:** botón **Run workflow**.
