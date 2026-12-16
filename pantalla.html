@@ -309,8 +309,13 @@ function tick(){
 
 function fit(){
   const stage = document.getElementById("stage");
-  const s = Math.min(innerWidth / stage.offsetWidth, innerHeight / stage.offsetHeight);
-  document.getElementById("stage").style.transform = `translate(-50%,-50%) scale(${s})`;
+  // El borde superior físico del televisor queda a la izquierda o derecha.
+  const borde = horizontal ? null : params.get("tv");
+  const giro = borde === "izquierda" ? 90 : borde === "derecha" ? -90 : 0;
+  const ancho = giro ? stage.offsetHeight : stage.offsetWidth;
+  const alto = giro ? stage.offsetWidth : stage.offsetHeight;
+  const s = Math.min(innerWidth / ancho, innerHeight / alto);
+  stage.style.transform = `translate(-50%,-50%) rotate(${giro}deg) scale(${s})`;
 }
 addEventListener("resize", fit);
 fit(); tick();
