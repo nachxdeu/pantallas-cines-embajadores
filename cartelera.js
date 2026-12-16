@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-16",
  "hasta": "2026-12-22",
- "actualizado": "2026-12-16T13:12",
+ "actualizado": "2026-12-16T16:08",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -302,6 +302,12 @@ window.CARTELERA = {
      "fecha": "2026-12-19",
      "hora": "12:00",
      "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-19",
+     "hora": "12:00",
+     "sala": "RIO 6",
      "cine": "rio"
     },
     {
