@@ -2,8 +2,8 @@ name: Actualizar y publicar cartelera
 
 on:
   schedule:
-    # Cada hora, a y 7 (GitHub usa la hora UTC; el día lo calcula el script en hora de Madrid)
-    - cron: "7 * * * *"
+    # Cada 15 minutos (GitHub usa la hora UTC; el día lo calcula el script en hora de Madrid)
+    - cron: "7,22,37,52 * * * *"
   push:
     branches: [main]      # al subir cambios, se publican enseguida
   workflow_dispatch: {}   # botón "Run workflow" para lanzarla a mano
