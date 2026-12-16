@@ -239,8 +239,10 @@ function render(){
       return `<div class="cell ${i === 0 ? "hoy" : ""} ${ses.length > 1 ? "varias" : ""} ${ses.length > 4 ? "muchas" : ""}">${ses.map(s => {
         const pasada = i === 0 && toMin(s.hora) < now;
         const etiqueta = sala(s.sala);   // Salas 1-3 = Glorieta, 4-6 = Río
-        const aviso = !pasada && s.ultimasHasta > Date.now() / 1000
-          ? '<span class="avisoVenta">Últimas entradas</span>' : "";
+        const ahoraVenta = Date.now() / 1000;
+        const estado = s.agotadaHasta > ahoraVenta ? "Sesión agotada"
+          : s.ultimasHasta > ahoraVenta ? "Últimas entradas" : "";
+        const aviso = !pasada && estado ? `<span class="avisoVenta">${estado}</span>` : "";
         return `<div class="s ${pasada ? "past" : aviso ? "escasa" : ""}"><b>${s.hora}</b><small>${etiqueta}</small>${aviso}</div>`;
       }).join("")}</div>`;
     }).join("");
