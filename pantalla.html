@@ -173,6 +173,8 @@ header .logo-ce{position:absolute;left:0;top:0}
 .times.muchas:has(.avisoVenta) .t{flex-direction:column;gap:2px;justify-content:center;padding:3px 6px}
 .times.muchas:has(.avisoVenta) .t b{font-size:26px}
 .times.muchas:has(.avisoVenta) .avisoVenta{font-size:12px}
+.avisoVenta.ultimas{color:#c40014;background:#fff;border-radius:4px;padding:0 3px;font-weight:600}
+.next .avisoVenta.ultimas{color:#850000;background:transparent;padding:0}
 </style>
 </head>
 <body>
@@ -282,7 +284,7 @@ function render(){
         const ahoraVenta = Date.now() / 1000;
         const estado = s.agotadaHasta > ahoraVenta ? "Sesión agotada"
           : s.ultimasHasta > ahoraVenta ? "Últimas entradas" : "";
-        const aviso = m >= now && estado ? `<span class="avisoVenta">${estado}</span>` : "";
+        const aviso = m >= now && estado ? `<span class="avisoVenta${estado === "Últimas entradas" ? " ultimas" : ""}">${estado}</span>` : "";
         return `<div class="t ${cls}"><b>${s.hora}</b>${aviso ? `<span class="infoVenta"><small>${sala(s.sala)}</small>${aviso}</span>` : `<small>${sala(s.sala)}</small>`}</div>`;
       }).join("");
       return `<article class="film">
