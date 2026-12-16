@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-16",
  "hasta": "2026-12-22",
- "actualizado": "2026-12-16T10:19",
+ "actualizado": "2026-12-16T11:10",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -740,21 +740,6 @@ window.CARTELERA = {
    "cartel": "carteles/01761142433265-280x400.png"
   },
   {
-   "titulo": "El odio",
-   "version": "VOSE",
-   "duracion": 95,
-   "edad": "18",
-   "sesiones": [
-    {
-     "fecha": "2026-12-21",
-     "hora": "18:00",
-     "sala": "RIO 5",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/dqzgnixa0rbadayxvocxehonymt-280x400.webp"
-  },
-  {
    "titulo": "Fallen angels",
    "version": "VOSE",
    "duracion": 92,
@@ -768,6 +753,21 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/avalon-fallen-angels-poster-280x400.jpg"
+  },
+  {
+   "titulo": "El odio",
+   "version": "VOSE",
+   "duracion": 95,
+   "edad": "18",
+   "sesiones": [
+    {
+     "fecha": "2026-12-21",
+     "hora": "18:00",
+     "sala": "RIO 5",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/dqzgnixa0rbadayxvocxehonymt-280x400.webp"
   },
   {
    "titulo": "Deseando amar",
@@ -884,21 +884,6 @@ window.CARTELERA = {
    "cartel": "carteles/flow-280x400.jpg"
   },
   {
-   "titulo": "La oveja Shaun: Misión calabaza",
-   "version": "Castellano",
-   "duracion": 80,
-   "edad": "tp",
-   "sesiones": [
-    {
-     "fecha": "2026-12-20",
-     "hora": "12:00",
-     "sala": "RIO 6",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/shaun-the-sheep-the-beast-of-mossy-bottom-361959803-large-1-280x400.jpg"
-  },
-  {
    "titulo": "Domingo de clásicos: Bailar en la oscuridad",
    "version": "VOSE",
    "duracion": 140,
@@ -912,6 +897,21 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/dancer-in-the-dark-526263578-large-280x400.jpg"
+  },
+  {
+   "titulo": "La oveja Shaun: Misión calabaza",
+   "version": "Castellano",
+   "duracion": 80,
+   "edad": "tp",
+   "sesiones": [
+    {
+     "fecha": "2026-12-20",
+     "hora": "12:00",
+     "sala": "RIO 6",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/shaun-the-sheep-the-beast-of-mossy-bottom-361959803-large-1-280x400.jpg"
   },
   {
    "titulo": "Palestina en pantalla: No Other Land",
