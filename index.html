@@ -46,6 +46,9 @@ header .logo-ce{position:absolute;left:0;top:0}
 .menu a:hover,.menu a:focus-visible{background:#900454}
 .menu a span{font-size:13px}
 @media(max-width:520px){.menu a span{display:none}.menu h2{font-size:12px}}
+.tv{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:8px;align-items:center}
+.tv a{text-align:center;margin:0;padding:12px 4px}
+@media(max-width:420px){.tv{font-size:14px}}
 </style>
 </head>
 <body class="menu">
@@ -58,6 +61,14 @@ header .logo-ce{position:absolute;left:0;top:0}
   <a href="pantalla.html">Los dos cines <span>→</span></a>
   <a href="pantalla.html?cine=glorieta">Solo Glorieta <span>→</span></a>
   <a href="pantalla.html?cine=rio">Solo Río <span>→</span></a>
+
+  <h2>Sesiones de hoy · TV girada en vertical</h2>
+  <p>Mirando la tele de frente, ¿a qué lado ha quedado el borde que antes estaba arriba?</p>
+  <div class="tv">
+    <strong>Los dos cines</strong><a href="pantalla.html?tv=izquierda">Izquierda</a><a href="pantalla.html?tv=derecha">Derecha</a>
+    <strong>Glorieta</strong><a href="pantalla.html?cine=glorieta&amp;tv=izquierda">Izquierda</a><a href="pantalla.html?cine=glorieta&amp;tv=derecha">Derecha</a>
+    <strong>Río</strong><a href="pantalla.html?cine=rio&amp;tv=izquierda">Izquierda</a><a href="pantalla.html?cine=rio&amp;tv=derecha">Derecha</a>
+  </div>
 
   <h2>Sesiones de hoy · pantalla horizontal</h2>
   <a href="pantalla.html?cine=rio&amp;formato=horizontal">Solo Río <span>16:9</span></a>
