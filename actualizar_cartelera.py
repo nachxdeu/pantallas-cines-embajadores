@@ -150,24 +150,29 @@ def leer_cartelera(pagina, hoy):
 
 
 
-def ultimas(mapa, ses):
+def aviso_venta(mapa, ses):
     fecha = dt.date.fromisoformat(ses["fecha"]).strftime("%d/%m/%Y")
     if not re.search(re.escape(fecha) + r"</b>.{0,180}?>" + re.escape(ses["hora"]) + r"</b>", mapa, re.S):
-        return False
+        return None
     # Solo plazas del plano de esta sesión, nunca los iconos de la leyenda.
     plazas = {}
     for tag, clase in re.findall(r'(<a\b[^>]*\bdata-fila="[^"]+"[^>]*>)\s*<g\b[^>]*class="([^"]+)"', mapa):
         a = atributos(tag)
         if not a.get("id") or a.get("sala") != ses["sala"]:
-            return False
+            return None
         tipo = set(clase.split()) & {"butaca1", "butaca2", "butaca-minusvalidos", "butaca-bloqueada"}
         if len(tipo) != 1 or a["id"] in plazas:
-            return False
+            return None
         plazas[a["id"]] = tipo.pop()
     if len(plazas) != mapa.count('data-fila="'):
-        return False
+        return None
     libres = sum(t in ("butaca1", "butaca-minusvalidos") for t in plazas.values())
-    return 0 < 10 * libres < len(plazas)
+    # Una sala sin mapa o con plazas bloqueadas no confirma un lleno.
+    if plazas and all(t == "butaca2" for t in plazas.values()):
+        return "agotadaHasta"
+    if 0 < 10 * libres < len(plazas):
+        return "ultimasHasta"
+    return None
 
 
 def consultar_disponibilidad(peliculas):
@@ -176,7 +181,7 @@ def consultar_disponibilidad(peliculas):
     anteriores = datos_actuales() or {}
     def clave(s):
         return (s["fecha"], s["hora"], s["sala"])
-    conocidas = {clave(s): s.get("ultimasHasta", 0) for p in anteriores.get("peliculas", []) for s in p["sesiones"]}
+    conocidas = {clave(s): (s.get("ultimasHasta") or s.get("agotadaHasta")) for p in anteriores.get("peliculas", []) for s in p["sesiones"]}
     turno = ahora.minute // 15
     pendientes = []
     for p in peliculas:
@@ -195,8 +200,9 @@ def consultar_disponibilidad(peliculas):
         url = f"https://www.reservaentradas.com/entrada/sessionone/buy/{cine}/tickets/{codigo}"
         try:
             mapa = descargar(url, intentos=1).decode("utf-8", errors="replace")
-            if ultimas(mapa, ses):
-                ses["ultimasHasta"] = int(time.time()) + 2700
+            aviso = aviso_venta(mapa, ses)
+            if aviso:
+                ses[aviso] = int(time.time()) + 2700
             errores = 0
         except Exception as exc:
             log(f"Aviso: no se pudo consultar la disponibilidad de {codigo}: {exc}")
