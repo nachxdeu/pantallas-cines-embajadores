@@ -135,6 +135,18 @@ header .logo-ce{position:absolute;left:0;top:0}
 .menu a:hover,.menu a:focus-visible{background:#900454}
 .menu a span{font-size:13px}
 @media(max-width:520px){.menu a span{display:none}.menu h2{font-size:12px}}
+.s.escasa{background:#82104f;color:white;box-shadow:inset 0 0 0 1px #ff96cd}
+.s.escasa small{color:white}
+.avisoVenta{font:500 13px/1.1 Oswald,sans-serif;white-space:nowrap}
+.varias:has(.escasa){gap:2px;padding:2px}
+.varias:has(.escasa) .s{padding:1px 0}
+.varias:has(.escasa) .s b{font-size:20px}
+.varias:has(.escasa) .s small{font-size:10px;margin-top:0}
+.varias .avisoVenta{font-size:11px}
+.muchas:has(.escasa) .s{display:grid;grid-template-columns:auto auto;gap:1px 3px}
+.muchas:has(.escasa) .s b{font-size:16px}
+.muchas:has(.escasa) .s small{font-size:8px}
+.muchas .avisoVenta{grid-column:1/-1;font-size:10px}
 </style>
 </head>
 <body>
@@ -227,7 +239,9 @@ function render(){
       return `<div class="cell ${i === 0 ? "hoy" : ""} ${ses.length > 1 ? "varias" : ""} ${ses.length > 4 ? "muchas" : ""}">${ses.map(s => {
         const pasada = i === 0 && toMin(s.hora) < now;
         const etiqueta = sala(s.sala);   // Salas 1-3 = Glorieta, 4-6 = Río
-        return `<div class="s ${pasada ? "past" : ""}"><b>${s.hora}</b><small>${etiqueta}</small></div>`;
+        const aviso = !pasada && s.ultimasHasta > Date.now() / 1000
+          ? '<span class="avisoVenta">Últimas entradas</span>' : "";
+        return `<div class="s ${pasada ? "past" : aviso ? "escasa" : ""}"><b>${s.hora}</b><small>${etiqueta}</small>${aviso}</div>`;
       }).join("")}</div>`;
     }).join("");
     return `<div class="grid row">
