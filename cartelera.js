@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-16",
  "hasta": "2026-12-22",
- "actualizado": "2026-12-16T16:20",
+ "actualizado": "2026-12-16T16:24",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -134,14 +134,15 @@ window.CARTELERA = {
      "fecha": "2026-12-16",
      "hora": "18:20",
      "sala": "Emb3",
-     "cine": "glorieta"
+     "cine": "glorieta",
+     "ultimasHasta": 1797437315
     },
     {
      "fecha": "2026-12-16",
      "hora": "20:00",
      "sala": "Emb1",
      "cine": "glorieta",
-     "ultimasHasta": 1797437047
+     "ultimasHasta": 1797437321
     },
     {
      "fecha": "2026-12-17",
@@ -718,7 +719,7 @@ window.CARTELERA = {
      "hora": "19:45",
      "sala": "RIO 6",
      "cine": "rio",
-     "ultimasHasta": 1797437045
+     "ultimasHasta": 1797437319
     },
     {
      "fecha": "2026-12-17",
