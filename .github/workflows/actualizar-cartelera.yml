@@ -25,6 +25,9 @@ jobs:
       TZ: Europe/Madrid
     steps:
       - uses: actions/checkout@v4
+        # Las ejecuciones en cola deben incluir la cartelera de la ejecución anterior.
+        with:
+          ref: main
 
       - name: Leer la web y regenerar la cartelera
         # si la web del cine falla, se publica la última cartelera que había
