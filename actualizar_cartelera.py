@@ -107,7 +107,8 @@ def leer_cartelera(pagina, hoy):
             continue
 
         sesiones, vistas = [], set()
-        for tag in re.findall(r"<p\s[^>]*data-hora=[^>]*>", bloque, flags=re.S):
+        for fila in re.finditer(r"<p\s[^>]*data-hora=[^>]*>", bloque, flags=re.S):
+            tag = fila.group()
             a = atributos(tag)
             fecha = fecha_de(a.get("dia", ""), hoy)
             if not fecha or not (hoy <= fecha <= fin) or not a.get("hora"):
@@ -118,6 +119,9 @@ def leer_cartelera(pagina, hoy):
             clave = (ses["fecha"], ses["hora"], ses["sala"])
             if clave not in vistas:
                 vistas.add(clave)
+                enlace = re.match(r'\s*<a\b[^>]*href="https://www\.reservaentradas\.com/entrada/madrid/(cineembajadores(?:rio)?)/[^/"]+/(\d+)/?"', bloque[fila.end():])
+                if enlace:
+                    ses["_venta"] = enlace.groups()
                 sesiones.append(ses)
         if not sesiones:
             continue
@@ -144,6 +148,62 @@ def leer_cartelera(pagina, hoy):
         })
     return peliculas
 
+
+
+def ultimas(mapa, ses):
+    fecha = dt.date.fromisoformat(ses["fecha"]).strftime("%d/%m/%Y")
+    if not re.search(re.escape(fecha) + r"</b>.{0,180}?>" + re.escape(ses["hora"]) + r"</b>", mapa, re.S):
+        return False
+    # Solo plazas del plano de esta sesión, nunca los iconos de la leyenda.
+    plazas = {}
+    for tag, clase in re.findall(r'(<a\b[^>]*\bdata-fila="[^"]+"[^>]*>)\s*<g\b[^>]*class="([^"]+)"', mapa):
+        a = atributos(tag)
+        if not a.get("id") or a.get("sala") != ses["sala"]:
+            return False
+        tipo = set(clase.split()) & {"butaca1", "butaca2", "butaca-minusvalidos", "butaca-bloqueada"}
+        if len(tipo) != 1 or a["id"] in plazas:
+            return False
+        plazas[a["id"]] = tipo.pop()
+    if len(plazas) != mapa.count('data-fila="'):
+        return False
+    libres = sum(t in ("butaca1", "butaca-minusvalidos") for t in plazas.values())
+    return 0 < 10 * libres < len(plazas)
+
+
+def consultar_disponibilidad(peliculas):
+    ahora = dt.datetime.now()
+    limite = time.monotonic() + 300
+    anteriores = datos_actuales() or {}
+    def clave(s):
+        return (s["fecha"], s["hora"], s["sala"])
+    conocidas = {clave(s): s.get("ultimasHasta", 0) for p in anteriores.get("peliculas", []) for s in p["sesiones"]}
+    turno = ahora.minute // 15
+    pendientes = []
+    for p in peliculas:
+        for s in p["sesiones"]:
+            venta = s.pop("_venta", None)
+            inicio = dt.datetime.fromisoformat(s["fecha"] + "T" + s["hora"])
+            if venta and inicio > ahora:
+                if (inicio.date() == ahora.date() or conocidas.get(clave(s))
+                        or clave(s) not in conocidas or int(venta[1]) % 4 == turno):
+                    pendientes.append((inicio, venta, s))
+    errores = 0
+    for inicio, (cine, codigo), ses in sorted(pendientes, key=lambda x: x[0]):
+        if time.monotonic() > limite or errores >= 4:
+            log("Disponibilidad parcial. Se mantienen los horarios sin avisos no verificados.")
+            break
+        url = f"https://www.reservaentradas.com/entrada/sessionone/buy/{cine}/tickets/{codigo}"
+        try:
+            mapa = descargar(url, intentos=1).decode("utf-8", errors="replace")
+            if ultimas(mapa, ses):
+                ses["ultimasHasta"] = int(time.time()) + 2700
+            errores = 0
+        except Exception as exc:
+            log(f"Aviso: no se pudo consultar la disponibilidad de {codigo}: {exc}")
+            errores += 1
+            if getattr(exc, "code", None) in (403, 429):
+                break
+        time.sleep(0.7)
 
 def bajar_carteles(peliculas):
     os.makedirs(CARTELES, exist_ok=True)
@@ -228,6 +288,7 @@ def main():
             return 2
         log(f"Aviso: no hay sesiones del {dia:%d/%m} en adelante.")
 
+    consultar_disponibilidad(peliculas)
     usados = bajar_carteles(peliculas)
     borrar_carteles_sin_usar(usados)
     n = sum(len(p["sesiones"]) for p in peliculas)
