@@ -170,7 +170,7 @@ def aviso_venta(mapa, ses):
     # Una sala sin mapa o con plazas bloqueadas no confirma un lleno.
     if plazas and all(t == "butaca2" for t in plazas.values()):
         return "agotadaHasta"
-    if 0 < 10 * libres < len(plazas):
+    if 0 < 4 * libres <= len(plazas):
         return "ultimasHasta"
     return None
 
