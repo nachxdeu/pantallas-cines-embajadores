@@ -279,8 +279,10 @@ function render(){
       const tiempos = ses.map(s => {
         const m = toMin(s.hora);
         const cls = m < now ? "past" : (siguientePorSala.get(sala(s.sala)) === s ? "next" : "");
-        const aviso = m >= now && s.ultimasHasta > Date.now() / 1000
-          ? '<span class="avisoVenta">Últimas entradas</span>' : "";
+        const ahoraVenta = Date.now() / 1000;
+        const estado = s.agotadaHasta > ahoraVenta ? "Sesión agotada"
+          : s.ultimasHasta > ahoraVenta ? "Últimas entradas" : "";
+        const aviso = m >= now && estado ? `<span class="avisoVenta">${estado}</span>` : "";
         return `<div class="t ${cls}"><b>${s.hora}</b>${aviso ? `<span class="infoVenta"><small>${sala(s.sala)}</small>${aviso}</span>` : `<small>${sala(s.sala)}</small>`}</div>`;
       }).join("");
       return `<article class="film">
