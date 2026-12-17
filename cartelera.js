@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-17",
  "hasta": "2026-12-23",
- "actualizado": "2026-12-17T08:51",
+ "actualizado": "2026-12-17T15:41",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -164,7 +164,8 @@ window.CARTELERA = {
      "fecha": "2026-12-17",
      "hora": "19:55",
      "sala": "Emb1",
-     "cine": "glorieta"
+     "cine": "glorieta",
+     "ultimasHasta": 1797521113
     },
     {
      "fecha": "2026-12-17",
@@ -288,6 +289,18 @@ window.CARTELERA = {
      "hora": "18:15",
      "sala": "RIO 5",
      "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-22",
+     "hora": "16:10",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "15:50",
+     "sala": "RIO 5",
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/animal-farm-249591155-large-280x400.jpg"
@@ -326,7 +339,8 @@ window.CARTELERA = {
      "fecha": "2026-12-19",
      "hora": "12:00",
      "sala": "RIO 4",
-     "cine": "rio"
+     "cine": "rio",
+     "ultimasHasta": 1797521139
     },
     {
      "fecha": "2026-12-19",
@@ -372,12 +386,6 @@ window.CARTELERA = {
     },
     {
      "fecha": "2026-12-23",
-     "hora": "17:30",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-23",
      "hora": "19:00",
      "sala": "RIO 6",
      "cine": "rio"
@@ -413,6 +421,18 @@ window.CARTELERA = {
      "fecha": "2026-12-20",
      "hora": "16:00",
      "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-22",
+     "hora": "18:10",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "17:30",
+     "sala": "Emb2",
      "cine": "glorieta"
     }
    ],
@@ -671,12 +691,6 @@ window.CARTELERA = {
      "cine": "rio"
     },
     {
-     "fecha": "2026-12-22",
-     "hora": "17:15",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
-    {
      "fecha": "2026-12-23",
      "hora": "17:50",
      "sala": "RIO 5",
@@ -848,21 +862,6 @@ window.CARTELERA = {
    "cartel": "carteles/captura-de-pantalla-2026-03-16-a-las-14-56-34-280x400.png"
   },
   {
-   "titulo": "The Doom Generation",
-   "version": "VOSE",
-   "duracion": 85,
-   "edad": "18",
-   "sesiones": [
-    {
-     "fecha": "2026-12-23",
-     "hora": "22:25",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/the-doom-generation-101719930-large-280x400.jpg"
-  },
-  {
    "titulo": "Mi vecino Totoro",
    "version": "Castellano",
    "duracion": 86,
@@ -893,19 +892,19 @@ window.CARTELERA = {
    "cartel": "carteles/mulholland-drive-a4-280x400.jpg"
   },
   {
-   "titulo": "Fallen angels",
+   "titulo": "The Doom Generation",
    "version": "VOSE",
-   "duracion": 92,
-   "edad": "12",
+   "duracion": 85,
+   "edad": "18",
    "sesiones": [
     {
-     "fecha": "2026-12-20",
-     "hora": "20:25",
-     "sala": "RIO 6",
-     "cine": "rio"
+     "fecha": "2026-12-23",
+     "hora": "22:25",
+     "sala": "Emb3",
+     "cine": "glorieta"
     }
    ],
-   "cartel": "carteles/avalon-fallen-angels-poster-280x400.jpg"
+   "cartel": "carteles/the-doom-generation-101719930-large-280x400.jpg"
   },
   {
    "titulo": "Cabeza borradora",
@@ -1014,14 +1013,14 @@ window.CARTELERA = {
      "hora": "20:00",
      "sala": "RIO 6",
      "cine": "rio",
-     "ultimasHasta": 1797496498
+     "ultimasHasta": 1797521114
     },
     {
      "fecha": "2026-12-18",
      "hora": "22:00",
      "sala": "RIO 5",
      "cine": "rio",
-     "ultimasHasta": 1797496522
+     "ultimasHasta": 1797521135
     },
     {
      "fecha": "2026-12-19",
@@ -1058,7 +1057,13 @@ window.CARTELERA = {
      "hora": "19:30",
      "sala": "RIO 4",
      "cine": "rio",
-     "ultimasHasta": 1797496494
+     "ultimasHasta": 1797521111
+    },
+    {
+     "fecha": "2026-12-20",
+     "hora": "20:25",
+     "sala": "RIO 6",
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/love-actually-849925964-large-280x400.jpg"
@@ -1149,7 +1154,7 @@ window.CARTELERA = {
      "hora": "20:00",
      "sala": "RIO 4",
      "cine": "rio",
-     "ultimasHasta": 1797496553
+     "ultimasHasta": 1797521162
     }
    ],
    "cartel": "carteles/losquesequedantheholdovers-poster-280x400.jpg"
