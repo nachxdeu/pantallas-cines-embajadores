@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-17",
  "hasta": "2026-12-23",
- "actualizado": "2026-12-17T15:41",
+ "actualizado": "2026-12-17T20:26",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -164,8 +164,7 @@ window.CARTELERA = {
      "fecha": "2026-12-17",
      "hora": "19:55",
      "sala": "Emb1",
-     "cine": "glorieta",
-     "ultimasHasta": 1797521113
+     "cine": "glorieta"
     },
     {
      "fecha": "2026-12-17",
@@ -340,7 +339,7 @@ window.CARTELERA = {
      "hora": "12:00",
      "sala": "RIO 4",
      "cine": "rio",
-     "ultimasHasta": 1797521139
+     "ultimasHasta": 1797538207
     },
     {
      "fecha": "2026-12-19",
@@ -907,21 +906,6 @@ window.CARTELERA = {
    "cartel": "carteles/the-doom-generation-101719930-large-280x400.jpg"
   },
   {
-   "titulo": "Cabeza borradora",
-   "version": "VOSE",
-   "duracion": 86,
-   "edad": "18",
-   "sesiones": [
-    {
-     "fecha": "2026-12-23",
-     "hora": "16:00",
-     "sala": "RIO 5",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/poster-cabeza-borradora-280x400.webp"
-  },
-  {
    "titulo": "El odio",
    "version": "VOSE",
    "duracion": 95,
@@ -1012,15 +996,14 @@ window.CARTELERA = {
      "fecha": "2026-12-17",
      "hora": "20:00",
      "sala": "RIO 6",
-     "cine": "rio",
-     "ultimasHasta": 1797521114
+     "cine": "rio"
     },
     {
      "fecha": "2026-12-18",
      "hora": "22:00",
      "sala": "RIO 5",
      "cine": "rio",
-     "ultimasHasta": 1797521135
+     "ultimasHasta": 1797538204
     },
     {
      "fecha": "2026-12-19",
@@ -1056,8 +1039,7 @@ window.CARTELERA = {
      "fecha": "2026-12-17",
      "hora": "19:30",
      "sala": "RIO 4",
-     "cine": "rio",
-     "ultimasHasta": 1797521111
+     "cine": "rio"
     },
     {
      "fecha": "2026-12-20",
@@ -1108,7 +1090,8 @@ window.CARTELERA = {
      "fecha": "2026-12-20",
      "hora": "12:00",
      "sala": "RIO 4",
-     "cine": "rio"
+     "cine": "rio",
+     "ultimasHasta": 1797538230
     }
    ],
    "cartel": "carteles/las-maestras-de-la-republica-737093307-large-280x400.jpg"
@@ -1154,7 +1137,7 @@ window.CARTELERA = {
      "hora": "20:00",
      "sala": "RIO 4",
      "cine": "rio",
-     "ultimasHasta": 1797521162
+     "ultimasHasta": 1797538247
     }
    ],
    "cartel": "carteles/losquesequedantheholdovers-poster-280x400.jpg"
