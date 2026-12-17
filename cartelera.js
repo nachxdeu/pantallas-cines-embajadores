@@ -1,8 +1,8 @@
 // Generado automáticamente por actualizar_cartelera.py. No editar a mano.
 window.CARTELERA = {
- "fecha": "2026-12-16",
- "hasta": "2026-12-22",
- "actualizado": "2026-12-16T22:13",
+ "fecha": "2026-12-17",
+ "hasta": "2026-12-23",
+ "actualizado": "2026-12-17T02:50",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -111,6 +111,30 @@ window.CARTELERA = {
      "hora": "22:15",
      "sala": "Emb1",
      "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "16:10",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "17:40",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "20:30",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "21:20",
+     "sala": "RIO 6",
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/dune-parte-tres-280x400.jpg"
@@ -136,18 +160,6 @@ window.CARTELERA = {
    "duracion": 126,
    "edad": "16",
    "sesiones": [
-    {
-     "fecha": "2026-12-16",
-     "hora": "18:20",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-16",
-     "hora": "20:00",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2026-12-17",
      "hora": "19:55",
@@ -231,6 +243,24 @@ window.CARTELERA = {
      "hora": "22:10",
      "sala": "Emb3",
      "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "17:40",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "20:00",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "22:30",
+     "sala": "Emb1",
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/club-kid-poester-globos-de-oro-baja-1-280x400.jpg"
@@ -268,18 +298,6 @@ window.CARTELERA = {
    "duracion": 115,
    "edad": "7",
    "sesiones": [
-    {
-     "fecha": "2026-12-16",
-     "hora": "16:05",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-16",
-     "hora": "20:00",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
     {
      "fecha": "2026-12-17",
      "hora": "17:15",
@@ -351,6 +369,24 @@ window.CARTELERA = {
      "hora": "17:40",
      "sala": "Emb1",
      "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "17:30",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "19:00",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "22:30",
+     "sala": "RIO 5",
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/p-eldirector-1-280x400.jpg"
@@ -361,12 +397,6 @@ window.CARTELERA = {
    "duracion": 90,
    "edad": "",
    "sesiones": [
-    {
-     "fecha": "2026-12-16",
-     "hora": "17:00",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
     {
      "fecha": "2026-12-19",
      "hora": "16:00",
@@ -394,18 +424,6 @@ window.CARTELERA = {
    "duracion": 118,
    "edad": "16",
    "sesiones": [
-    {
-     "fecha": "2026-12-16",
-     "hora": "16:00",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-16",
-     "hora": "20:05",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2026-12-17",
      "hora": "17:45",
@@ -471,6 +489,18 @@ window.CARTELERA = {
      "hora": "22:25",
      "sala": "Emb2",
      "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "20:10",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "22:15",
+     "sala": "Emb2",
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/wild-horse-nine-280x400.jpg"
@@ -496,24 +526,6 @@ window.CARTELERA = {
    "duracion": 82,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-16",
-     "hora": "16:00",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-16",
-     "hora": "18:15",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-16",
-     "hora": "20:40",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2026-12-17",
      "hora": "17:45",
@@ -585,6 +597,18 @@ window.CARTELERA = {
      "hora": "20:45",
      "sala": "Emb2",
      "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "16:00",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "20:50",
+     "sala": "RIO 5",
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/images-1-280x400.jpeg"
@@ -610,18 +634,6 @@ window.CARTELERA = {
    "duracion": 159,
    "edad": "16",
    "sesiones": [
-    {
-     "fecha": "2026-12-16",
-     "hora": "17:00",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-16",
-     "hora": "19:10",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
     {
      "fecha": "2026-12-17",
      "hora": "17:00",
@@ -663,6 +675,12 @@ window.CARTELERA = {
      "hora": "17:15",
      "sala": "RIO 6",
      "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "17:50",
+     "sala": "RIO 5",
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/lbn-ruinas-70x100-edit-003-280x400.jpg"
@@ -673,12 +691,6 @@ window.CARTELERA = {
    "duracion": 136,
    "edad": "16",
    "sesiones": [
-    {
-     "fecha": "2026-12-16",
-     "hora": "19:45",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
     {
      "fecha": "2026-12-17",
      "hora": "22:00",
@@ -700,6 +712,12 @@ window.CARTELERA = {
     {
      "fecha": "2026-12-22",
      "hora": "16:00",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-23",
+     "hora": "19:45",
      "sala": "Emb2",
      "cine": "glorieta"
     }
@@ -747,24 +765,15 @@ window.CARTELERA = {
      "hora": "18:30",
      "sala": "Emb2",
      "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/el-mal-padre-632788069-large-1-280x400.jpg"
-  },
-  {
-   "titulo": "Gurú",
-   "version": "VOSE",
-   "duracion": 124,
-   "edad": "16",
-   "sesiones": [
+    },
     {
-     "fecha": "2026-12-16",
-     "hora": "17:45",
-     "sala": "Emb2",
+     "fecha": "2026-12-23",
+     "hora": "17:55",
+     "sala": "Emb3",
      "cine": "glorieta"
     }
    ],
-   "cartel": "carteles/reseg906poster-guru-baja-280x400.jpg"
+   "cartel": "carteles/el-mal-padre-632788069-large-1-280x400.jpg"
   },
   {
    "titulo": "Wildwood (El bosque salvaje)",
@@ -839,34 +848,19 @@ window.CARTELERA = {
    "cartel": "carteles/captura-de-pantalla-2026-03-16-a-las-14-56-34-280x400.png"
   },
   {
-   "titulo": "El odio",
+   "titulo": "The Doom Generation",
    "version": "VOSE",
-   "duracion": 95,
+   "duracion": 85,
    "edad": "18",
    "sesiones": [
     {
-     "fecha": "2026-12-21",
-     "hora": "18:00",
-     "sala": "RIO 5",
-     "cine": "rio"
+     "fecha": "2026-12-23",
+     "hora": "22:25",
+     "sala": "Emb3",
+     "cine": "glorieta"
     }
    ],
-   "cartel": "carteles/dqzgnixa0rbadayxvocxehonymt-280x400.webp"
-  },
-  {
-   "titulo": "Fallen angels",
-   "version": "VOSE",
-   "duracion": 92,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2026-12-20",
-     "hora": "20:25",
-     "sala": "RIO 6",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/avalon-fallen-angels-poster-280x400.jpg"
+   "cartel": "carteles/the-doom-generation-101719930-large-280x400.jpg"
   },
   {
    "titulo": "Mi vecino Totoro",
@@ -897,6 +891,51 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/mulholland-drive-a4-280x400.jpg"
+  },
+  {
+   "titulo": "Fallen angels",
+   "version": "VOSE",
+   "duracion": 92,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2026-12-20",
+     "hora": "20:25",
+     "sala": "RIO 6",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/avalon-fallen-angels-poster-280x400.jpg"
+  },
+  {
+   "titulo": "Cabeza borradora",
+   "version": "VOSE",
+   "duracion": 86,
+   "edad": "18",
+   "sesiones": [
+    {
+     "fecha": "2026-12-23",
+     "hora": "16:00",
+     "sala": "RIO 5",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/poster-cabeza-borradora-280x400.webp"
+  },
+  {
+   "titulo": "El odio",
+   "version": "VOSE",
+   "duracion": 95,
+   "edad": "18",
+   "sesiones": [
+    {
+     "fecha": "2026-12-21",
+     "hora": "18:00",
+     "sala": "RIO 5",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/dqzgnixa0rbadayxvocxehonymt-280x400.webp"
   },
   {
    "titulo": "Deseando amar",
@@ -965,21 +1004,6 @@ window.CARTELERA = {
    "cartel": "carteles/el-ser-querido-751969963-large-280x400.jpg"
   },
   {
-   "titulo": "Love Actually",
-   "version": "VOSE",
-   "duracion": 128,
-   "edad": "tp",
-   "sesiones": [
-    {
-     "fecha": "2026-12-17",
-     "hora": "19:30",
-     "sala": "RIO 4",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/love-actually-849925964-large-280x400.jpg"
-  },
-  {
    "titulo": "Cometiendo aciertos",
    "version": "Castellano",
    "duracion": null,
@@ -989,14 +1013,15 @@ window.CARTELERA = {
      "fecha": "2026-12-17",
      "hora": "20:00",
      "sala": "RIO 6",
-     "cine": "rio"
+     "cine": "rio",
+     "ultimasHasta": 1797474861
     },
     {
      "fecha": "2026-12-18",
      "hora": "22:00",
      "sala": "RIO 5",
      "cine": "rio",
-     "ultimasHasta": 1797458245
+     "ultimasHasta": 1797474882
     },
     {
      "fecha": "2026-12-19",
@@ -1021,6 +1046,22 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/trastienda-jeff-280x400.jpg"
+  },
+  {
+   "titulo": "Love Actually",
+   "version": "VOSE",
+   "duracion": 128,
+   "edad": "tp",
+   "sesiones": [
+    {
+     "fecha": "2026-12-17",
+     "hora": "19:30",
+     "sala": "RIO 4",
+     "cine": "rio",
+     "ultimasHasta": 1797474857
+    }
+   ],
+   "cartel": "carteles/love-actually-849925964-large-280x400.jpg"
   },
   {
    "titulo": "Volver a soñar: Flow, un mundo que salvar",
@@ -1108,10 +1149,25 @@ window.CARTELERA = {
      "hora": "20:00",
      "sala": "RIO 4",
      "cine": "rio",
-     "ultimasHasta": 1797458282
+     "ultimasHasta": 1797474910
     }
    ],
    "cartel": "carteles/losquesequedantheholdovers-poster-280x400.jpg"
+  },
+  {
+   "titulo": "Ink. El escándalo es noticia",
+   "version": "VOSE",
+   "duracion": 116,
+   "edad": "",
+   "sesiones": [
+    {
+     "fecha": "2026-12-22",
+     "hora": "20:10",
+     "sala": "RIO 4",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/ink-418903422-large-280x400.jpg"
   },
   {
    "titulo": "Sucederá esta noche",
@@ -1157,21 +1213,6 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/captura-de-pantalla-2026-11-19-a-las-12-01-55-280x400.png"
-  },
-  {
-   "titulo": "Ink. El escándalo es noticia",
-   "version": "VOSE",
-   "duracion": 116,
-   "edad": "",
-   "sesiones": [
-    {
-     "fecha": "2026-12-22",
-     "hora": "20:10",
-     "sala": "RIO 4",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/ink-418903422-large-280x400.jpg"
   }
  ]
 };
