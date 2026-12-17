@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-17",
  "hasta": "2026-12-23",
- "actualizado": "2026-12-17T02:50",
+ "actualizado": "2026-12-17T08:51",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -1014,14 +1014,14 @@ window.CARTELERA = {
      "hora": "20:00",
      "sala": "RIO 6",
      "cine": "rio",
-     "ultimasHasta": 1797474861
+     "ultimasHasta": 1797496498
     },
     {
      "fecha": "2026-12-18",
      "hora": "22:00",
      "sala": "RIO 5",
      "cine": "rio",
-     "ultimasHasta": 1797474882
+     "ultimasHasta": 1797496522
     },
     {
      "fecha": "2026-12-19",
@@ -1058,7 +1058,7 @@ window.CARTELERA = {
      "hora": "19:30",
      "sala": "RIO 4",
      "cine": "rio",
-     "ultimasHasta": 1797474857
+     "ultimasHasta": 1797496494
     }
    ],
    "cartel": "carteles/love-actually-849925964-large-280x400.jpg"
@@ -1149,7 +1149,7 @@ window.CARTELERA = {
      "hora": "20:00",
      "sala": "RIO 4",
      "cine": "rio",
-     "ultimasHasta": 1797474910
+     "ultimasHasta": 1797496553
     }
    ],
    "cartel": "carteles/losquesequedantheholdovers-poster-280x400.jpg"
