@@ -1,8 +1,8 @@
 // Generado automáticamente por actualizar_cartelera.py. No editar a mano.
 window.CARTELERA = {
- "fecha": "2026-12-18",
- "hasta": "2026-12-24",
- "actualizado": "2026-12-18T20:41",
+ "fecha": "2026-12-19",
+ "hasta": "2026-12-25",
+ "actualizado": "2026-12-19T00:10",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -10,24 +10,6 @@ window.CARTELERA = {
    "duracion": 145,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-18",
-     "hora": "17:00",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-18",
-     "hora": "19:45",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-18",
-     "hora": "21:20",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
     {
      "fecha": "2026-12-19",
      "hora": "11:45",
@@ -173,24 +155,6 @@ window.CARTELERA = {
    "edad": "16",
    "sesiones": [
     {
-     "fecha": "2026-12-18",
-     "hora": "17:40",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-18",
-     "hora": "20:00",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-18",
-     "hora": "22:25",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-19",
      "hora": "17:25",
      "sala": "Emb3",
@@ -284,12 +248,6 @@ window.CARTELERA = {
    "edad": "7",
    "sesiones": [
     {
-     "fecha": "2026-12-18",
-     "hora": "17:40",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
-    {
      "fecha": "2026-12-19",
      "hora": "18:20",
      "sala": "RIO 5",
@@ -329,24 +287,12 @@ window.CARTELERA = {
    "edad": "7",
    "sesiones": [
     {
-     "fecha": "2026-12-18",
-     "hora": "19:50",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-18",
-     "hora": "22:00",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-19",
      "hora": "12:00",
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1797678000,
-     "ventaComprobada": 1797622820
+     "ventaComprobada": 1797635331
     },
     {
      "fecha": "2026-12-19",
@@ -390,7 +336,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1797957600,
-     "ventaComprobada": 1797622859
+     "ventaComprobada": 1797635420
     },
     {
      "fecha": "2026-12-23",
@@ -477,18 +423,6 @@ window.CARTELERA = {
    "edad": "16",
    "sesiones": [
     {
-     "fecha": "2026-12-18",
-     "hora": "19:45",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-18",
-     "hora": "22:30",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-19",
      "hora": "17:55",
      "sala": "Emb2",
@@ -572,18 +506,6 @@ window.CARTELERA = {
    "duracion": 82,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-18",
-     "hora": "16:00",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-18",
-     "hora": "19:35",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
     {
      "fecha": "2026-12-19",
      "hora": "16:00",
@@ -681,12 +603,6 @@ window.CARTELERA = {
    "edad": "16",
    "sesiones": [
     {
-     "fecha": "2026-12-18",
-     "hora": "19:30",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-19",
      "hora": "19:40",
      "sala": "Emb3",
@@ -720,12 +636,6 @@ window.CARTELERA = {
    "edad": "16",
    "sesiones": [
     {
-     "fecha": "2026-12-18",
-     "hora": "17:20",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
      "fecha": "2026-12-19",
      "hora": "22:35",
      "sala": "Emb3",
@@ -752,12 +662,6 @@ window.CARTELERA = {
    "duracion": 120,
    "edad": "16",
    "sesiones": [
-    {
-     "fecha": "2026-12-18",
-     "hora": "17:30",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2026-12-19",
      "hora": "15:45",
@@ -855,12 +759,6 @@ window.CARTELERA = {
    "edad": "16",
    "sesiones": [
     {
-     "fecha": "2026-12-18",
-     "hora": "17:15",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-19",
      "hora": "12:00",
      "sala": "Emb2",
@@ -921,21 +819,6 @@ window.CARTELERA = {
    "cartel": "carteles/the-doom-generation-101719930-large-280x400.jpg"
   },
   {
-   "titulo": "Deseando amar",
-   "version": "VOSE",
-   "duracion": 95,
-   "edad": "7",
-   "sesiones": [
-    {
-     "fecha": "2026-12-18",
-     "hora": "22:35",
-     "sala": "RIO 4",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/deseando-amar-poster-280x400.jpg"
-  },
-  {
    "titulo": "Querido diario (Caro diario)",
    "version": "VOSE",
    "duracion": 96,
@@ -972,14 +855,6 @@ window.CARTELERA = {
    "edad": "",
    "sesiones": [
     {
-     "fecha": "2026-12-18",
-     "hora": "22:00",
-     "sala": "RIO 5",
-     "cine": "rio",
-     "ultimasHasta": 1797627600,
-     "ventaComprobada": 1797622811
-    },
-    {
      "fecha": "2026-12-19",
      "hora": "12:00",
      "sala": "RIO 5",
@@ -1004,6 +879,21 @@ window.CARTELERA = {
    "cartel": "carteles/love-actually-849925964-large-280x400.jpg"
   },
   {
+   "titulo": "You Can See Everything (Puedes verlo todo)",
+   "version": "VOSE",
+   "duracion": 174,
+   "edad": "",
+   "sesiones": [
+    {
+     "fecha": "2026-12-25",
+     "hora": "22:00",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/puedes-verlo-todo-poster-espana-fecha-baja-scaled-1-280x400.jpg"
+  },
+  {
    "titulo": "Volver a soñar: Flow, un mundo que salvar",
    "version": "Castellano",
    "duracion": 83,
@@ -1019,21 +909,19 @@ window.CARTELERA = {
    "cartel": "carteles/flow-280x400.jpg"
   },
   {
-   "titulo": "Las maestras de la República",
-   "version": "Castellano",
-   "duracion": 63,
-   "edad": "",
+   "titulo": "Domingo de clásicos: Bailar en la oscuridad",
+   "version": "VOSE",
+   "duracion": 140,
+   "edad": "12",
    "sesiones": [
     {
      "fecha": "2026-12-20",
      "hora": "12:00",
-     "sala": "RIO 4",
-     "cine": "rio",
-     "ultimasHasta": 1797764400,
-     "ventaComprobada": 1797622835
+     "sala": "Emb1",
+     "cine": "glorieta"
     }
    ],
-   "cartel": "carteles/las-maestras-de-la-republica-737093307-large-280x400.jpg"
+   "cartel": "carteles/dancer-in-the-dark-526263578-large-280x400.jpg"
   },
   {
    "titulo": "La oveja Shaun: Misión calabaza",
@@ -1051,19 +939,21 @@ window.CARTELERA = {
    "cartel": "carteles/shaun-the-sheep-the-beast-of-mossy-bottom-361959803-large-1-280x400.jpg"
   },
   {
-   "titulo": "Domingo de clásicos: Bailar en la oscuridad",
-   "version": "VOSE",
-   "duracion": 140,
-   "edad": "12",
+   "titulo": "Las maestras de la República",
+   "version": "Castellano",
+   "duracion": 63,
+   "edad": "",
    "sesiones": [
     {
      "fecha": "2026-12-20",
      "hora": "12:00",
-     "sala": "Emb1",
-     "cine": "glorieta"
+     "sala": "RIO 4",
+     "cine": "rio",
+     "ultimasHasta": 1797764400,
+     "ventaComprobada": 1797635389
     }
    ],
-   "cartel": "carteles/dancer-in-the-dark-526263578-large-280x400.jpg"
+   "cartel": "carteles/las-maestras-de-la-republica-737093307-large-280x400.jpg"
   },
   {
    "titulo": "Palestina en pantalla: No Other Land",
@@ -1092,7 +982,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1797879600,
-     "ventaComprobada": 1797622850
+     "ventaComprobada": 1797635407
     }
    ],
    "cartel": "carteles/losquesequedantheholdovers-poster-280x400.jpg"
@@ -1128,21 +1018,6 @@ window.CARTELERA = {
    "cartel": "carteles/succedera-questa-notte-975758125-large-280x400.jpg"
   },
   {
-   "titulo": "Sesión de cortometrajes: El día más corto 2026",
-   "version": "Castellano",
-   "duracion": 86,
-   "edad": "",
-   "sesiones": [
-    {
-     "fecha": "2026-12-22",
-     "hora": "20:15",
-     "sala": "RIO 6",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/captura-de-pantalla-2026-11-19-a-las-12-01-55-280x400.png"
-  },
-  {
    "titulo": "La gran familia",
    "version": "Castellano",
    "duracion": 104,
@@ -1156,6 +1031,21 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/la-gran-familia-880158766-large-280x400.jpg"
+  },
+  {
+   "titulo": "Sesión de cortometrajes: El día más corto 2026",
+   "version": "Castellano",
+   "duracion": 86,
+   "edad": "",
+   "sesiones": [
+    {
+     "fecha": "2026-12-22",
+     "hora": "20:15",
+     "sala": "RIO 6",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/captura-de-pantalla-2026-11-19-a-las-12-01-55-280x400.png"
   }
  ]
 };
