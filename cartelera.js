@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-18",
  "hasta": "2026-12-24",
- "actualizado": "2026-12-18T15:56",
+ "actualizado": "2026-12-18T20:41",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -346,7 +346,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1797678000,
-     "ventaComprobada": 1797605733
+     "ventaComprobada": 1797622820
     },
     {
      "fecha": "2026-12-19",
@@ -390,7 +390,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1797957600,
-     "ventaComprobada": 1797605766
+     "ventaComprobada": 1797622859
     },
     {
      "fecha": "2026-12-23",
@@ -684,9 +684,7 @@ window.CARTELERA = {
      "fecha": "2026-12-18",
      "hora": "19:30",
      "sala": "Emb3",
-     "cine": "glorieta",
-     "ultimasHasta": 1797618600,
-     "ventaComprobada": 1797605705
+     "cine": "glorieta"
     },
     {
      "fecha": "2026-12-19",
@@ -979,7 +977,7 @@ window.CARTELERA = {
      "sala": "RIO 5",
      "cine": "rio",
      "ultimasHasta": 1797627600,
-     "ventaComprobada": 1797605722
+     "ventaComprobada": 1797622811
     },
     {
      "fecha": "2026-12-19",
@@ -1032,7 +1030,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1797764400,
-     "ventaComprobada": 1797605747
+     "ventaComprobada": 1797622835
     }
    ],
    "cartel": "carteles/las-maestras-de-la-republica-737093307-large-280x400.jpg"
@@ -1094,7 +1092,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1797879600,
-     "ventaComprobada": 1797605764
+     "ventaComprobada": 1797622850
     }
    ],
    "cartel": "carteles/losquesequedantheholdovers-poster-280x400.jpg"
