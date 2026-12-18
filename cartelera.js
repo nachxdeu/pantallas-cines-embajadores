@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-18",
  "hasta": "2026-12-24",
- "actualizado": "2026-12-18T00:02",
+ "actualizado": "2026-12-18T03:06",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -345,7 +345,7 @@ window.CARTELERA = {
      "hora": "12:00",
      "sala": "RIO 4",
      "cine": "rio",
-     "ultimasHasta": 1797551145
+     "ultimasHasta": 1797562231
     },
     {
      "fecha": "2026-12-19",
@@ -973,7 +973,7 @@ window.CARTELERA = {
      "hora": "22:00",
      "sala": "RIO 5",
      "cine": "rio",
-     "ultimasHasta": 1797551136
+     "ultimasHasta": 1797562222
     },
     {
      "fecha": "2026-12-19",
@@ -1040,7 +1040,7 @@ window.CARTELERA = {
      "hora": "12:00",
      "sala": "RIO 4",
      "cine": "rio",
-     "ultimasHasta": 1797551163
+     "ultimasHasta": 1797562249
     }
    ],
    "cartel": "carteles/las-maestras-de-la-republica-737093307-large-280x400.jpg"
@@ -1086,7 +1086,7 @@ window.CARTELERA = {
      "hora": "20:00",
      "sala": "RIO 4",
      "cine": "rio",
-     "ultimasHasta": 1797551185
+     "ultimasHasta": 1797562271
     }
    ],
    "cartel": "carteles/losquesequedantheholdovers-poster-280x400.jpg"
