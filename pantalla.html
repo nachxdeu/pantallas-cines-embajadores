@@ -333,6 +333,15 @@ function tick(){
 
 function fit(){
   const stage = document.getElementById("stage");
+  if (horizontal) {
+    // Distribuir el espacio extra entre las columnas o filas sin estirar la imagen.
+    const escala = Math.min(innerWidth / 1920, innerHeight / 1080);
+    if (!escala) return;
+    stage.style.width = (innerWidth / escala) + "px";
+    stage.style.height = (innerWidth >= innerHeight ? innerHeight / escala : 1080) + "px";
+    stage.style.transform = `translate(-50%,-50%) scale(${escala})`;
+    return;
+  }
   // El borde superior físico del televisor queda a la izquierda o derecha.
   const borde = horizontal ? null : params.get("tv");
   const giro = borde === "izquierda" ? 90 : borde === "derecha" ? -90 : 0;
