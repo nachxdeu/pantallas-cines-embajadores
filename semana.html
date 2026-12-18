@@ -290,8 +290,15 @@ function tick(){
 }
 
 function fit(){
-  const s = Math.min(innerWidth / 1920, innerHeight / 1080);
-  document.getElementById("stage").style.transform = `translate(-50%,-50%) scale(${s})`;
+  const stage = document.getElementById("stage");
+  
+    // Distribuir el espacio extra entre las columnas o filas sin estirar la imagen.
+    const escala = Math.min(innerWidth / 1920, innerHeight / 1080);
+    if (!escala) return;
+    stage.style.width = (innerWidth / escala) + "px";
+    stage.style.height = (innerWidth >= innerHeight ? innerHeight / escala : 1080) + "px";
+    stage.style.transform = `translate(-50%,-50%) scale(${escala})`;
+  
 }
 addEventListener("resize", fit);
 fit(); tick();
