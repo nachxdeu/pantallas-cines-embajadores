@@ -202,7 +202,10 @@ def consultar_disponibilidad(peliculas):
             mapa = descargar(url, intentos=1).decode("utf-8", errors="replace")
             aviso = aviso_venta(mapa, ses)
             if aviso:
-                ses[aviso] = int(time.time()) + 2700
+                # Mantener la lectura hasta el inicio, salvo que la siguiente
+                # consulta la sustituya antes. Cada ejecución reconstruye las sesiones.
+                ses[aviso] = int(inicio.timestamp())
+                ses["ventaComprobada"] = int(time.time())
             errores = 0
         except Exception as exc:
             log(f"Aviso: no se pudo consultar la disponibilidad de {codigo}: {exc}")
