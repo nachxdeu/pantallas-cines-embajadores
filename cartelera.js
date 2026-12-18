@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-18",
  "hasta": "2026-12-24",
- "actualizado": "2026-12-18T09:05",
+ "actualizado": "2026-12-18T15:20",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -345,7 +345,8 @@ window.CARTELERA = {
      "hora": "12:00",
      "sala": "RIO 4",
      "cine": "rio",
-     "ultimasHasta": 1797583752
+     "ultimasHasta": 1797678000,
+     "ventaComprobada": 1797603535
     },
     {
      "fecha": "2026-12-19",
@@ -387,7 +388,9 @@ window.CARTELERA = {
      "fecha": "2026-12-22",
      "hora": "17:40",
      "sala": "Emb1",
-     "cine": "glorieta"
+     "cine": "glorieta",
+     "ultimasHasta": 1797957600,
+     "ventaComprobada": 1797603576
     },
     {
      "fecha": "2026-12-23",
@@ -681,7 +684,9 @@ window.CARTELERA = {
      "fecha": "2026-12-18",
      "hora": "19:30",
      "sala": "Emb3",
-     "cine": "glorieta"
+     "cine": "glorieta",
+     "ultimasHasta": 1797618600,
+     "ventaComprobada": 1797603510
     },
     {
      "fecha": "2026-12-19",
@@ -816,21 +821,6 @@ window.CARTELERA = {
    "cartel": "carteles/jp00002u-280x400.jpg"
   },
   {
-   "titulo": "Charlie, el superperro",
-   "version": "Castellano",
-   "duracion": 91,
-   "edad": "tp",
-   "sesiones": [
-    {
-     "fecha": "2026-12-20",
-     "hora": "16:00",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/charlie-the-wonderdog-658110004-large-280x400.jpg"
-  },
-  {
    "titulo": "Hermanas",
    "version": "Castellano",
    "duracion": 102,
@@ -844,6 +834,21 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/hermanas-377583177-large-280x400.jpg"
+  },
+  {
+   "titulo": "Charlie, el superperro",
+   "version": "Castellano",
+   "duracion": 91,
+   "edad": "tp",
+   "sesiones": [
+    {
+     "fecha": "2026-12-20",
+     "hora": "16:00",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/charlie-the-wonderdog-658110004-large-280x400.jpg"
   },
   {
    "titulo": "La invasió dels bàrbars",
@@ -871,6 +876,21 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/captura-de-pantalla-2026-03-16-a-las-14-56-34-280x400.png"
+  },
+  {
+   "titulo": "El odio",
+   "version": "VOSE",
+   "duracion": 95,
+   "edad": "18",
+   "sesiones": [
+    {
+     "fecha": "2026-12-21",
+     "hora": "18:00",
+     "sala": "RIO 5",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/dqzgnixa0rbadayxvocxehonymt-280x400.webp"
   },
   {
    "titulo": "Mi vecino Totoro",
@@ -901,21 +921,6 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/the-doom-generation-101719930-large-280x400.jpg"
-  },
-  {
-   "titulo": "El odio",
-   "version": "VOSE",
-   "duracion": 95,
-   "edad": "18",
-   "sesiones": [
-    {
-     "fecha": "2026-12-21",
-     "hora": "18:00",
-     "sala": "RIO 5",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/dqzgnixa0rbadayxvocxehonymt-280x400.webp"
   },
   {
    "titulo": "Deseando amar",
@@ -973,7 +978,8 @@ window.CARTELERA = {
      "hora": "22:00",
      "sala": "RIO 5",
      "cine": "rio",
-     "ultimasHasta": 1797583744
+     "ultimasHasta": 1797627600,
+     "ventaComprobada": 1797603526
     },
     {
      "fecha": "2026-12-19",
@@ -1015,21 +1021,6 @@ window.CARTELERA = {
    "cartel": "carteles/flow-280x400.jpg"
   },
   {
-   "titulo": "Domingo de clásicos: Bailar en la oscuridad",
-   "version": "VOSE",
-   "duracion": 140,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2026-12-20",
-     "hora": "12:00",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/dancer-in-the-dark-526263578-large-280x400.jpg"
-  },
-  {
    "titulo": "Las maestras de la República",
    "version": "Castellano",
    "duracion": 63,
@@ -1040,7 +1031,8 @@ window.CARTELERA = {
      "hora": "12:00",
      "sala": "RIO 4",
      "cine": "rio",
-     "ultimasHasta": 1797583769
+     "ultimasHasta": 1797764400,
+     "ventaComprobada": 1797603557
     }
    ],
    "cartel": "carteles/las-maestras-de-la-republica-737093307-large-280x400.jpg"
@@ -1059,6 +1051,21 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/shaun-the-sheep-the-beast-of-mossy-bottom-361959803-large-1-280x400.jpg"
+  },
+  {
+   "titulo": "Domingo de clásicos: Bailar en la oscuridad",
+   "version": "VOSE",
+   "duracion": 140,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2026-12-20",
+     "hora": "12:00",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/dancer-in-the-dark-526263578-large-280x400.jpg"
   },
   {
    "titulo": "Palestina en pantalla: No Other Land",
@@ -1086,7 +1093,8 @@ window.CARTELERA = {
      "hora": "20:00",
      "sala": "RIO 4",
      "cine": "rio",
-     "ultimasHasta": 1797583790
+     "ultimasHasta": 1797879600,
+     "ventaComprobada": 1797603572
     }
    ],
    "cartel": "carteles/losquesequedantheholdovers-poster-280x400.jpg"
@@ -1122,21 +1130,6 @@ window.CARTELERA = {
    "cartel": "carteles/succedera-questa-notte-975758125-large-280x400.jpg"
   },
   {
-   "titulo": "La gran familia",
-   "version": "Castellano",
-   "duracion": 104,
-   "edad": "tp",
-   "sesiones": [
-    {
-     "fecha": "2026-12-22",
-     "hora": "18:00",
-     "sala": "RIO 4",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/la-gran-familia-880158766-large-280x400.jpg"
-  },
-  {
    "titulo": "Sesión de cortometrajes: El día más corto 2026",
    "version": "Castellano",
    "duracion": 86,
@@ -1150,6 +1143,21 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/captura-de-pantalla-2026-11-19-a-las-12-01-55-280x400.png"
+  },
+  {
+   "titulo": "La gran familia",
+   "version": "Castellano",
+   "duracion": 104,
+   "edad": "tp",
+   "sesiones": [
+    {
+     "fecha": "2026-12-22",
+     "hora": "18:00",
+     "sala": "RIO 4",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/la-gran-familia-880158766-large-280x400.jpg"
   }
  ]
 };
