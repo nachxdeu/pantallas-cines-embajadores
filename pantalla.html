@@ -199,7 +199,7 @@ header .logo-ce{position:absolute;left:0;top:0}
       </div>
       <div class="dots" id="dots"></div>
     </div>
-    <div>Entradas en taquilla y en cinesembajadores.es</div>
+    <div id="ventaInfo">Entradas en taquilla y en cinesembajadores.es</div>
   </footer>
 </div>
 
@@ -246,6 +246,16 @@ function filmsDe(cine){
 
 let pagina = 0;
 function render(){
+  const ahoraSeg = Date.now() / 1000;
+  const lecturas = (DATOS.peliculas || []).flatMap(p => p.sesiones)
+    .filter(s => (!soloCine || s.cine === soloCine) && s.ventaComprobada &&
+      (s.ultimasHasta > ahoraSeg || s.agotadaHasta > ahoraSeg) && s.fecha === FECHA)
+    .map(s => s.ventaComprobada);
+  const ultima = Math.min(...lecturas);
+  document.getElementById("ventaInfo").textContent = ahoraSeg - ultima > 2700
+    ? "Disponibilidad consultada el " + new Date(ultima * 1000).toLocaleString("es-ES",
+      {timeZone:"Europe/Madrid",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})
+    : "Entradas en taquilla y en cinesembajadores.es";
   const now = ahoraMin();
   const cines = soloCine ? [soloCine] : Object.keys(CINES);
   const main = document.getElementById("main");
