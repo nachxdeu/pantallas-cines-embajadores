@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-19",
  "hasta": "2026-12-25",
- "actualizado": "2026-12-19T00:10",
+ "actualizado": "2026-12-19T03:18",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -292,7 +292,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1797678000,
-     "ventaComprobada": 1797635331
+     "ventaComprobada": 1797646643
     },
     {
      "fecha": "2026-12-19",
@@ -336,7 +336,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1797957600,
-     "ventaComprobada": 1797635420
+     "ventaComprobada": 1797646710
     },
     {
      "fecha": "2026-12-23",
@@ -774,19 +774,19 @@ window.CARTELERA = {
    "cartel": "carteles/captura-de-pantalla-2026-03-16-a-las-14-56-34-280x400.png"
   },
   {
-   "titulo": "El odio",
+   "titulo": "The Doom Generation",
    "version": "VOSE",
-   "duracion": 95,
+   "duracion": 85,
    "edad": "18",
    "sesiones": [
     {
-     "fecha": "2026-12-21",
-     "hora": "18:00",
-     "sala": "RIO 5",
-     "cine": "rio"
+     "fecha": "2026-12-23",
+     "hora": "22:25",
+     "sala": "Emb3",
+     "cine": "glorieta"
     }
    ],
-   "cartel": "carteles/dqzgnixa0rbadayxvocxehonymt-280x400.webp"
+   "cartel": "carteles/the-doom-generation-101719930-large-280x400.jpg"
   },
   {
    "titulo": "Mi vecino Totoro",
@@ -804,19 +804,19 @@ window.CARTELERA = {
    "cartel": "carteles/mi-vecino-totoro-poster-280x400.png"
   },
   {
-   "titulo": "The Doom Generation",
+   "titulo": "El odio",
    "version": "VOSE",
-   "duracion": 85,
+   "duracion": 95,
    "edad": "18",
    "sesiones": [
     {
-     "fecha": "2026-12-23",
-     "hora": "22:25",
-     "sala": "Emb3",
-     "cine": "glorieta"
+     "fecha": "2026-12-21",
+     "hora": "18:00",
+     "sala": "RIO 5",
+     "cine": "rio"
     }
    ],
-   "cartel": "carteles/the-doom-generation-101719930-large-280x400.jpg"
+   "cartel": "carteles/dqzgnixa0rbadayxvocxehonymt-280x400.webp"
   },
   {
    "titulo": "Querido diario (Caro diario)",
@@ -879,21 +879,6 @@ window.CARTELERA = {
    "cartel": "carteles/love-actually-849925964-large-280x400.jpg"
   },
   {
-   "titulo": "You Can See Everything (Puedes verlo todo)",
-   "version": "VOSE",
-   "duracion": 174,
-   "edad": "",
-   "sesiones": [
-    {
-     "fecha": "2026-12-25",
-     "hora": "22:00",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/puedes-verlo-todo-poster-espana-fecha-baja-scaled-1-280x400.jpg"
-  },
-  {
    "titulo": "Volver a soñar: Flow, un mundo que salvar",
    "version": "Castellano",
    "duracion": 83,
@@ -907,6 +892,21 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/flow-280x400.jpg"
+  },
+  {
+   "titulo": "You Can See Everything (Puedes verlo todo)",
+   "version": "VOSE",
+   "duracion": 174,
+   "edad": "",
+   "sesiones": [
+    {
+     "fecha": "2026-12-25",
+     "hora": "22:00",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/puedes-verlo-todo-poster-espana-fecha-baja-scaled-1-280x400.jpg"
   },
   {
    "titulo": "Domingo de clásicos: Bailar en la oscuridad",
@@ -950,7 +950,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1797764400,
-     "ventaComprobada": 1797635389
+     "ventaComprobada": 1797646692
     }
    ],
    "cartel": "carteles/las-maestras-de-la-republica-737093307-large-280x400.jpg"
@@ -982,7 +982,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1797879600,
-     "ventaComprobada": 1797635407
+     "ventaComprobada": 1797646706
     }
    ],
    "cartel": "carteles/losquesequedantheholdovers-poster-280x400.jpg"
