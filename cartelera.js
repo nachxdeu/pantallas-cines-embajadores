@@ -1,8 +1,8 @@
 // Generado automáticamente por actualizar_cartelera.py. No editar a mano.
 window.CARTELERA = {
- "fecha": "2026-12-19",
- "hasta": "2026-12-25",
- "actualizado": "2026-12-19T22:28",
+ "fecha": "2026-12-20",
+ "hasta": "2026-12-26",
+ "actualizado": "2026-12-20T01:00",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -10,36 +10,6 @@ window.CARTELERA = {
    "duracion": 145,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-19",
-     "hora": "11:45",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-19",
-     "hora": "15:30",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-19",
-     "hora": "17:45",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-19",
-     "hora": "20:30",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-19",
-     "hora": "22:15",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
     {
      "fecha": "2026-12-20",
      "hora": "11:45",
@@ -155,24 +125,6 @@ window.CARTELERA = {
    "edad": "16",
    "sesiones": [
     {
-     "fecha": "2026-12-19",
-     "hora": "17:25",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-19",
-     "hora": "20:15",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-19",
-     "hora": "22:35",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-20",
      "hora": "18:00",
      "sala": "Emb1",
@@ -248,12 +200,6 @@ window.CARTELERA = {
    "edad": "7",
    "sesiones": [
     {
-     "fecha": "2026-12-19",
-     "hora": "18:20",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
      "fecha": "2026-12-20",
      "hora": "18:15",
      "sala": "RIO 5",
@@ -287,30 +233,6 @@ window.CARTELERA = {
    "edad": "7",
    "sesiones": [
     {
-     "fecha": "2026-12-19",
-     "hora": "12:00",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-19",
-     "hora": "12:00",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-19",
-     "hora": "18:00",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-19",
-     "hora": "20:15",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
      "fecha": "2026-12-20",
      "hora": "16:00",
      "sala": "RIO 5",
@@ -334,7 +256,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1797957600,
-     "ventaComprobada": 1797715668
+     "ventaComprobada": 1797724768
     },
     {
      "fecha": "2026-12-23",
@@ -369,12 +291,6 @@ window.CARTELERA = {
    "duracion": 90,
    "edad": "",
    "sesiones": [
-    {
-     "fecha": "2026-12-19",
-     "hora": "16:00",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2026-12-20",
      "hora": "11:50",
@@ -420,18 +336,6 @@ window.CARTELERA = {
    "duracion": 118,
    "edad": "16",
    "sesiones": [
-    {
-     "fecha": "2026-12-19",
-     "hora": "17:55",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-19",
-     "hora": "20:10",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2026-12-20",
      "hora": "18:15",
@@ -504,24 +408,6 @@ window.CARTELERA = {
    "duracion": 82,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-19",
-     "hora": "16:00",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-19",
-     "hora": "20:35",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-19",
-     "hora": "22:25",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2026-12-20",
      "hora": "16:00",
@@ -601,12 +487,6 @@ window.CARTELERA = {
    "edad": "16",
    "sesiones": [
     {
-     "fecha": "2026-12-19",
-     "hora": "19:40",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-20",
      "hora": "20:10",
      "sala": "RIO 5",
@@ -634,12 +514,6 @@ window.CARTELERA = {
    "edad": "16",
    "sesiones": [
     {
-     "fecha": "2026-12-19",
-     "hora": "22:35",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-22",
      "hora": "16:00",
      "sala": "Emb2",
@@ -660,12 +534,6 @@ window.CARTELERA = {
    "duracion": 120,
    "edad": "16",
    "sesiones": [
-    {
-     "fecha": "2026-12-19",
-     "hora": "15:45",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2026-12-20",
      "hora": "16:00",
@@ -690,7 +558,7 @@ window.CARTELERA = {
      "sala": "Emb2",
      "cine": "glorieta",
      "ultimasHasta": 1797960600,
-     "ventaComprobada": 1797715675
+     "ventaComprobada": 1797724772
     },
     {
      "fecha": "2026-12-23",
@@ -759,12 +627,6 @@ window.CARTELERA = {
    "edad": "16",
    "sesiones": [
     {
-     "fecha": "2026-12-19",
-     "hora": "12:00",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-20",
      "hora": "11:45",
      "sala": "Emb2",
@@ -787,21 +649,6 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/dqzgnixa0rbadayxvocxehonymt-280x400.webp"
-  },
-  {
-   "titulo": "Mi vecino Totoro",
-   "version": "Castellano",
-   "duracion": 86,
-   "edad": "tp",
-   "sesiones": [
-    {
-     "fecha": "2026-12-19",
-     "hora": "15:45",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/mi-vecino-totoro-poster-280x400.png"
   },
   {
    "titulo": "The Doom Generation",
@@ -834,36 +681,6 @@ window.CARTELERA = {
    "cartel": "carteles/caro-diario-poster-1.jpg"
   },
   {
-   "titulo": "El ser querido",
-   "version": "Castellano",
-   "duracion": 135,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2026-12-19",
-     "hora": "22:30",
-     "sala": "RIO 5",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/el-ser-querido-751969963-large-280x400.jpg"
-  },
-  {
-   "titulo": "Cometiendo aciertos",
-   "version": "Castellano",
-   "duracion": null,
-   "edad": "",
-   "sesiones": [
-    {
-     "fecha": "2026-12-19",
-     "hora": "12:00",
-     "sala": "RIO 5",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/cartel-oficial-cometiendo-aciertos-280x400.png"
-  },
-  {
    "titulo": "Love Actually",
    "version": "VOSE",
    "duracion": 128,
@@ -879,21 +696,6 @@ window.CARTELERA = {
    "cartel": "carteles/love-actually-849925964-large-280x400.jpg"
   },
   {
-   "titulo": "Volver a soñar: Flow, un mundo que salvar",
-   "version": "Castellano",
-   "duracion": 83,
-   "edad": "tp",
-   "sesiones": [
-    {
-     "fecha": "2026-12-19",
-     "hora": "12:00",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/flow-280x400.jpg"
-  },
-  {
    "titulo": "You Can See Everything (Puedes verlo todo)",
    "version": "VOSE",
    "duracion": 174,
@@ -904,6 +706,12 @@ window.CARTELERA = {
      "hora": "22:00",
      "sala": "Emb1",
      "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "11:45",
+     "sala": "RIO 4",
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/puedes-verlo-todo-poster-espana-fecha-baja-scaled-1-280x400.jpg"
@@ -950,7 +758,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1797764400,
-     "ventaComprobada": 1797715648
+     "ventaComprobada": 1797724726
     }
    ],
    "cartel": "carteles/las-maestras-de-la-republica-737093307-large-280x400.jpg"
@@ -982,7 +790,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1797879600,
-     "ventaComprobada": 1797715664
+     "ventaComprobada": 1797724766
     }
    ],
    "cartel": "carteles/losquesequedantheholdovers-poster-280x400.jpg"
@@ -1046,6 +854,21 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/captura-de-pantalla-2026-11-19-a-las-12-01-55-280x400.png"
+  },
+  {
+   "titulo": "Volver a soñar: La historia interminable",
+   "version": "Castellano",
+   "duracion": 96,
+   "edad": "tp",
+   "sesiones": [
+    {
+     "fecha": "2026-12-26",
+     "hora": "12:00",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/51jsbvmspsl-ac-uf10001000-ql80-280x400.jpg"
   }
  ]
 };
