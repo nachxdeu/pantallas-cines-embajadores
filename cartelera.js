@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-20",
  "hasta": "2026-12-26",
- "actualizado": "2026-12-20T11:28",
+ "actualizado": "2026-12-20T16:48",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -26,7 +26,9 @@ window.CARTELERA = {
      "fecha": "2026-12-20",
      "hora": "17:40",
      "sala": "RIO 4",
-     "cine": "rio"
+     "cine": "rio",
+     "ultimasHasta": 1797784800,
+     "ventaComprobada": 1797781679
     },
     {
      "fecha": "2026-12-20",
@@ -128,19 +130,25 @@ window.CARTELERA = {
      "fecha": "2026-12-20",
      "hora": "18:00",
      "sala": "Emb1",
-     "cine": "glorieta"
+     "cine": "glorieta",
+     "ultimasHasta": 1797786000,
+     "ventaComprobada": 1797781681
     },
     {
      "fecha": "2026-12-20",
      "hora": "20:20",
      "sala": "Emb1",
-     "cine": "glorieta"
+     "cine": "glorieta",
+     "ultimasHasta": 1797794400,
+     "ventaComprobada": 1797781692
     },
     {
      "fecha": "2026-12-21",
      "hora": "19:45",
      "sala": "Emb2",
-     "cine": "glorieta"
+     "cine": "glorieta",
+     "ultimasHasta": 1797878700,
+     "ventaComprobada": 1797781701
     },
     {
      "fecha": "2026-12-21",
@@ -242,7 +250,9 @@ window.CARTELERA = {
      "fecha": "2026-12-20",
      "hora": "18:05",
      "sala": "Emb3",
-     "cine": "glorieta"
+     "cine": "glorieta",
+     "ultimasHasta": 1797786300,
+     "ventaComprobada": 1797781682
     },
     {
      "fecha": "2026-12-21",
@@ -256,7 +266,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1797957600,
-     "ventaComprobada": 1797762507
+     "ventaComprobada": 1797781706
     },
     {
      "fecha": "2026-12-23",
@@ -340,7 +350,9 @@ window.CARTELERA = {
      "fecha": "2026-12-20",
      "hora": "18:15",
      "sala": "Emb2",
-     "cine": "glorieta"
+     "cine": "glorieta",
+     "ultimasHasta": 1797786900,
+     "ventaComprobada": 1797781686
     },
     {
      "fecha": "2026-12-20",
@@ -490,7 +502,9 @@ window.CARTELERA = {
      "fecha": "2026-12-20",
      "hora": "20:10",
      "sala": "RIO 5",
-     "cine": "rio"
+     "cine": "rio",
+     "ultimasHasta": 1797793800,
+     "ventaComprobada": 1797781690
     },
     {
      "fecha": "2026-12-21",
@@ -558,7 +572,7 @@ window.CARTELERA = {
      "sala": "Emb2",
      "cine": "glorieta",
      "ultimasHasta": 1797960600,
-     "ventaComprobada": 1797762512
+     "ventaComprobada": 1797781710
     },
     {
      "fecha": "2026-12-23",
@@ -705,9 +719,7 @@ window.CARTELERA = {
      "fecha": "2026-12-20",
      "hora": "12:00",
      "sala": "RIO 4",
-     "cine": "rio",
-     "ultimasHasta": 1797764400,
-     "ventaComprobada": 1797762460
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/las-maestras-de-la-republica-737093307-large-280x400.jpg"
@@ -790,7 +802,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1797879600,
-     "ventaComprobada": 1797762504
+     "ventaComprobada": 1797781704
     }
    ],
    "cartel": "carteles/losquesequedantheholdovers-poster-280x400.jpg"
