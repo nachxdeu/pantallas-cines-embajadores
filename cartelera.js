@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-20",
  "hasta": "2026-12-26",
- "actualizado": "2026-12-20T20:38",
+ "actualizado": "2026-12-20T23:54",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -142,7 +142,7 @@ window.CARTELERA = {
      "sala": "Emb2",
      "cine": "glorieta",
      "ultimasHasta": 1797878700,
-     "ventaComprobada": 1797795496
+     "ventaComprobada": 1797807212
     },
     {
      "fecha": "2026-12-21",
@@ -258,7 +258,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1797957600,
-     "ventaComprobada": 1797795505
+     "ventaComprobada": 1797807218
     },
     {
      "fecha": "2026-12-23",
@@ -504,7 +504,9 @@ window.CARTELERA = {
      "fecha": "2026-12-23",
      "hora": "17:50",
      "sala": "RIO 5",
-     "cine": "rio"
+     "cine": "rio",
+     "ultimasHasta": 1798044600,
+     "ventaComprobada": 1797807234
     }
    ],
    "cartel": "carteles/lbn-ruinas-70x100-edit-003-280x400.jpg"
@@ -560,7 +562,7 @@ window.CARTELERA = {
      "sala": "Emb2",
      "cine": "glorieta",
      "ultimasHasta": 1797960600,
-     "ventaComprobada": 1797795506
+     "ventaComprobada": 1797807222
     },
     {
      "fecha": "2026-12-23",
@@ -790,7 +792,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1797879600,
-     "ventaComprobada": 1797795498
+     "ventaComprobada": 1797807216
     }
    ],
    "cartel": "carteles/losquesequedantheholdovers-poster-280x400.jpg"
