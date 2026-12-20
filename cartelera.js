@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-20",
  "hasta": "2026-12-26",
- "actualizado": "2026-12-20T16:48",
+ "actualizado": "2026-12-20T20:38",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -26,9 +26,7 @@ window.CARTELERA = {
      "fecha": "2026-12-20",
      "hora": "17:40",
      "sala": "RIO 4",
-     "cine": "rio",
-     "ultimasHasta": 1797784800,
-     "ventaComprobada": 1797781679
+     "cine": "rio"
     },
     {
      "fecha": "2026-12-20",
@@ -130,17 +128,13 @@ window.CARTELERA = {
      "fecha": "2026-12-20",
      "hora": "18:00",
      "sala": "Emb1",
-     "cine": "glorieta",
-     "ultimasHasta": 1797786000,
-     "ventaComprobada": 1797781681
+     "cine": "glorieta"
     },
     {
      "fecha": "2026-12-20",
      "hora": "20:20",
      "sala": "Emb1",
-     "cine": "glorieta",
-     "ultimasHasta": 1797794400,
-     "ventaComprobada": 1797781692
+     "cine": "glorieta"
     },
     {
      "fecha": "2026-12-21",
@@ -148,7 +142,7 @@ window.CARTELERA = {
      "sala": "Emb2",
      "cine": "glorieta",
      "ultimasHasta": 1797878700,
-     "ventaComprobada": 1797781701
+     "ventaComprobada": 1797795496
     },
     {
      "fecha": "2026-12-21",
@@ -250,9 +244,7 @@ window.CARTELERA = {
      "fecha": "2026-12-20",
      "hora": "18:05",
      "sala": "Emb3",
-     "cine": "glorieta",
-     "ultimasHasta": 1797786300,
-     "ventaComprobada": 1797781682
+     "cine": "glorieta"
     },
     {
      "fecha": "2026-12-21",
@@ -266,7 +258,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1797957600,
-     "ventaComprobada": 1797781706
+     "ventaComprobada": 1797795505
     },
     {
      "fecha": "2026-12-23",
@@ -350,9 +342,7 @@ window.CARTELERA = {
      "fecha": "2026-12-20",
      "hora": "18:15",
      "sala": "Emb2",
-     "cine": "glorieta",
-     "ultimasHasta": 1797786900,
-     "ventaComprobada": 1797781686
+     "cine": "glorieta"
     },
     {
      "fecha": "2026-12-20",
@@ -502,9 +492,7 @@ window.CARTELERA = {
      "fecha": "2026-12-20",
      "hora": "20:10",
      "sala": "RIO 5",
-     "cine": "rio",
-     "ultimasHasta": 1797793800,
-     "ventaComprobada": 1797781690
+     "cine": "rio"
     },
     {
      "fecha": "2026-12-21",
@@ -572,7 +560,7 @@ window.CARTELERA = {
      "sala": "Emb2",
      "cine": "glorieta",
      "ultimasHasta": 1797960600,
-     "ventaComprobada": 1797781710
+     "ventaComprobada": 1797795506
     },
     {
      "fecha": "2026-12-23",
@@ -802,7 +790,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1797879600,
-     "ventaComprobada": 1797781704
+     "ventaComprobada": 1797795498
     }
    ],
    "cartel": "carteles/losquesequedantheholdovers-poster-280x400.jpg"
