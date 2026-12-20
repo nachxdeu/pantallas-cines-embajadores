@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-20",
  "hasta": "2026-12-26",
- "actualizado": "2026-12-20T01:00",
+ "actualizado": "2026-12-20T05:46",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -256,7 +256,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1797957600,
-     "ventaComprobada": 1797724768
+     "ventaComprobada": 1797741953
     },
     {
      "fecha": "2026-12-23",
@@ -558,7 +558,7 @@ window.CARTELERA = {
      "sala": "Emb2",
      "cine": "glorieta",
      "ultimasHasta": 1797960600,
-     "ventaComprobada": 1797724772
+     "ventaComprobada": 1797741955
     },
     {
      "fecha": "2026-12-23",
@@ -636,21 +636,6 @@ window.CARTELERA = {
    "cartel": "carteles/captura-de-pantalla-2026-03-16-a-las-14-56-34-280x400.png"
   },
   {
-   "titulo": "El odio",
-   "version": "VOSE",
-   "duracion": 95,
-   "edad": "18",
-   "sesiones": [
-    {
-     "fecha": "2026-12-21",
-     "hora": "18:00",
-     "sala": "RIO 5",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/dqzgnixa0rbadayxvocxehonymt-280x400.webp"
-  },
-  {
    "titulo": "The Doom Generation",
    "version": "VOSE",
    "duracion": 85,
@@ -664,6 +649,21 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/the-doom-generation-101719930-large-280x400.jpg"
+  },
+  {
+   "titulo": "El odio",
+   "version": "VOSE",
+   "duracion": 95,
+   "edad": "18",
+   "sesiones": [
+    {
+     "fecha": "2026-12-21",
+     "hora": "18:00",
+     "sala": "RIO 5",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/dqzgnixa0rbadayxvocxehonymt-280x400.webp"
   },
   {
    "titulo": "Querido diario (Caro diario)",
@@ -696,6 +696,53 @@ window.CARTELERA = {
    "cartel": "carteles/love-actually-849925964-large-280x400.jpg"
   },
   {
+   "titulo": "Las maestras de la República",
+   "version": "Castellano",
+   "duracion": 63,
+   "edad": "",
+   "sesiones": [
+    {
+     "fecha": "2026-12-20",
+     "hora": "12:00",
+     "sala": "RIO 4",
+     "cine": "rio",
+     "ultimasHasta": 1797764400,
+     "ventaComprobada": 1797741899
+    }
+   ],
+   "cartel": "carteles/las-maestras-de-la-republica-737093307-large-280x400.jpg"
+  },
+  {
+   "titulo": "La oveja Shaun: Misión calabaza",
+   "version": "Castellano",
+   "duracion": 80,
+   "edad": "tp",
+   "sesiones": [
+    {
+     "fecha": "2026-12-20",
+     "hora": "12:00",
+     "sala": "RIO 6",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/shaun-the-sheep-the-beast-of-mossy-bottom-361959803-large-1-280x400.jpg"
+  },
+  {
+   "titulo": "Domingo de clásicos: Bailar en la oscuridad",
+   "version": "VOSE",
+   "duracion": 140,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2026-12-20",
+     "hora": "12:00",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/dancer-in-the-dark-526263578-large-280x400.jpg"
+  },
+  {
    "titulo": "You Can See Everything (Puedes verlo todo)",
    "version": "VOSE",
    "duracion": 174,
@@ -715,53 +762,6 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/puedes-verlo-todo-poster-espana-fecha-baja-scaled-1-280x400.jpg"
-  },
-  {
-   "titulo": "Domingo de clásicos: Bailar en la oscuridad",
-   "version": "VOSE",
-   "duracion": 140,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2026-12-20",
-     "hora": "12:00",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/dancer-in-the-dark-526263578-large-280x400.jpg"
-  },
-  {
-   "titulo": "La oveja Shaun: Misión calabaza",
-   "version": "Castellano",
-   "duracion": 80,
-   "edad": "tp",
-   "sesiones": [
-    {
-     "fecha": "2026-12-20",
-     "hora": "12:00",
-     "sala": "RIO 6",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/shaun-the-sheep-the-beast-of-mossy-bottom-361959803-large-1-280x400.jpg"
-  },
-  {
-   "titulo": "Las maestras de la República",
-   "version": "Castellano",
-   "duracion": 63,
-   "edad": "",
-   "sesiones": [
-    {
-     "fecha": "2026-12-20",
-     "hora": "12:00",
-     "sala": "RIO 4",
-     "cine": "rio",
-     "ultimasHasta": 1797764400,
-     "ventaComprobada": 1797724726
-    }
-   ],
-   "cartel": "carteles/las-maestras-de-la-republica-737093307-large-280x400.jpg"
   },
   {
    "titulo": "Palestina en pantalla: No Other Land",
@@ -790,7 +790,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1797879600,
-     "ventaComprobada": 1797724766
+     "ventaComprobada": 1797741945
     }
    ],
    "cartel": "carteles/losquesequedantheholdovers-poster-280x400.jpg"
