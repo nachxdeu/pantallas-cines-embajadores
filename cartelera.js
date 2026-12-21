@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-21",
  "hasta": "2026-12-27",
- "actualizado": "2026-12-21T09:44",
+ "actualizado": "2026-12-21T19:17",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -106,7 +106,7 @@ window.CARTELERA = {
      "sala": "Emb2",
      "cine": "glorieta",
      "ultimasHasta": 1797878700,
-     "ventaComprobada": 1797842630
+     "ventaComprobada": 1797876975
     },
     {
      "fecha": "2026-12-21",
@@ -204,7 +204,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1797957600,
-     "ventaComprobada": 1797842648
+     "ventaComprobada": 1797876995
     },
     {
      "fecha": "2026-12-23",
@@ -276,7 +276,9 @@ window.CARTELERA = {
      "fecha": "2026-12-21",
      "hora": "19:50",
      "sala": "Emb3",
-     "cine": "glorieta"
+     "cine": "glorieta",
+     "ultimasHasta": 1797879000,
+     "ventaComprobada": 1797876977
     },
     {
      "fecha": "2026-12-21",
@@ -402,7 +404,9 @@ window.CARTELERA = {
      "fecha": "2026-12-21",
      "hora": "20:00",
      "sala": "RIO 5",
-     "cine": "rio"
+     "cine": "rio",
+     "ultimasHasta": 1797879600,
+     "ventaComprobada": 1797876979
     },
     {
      "fecha": "2026-12-23",
@@ -410,7 +414,7 @@ window.CARTELERA = {
      "sala": "RIO 5",
      "cine": "rio",
      "ultimasHasta": 1798044600,
-     "ventaComprobada": 1797842664
+     "ventaComprobada": 1797877006
     }
    ],
    "cartel": "carteles/lbn-ruinas-70x100-edit-003-280x400.jpg"
@@ -460,7 +464,7 @@ window.CARTELERA = {
      "sala": "Emb2",
      "cine": "glorieta",
      "ultimasHasta": 1797960600,
-     "ventaComprobada": 1797842649
+     "ventaComprobada": 1797877002
     },
     {
      "fecha": "2026-12-23",
@@ -549,7 +553,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1797879600,
-     "ventaComprobada": 1797842636
+     "ventaComprobada": 1797876981
     }
    ],
    "cartel": "carteles/losquesequedantheholdovers-poster-280x400.jpg"
@@ -573,7 +577,7 @@ window.CARTELERA = {
    "titulo": "You Can See Everything (Puedes verlo todo)",
    "version": "VOSE",
    "duracion": 174,
-   "edad": "",
+   "edad": "12",
    "sesiones": [
     {
      "fecha": "2026-12-25",
@@ -597,25 +601,10 @@ window.CARTELERA = {
    "cartel": "carteles/puedes-verlo-todo-poster-espana-fecha-baja-scaled-1-280x400.jpg"
   },
   {
-   "titulo": "Ink. El escándalo es noticia",
-   "version": "VOSE",
-   "duracion": 116,
-   "edad": "",
-   "sesiones": [
-    {
-     "fecha": "2026-12-22",
-     "hora": "20:10",
-     "sala": "RIO 4",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/ink-418903422-large-280x400.jpg"
-  },
-  {
    "titulo": "Sucederá esta noche",
    "version": "VOSE",
    "duracion": 103,
-   "edad": "",
+   "edad": "12",
    "sesiones": [
     {
      "fecha": "2026-12-22",
@@ -640,6 +629,36 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/la-gran-familia-880158766-large-280x400.jpg"
+  },
+  {
+   "titulo": "Ink. El escándalo es noticia",
+   "version": "VOSE",
+   "duracion": 116,
+   "edad": "",
+   "sesiones": [
+    {
+     "fecha": "2026-12-22",
+     "hora": "20:10",
+     "sala": "RIO 4",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/ink-418903422-large-280x400.jpg"
+  },
+  {
+   "titulo": "Sucederá esta noche",
+   "version": "VOSE",
+   "duracion": 103,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2026-12-22",
+     "hora": "20:10",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/succedera-questa-notte-975758125-large-280x400.jpg"
   },
   {
    "titulo": "Sesión de cortometrajes: El día más corto 2026",
@@ -689,7 +708,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1798369200,
-     "ventaComprobada": 1797842678
+     "ventaComprobada": 1797877040
     }
    ],
    "cartel": "carteles/262070-280x400.webp"
