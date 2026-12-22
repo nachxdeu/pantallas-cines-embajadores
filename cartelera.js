@@ -2,8 +2,235 @@
 window.CARTELERA = {
  "fecha": "2026-12-22",
  "hasta": "2026-12-28",
- "actualizado": "2026-12-22T08:07",
+ "actualizado": "2026-12-22T16:00",
  "peliculas": [
+  {
+   "titulo": "You Can See Everything (Puedes verlo todo)",
+   "version": "VOSE",
+   "duracion": 174,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2026-12-25",
+     "hora": "17:25",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-25",
+     "hora": "20:35",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-25",
+     "hora": "22:00",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "11:30",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "11:45",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "17:05",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "20:45",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "22:10",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "11:30",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "11:45",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "17:45",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "20:50",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "22:00",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "11:45",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "19:30",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "21:45",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/puedes-verlo-todo-poster-espana-fecha-baja-scaled-1-280x400.jpg"
+  },
+  {
+   "titulo": "Sucederá esta noche",
+   "version": "VOSE",
+   "duracion": 103,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2026-12-22",
+     "hora": "20:10",
+     "sala": "Emb3",
+     "cine": "glorieta",
+     "ultimasHasta": 1797966600,
+     "ventaComprobada": 1797951383
+    },
+    {
+     "fecha": "2026-12-25",
+     "hora": "20:00",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-25",
+     "hora": "22:05",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "16:00",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "20:30",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "16:00",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "20:20",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "16:00",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "18:10",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/succedera-questa-notte-975758125-large-280x400.jpg"
+  },
+  {
+   "titulo": "Jumanji: Mundo abierto",
+   "version": "Castellano",
+   "duracion": 126,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2026-12-25",
+     "hora": "17:15",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "11:50",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "15:50",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "18:10",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "15:45",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "18:05",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "16:15",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "18:00",
+     "sala": "RIO 6",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/jumanji-open-world-203222351-large-280x400.jpg"
+  },
   {
    "titulo": "Dune: Parte Tres",
    "version": "VOSE",
@@ -57,6 +284,66 @@ window.CARTELERA = {
      "hora": "17:15",
      "sala": "RIO 4",
      "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-25",
+     "hora": "17:45",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-25",
+     "hora": "19:40",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-25",
+     "hora": "22:15",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "17:40",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "19:35",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "22:25",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "17:40",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "20:20",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "17:40",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "20:20",
+     "sala": "RIO 6",
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/dune-parte-tres-280x400.jpg"
@@ -86,7 +373,9 @@ window.CARTELERA = {
      "fecha": "2026-12-22",
      "hora": "19:55",
      "sala": "Emb1",
-     "cine": "glorieta"
+     "cine": "glorieta",
+     "ultimasHasta": 1797965700,
+     "ventaComprobada": 1797951381
     },
     {
      "fecha": "2026-12-22",
@@ -123,6 +412,54 @@ window.CARTELERA = {
      "hora": "17:40",
      "sala": "Emb1",
      "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-25",
+     "hora": "22:30",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "20:10",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "22:30",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "17:45",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "20:05",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "22:25",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "19:25",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "22:00",
+     "sala": "Emb2",
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/club-kid-poester-globos-de-oro-baja-1-280x400.jpg"
@@ -150,6 +487,18 @@ window.CARTELERA = {
      "hora": "18:00",
      "sala": "RIO 5",
      "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "15:45",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "16:00",
+     "sala": "RIO 6",
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/animal-farm-249591155-large-280x400.jpg"
@@ -166,7 +515,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1797957600,
-     "ventaComprobada": 1797923176
+     "ventaComprobada": 1797951369
     },
     {
      "fecha": "2026-12-23",
@@ -185,9 +534,48 @@ window.CARTELERA = {
      "hora": "18:00",
      "sala": "RIO 6",
      "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-25",
+     "hora": "17:45",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "20:20",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "18:05",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "17:10",
+     "sala": "Emb1",
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/p-eldirector-1-280x400.jpg"
+  },
+  {
+   "titulo": "Club Kid",
+   "version": "Castellano",
+   "duracion": 126,
+   "edad": "16",
+   "sesiones": [
+    {
+     "fecha": "2026-12-25",
+     "hora": "19:40",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/club-kid-poester-globos-de-oro-baja-1-280x400.jpg"
   },
   {
    "titulo": "Hechizo: Bienvenidos a Hexe",
@@ -217,6 +605,36 @@ window.CARTELERA = {
      "fecha": "2026-12-24",
      "hora": "16:00",
      "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-25",
+     "hora": "17:40",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "12:00",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "15:45",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "15:45",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "11:50",
+     "sala": "RIO 5",
      "cine": "rio"
     }
    ],
@@ -251,6 +669,42 @@ window.CARTELERA = {
      "hora": "18:00",
      "sala": "Emb2",
      "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-25",
+     "hora": "17:15",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-25",
+     "hora": "22:30",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "18:05",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "22:35",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "18:50",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "17:10",
+     "sala": "Emb3",
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/wild-horse-nine-280x400.jpg"
@@ -265,7 +719,9 @@ window.CARTELERA = {
      "fecha": "2026-12-22",
      "hora": "17:55",
      "sala": "Emb3",
-     "cine": "glorieta"
+     "cine": "glorieta",
+     "ultimasHasta": 1797958500,
+     "ventaComprobada": 1797951373
     }
    ],
    "cartel": "carteles/wild-horse-nine-280x400.jpg"
@@ -305,6 +761,48 @@ window.CARTELERA = {
      "hora": "18:20",
      "sala": "Emb3",
      "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-25",
+     "hora": "20:35",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "15:45",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "20:30",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "16:00",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "20:20",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "16:00",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "20:15",
+     "sala": "Emb2",
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/images-1-280x400.jpeg"
@@ -341,6 +839,30 @@ window.CARTELERA = {
      "hora": "11:45",
      "sala": "RIO 5",
      "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-25",
+     "hora": "19:30",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "17:45",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "20:30",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "20:30",
+     "sala": "RIO 5",
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/lbn-ruinas-70x100-edit-003-280x400.jpg"
@@ -368,6 +890,12 @@ window.CARTELERA = {
      "hora": "22:30",
      "sala": "RIO 5",
      "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "22:35",
+     "sala": "Emb3",
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/ruega-por-nosotras-406628296-large-2-280x400.jpg"
@@ -390,7 +918,7 @@ window.CARTELERA = {
      "sala": "Emb2",
      "cine": "glorieta",
      "ultimasHasta": 1797960600,
-     "ventaComprobada": 1797923185
+     "ventaComprobada": 1797951379
     },
     {
      "fecha": "2026-12-23",
@@ -408,6 +936,21 @@ window.CARTELERA = {
    "cartel": "carteles/el-mal-padre-632788069-large-1-280x400.jpg"
   },
   {
+   "titulo": "Charlie, el superperro",
+   "version": "Castellano",
+   "duracion": 91,
+   "edad": "tp",
+   "sesiones": [
+    {
+     "fecha": "2026-12-27",
+     "hora": "16:00",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/charlie-the-wonderdog-658110004-large-280x400.jpg"
+  },
+  {
    "titulo": "Hermanas",
    "version": "Castellano",
    "duracion": 102,
@@ -423,6 +966,36 @@ window.CARTELERA = {
    "cartel": "carteles/hermanas-377583177-large-280x400.jpg"
   },
   {
+   "titulo": "La invasió dels bàrbars",
+   "version": "VOSE",
+   "duracion": 117,
+   "edad": "16",
+   "sesiones": [
+    {
+     "fecha": "2026-12-26",
+     "hora": "17:20",
+     "sala": "RIO 6",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/captura-de-pantalla-2026-03-16-a-las-14-56-34-280x400.png"
+  },
+  {
+   "titulo": "Iron Boy",
+   "version": "Castellano",
+   "duracion": 90,
+   "edad": "7",
+   "sesiones": [
+    {
+     "fecha": "2026-12-28",
+     "hora": "12:00",
+     "sala": "RIO 6",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/le-corset-464938699-large-280x400.jpg"
+  },
+  {
    "titulo": "The Doom Generation",
    "version": "VOSE",
    "duracion": 85,
@@ -436,6 +1009,48 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/the-doom-generation-101719930-large-280x400.jpg"
+  },
+  {
+   "titulo": "2046",
+   "version": "VOSE",
+   "duracion": 128,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2026-12-28",
+     "hora": "22:35",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/2046-poster-280x400.jpg"
+  },
+  {
+   "titulo": "Las maestras de la República",
+   "version": "Castellano",
+   "duracion": 63,
+   "edad": "",
+   "sesiones": [
+    {
+     "fecha": "2026-12-26",
+     "hora": "15:45",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "12:00",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "16:00",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/las-maestras-de-la-republica-737093307-large-280x400.jpg"
   },
   {
    "titulo": "Ink. El escándalo es noticia",
@@ -483,53 +1098,17 @@ window.CARTELERA = {
    "cartel": "carteles/captura-de-pantalla-2026-11-19-a-las-12-01-55-280x400.png"
   },
   {
-   "titulo": "Sucederá esta noche",
-   "version": "VOSE",
-   "duracion": 103,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2026-12-22",
-     "hora": "20:10",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/succedera-questa-notte-975758125-large-280x400.jpg"
-  },
-  {
-   "titulo": "You Can See Everything (Puedes verlo todo)",
-   "version": "VOSE",
-   "duracion": 174,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2026-12-25",
-     "hora": "22:00",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-26",
-     "hora": "11:45",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-27",
-     "hora": "11:45",
-     "sala": "RIO 4",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/puedes-verlo-todo-poster-espana-fecha-baja-scaled-1-280x400.jpg"
-  },
-  {
    "titulo": "Volver a soñar: La historia interminable",
    "version": "Castellano",
    "duracion": 96,
    "edad": "tp",
    "sesiones": [
+    {
+     "fecha": "2026-12-26",
+     "hora": "11:45",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    },
     {
      "fecha": "2026-12-26",
      "hora": "12:00",
@@ -553,11 +1132,17 @@ window.CARTELERA = {
     },
     {
      "fecha": "2026-12-27",
+     "hora": "11:50",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-27",
      "hora": "12:00",
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1798369200,
-     "ventaComprobada": 1797923219
+     "ventaComprobada": 1797951512
     }
    ],
    "cartel": "carteles/262070-280x400.webp"
@@ -576,6 +1161,21 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/carol-poster-280x400.jpg"
+  },
+  {
+   "titulo": "La bruja",
+   "version": "VOSE",
+   "duracion": 92,
+   "edad": "16",
+   "sesiones": [
+    {
+     "fecha": "2026-12-27",
+     "hora": "22:25",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/the-witch-239048309-large-280x400.jpg"
   }
  ]
 };
