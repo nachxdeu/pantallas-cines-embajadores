@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-22",
  "hasta": "2026-12-28",
- "actualizado": "2026-12-22T01:46",
+ "actualizado": "2026-12-22T08:07",
  "peliculas": [
   {
    "titulo": "Dune: Parte Tres",
@@ -166,7 +166,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1797957600,
-     "ventaComprobada": 1797900355
+     "ventaComprobada": 1797923176
     },
     {
      "fecha": "2026-12-23",
@@ -390,7 +390,7 @@ window.CARTELERA = {
      "sala": "Emb2",
      "cine": "glorieta",
      "ultimasHasta": 1797960600,
-     "ventaComprobada": 1797900365
+     "ventaComprobada": 1797923185
     },
     {
      "fecha": "2026-12-23",
@@ -557,7 +557,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1798369200,
-     "ventaComprobada": 1797900409
+     "ventaComprobada": 1797923219
     }
    ],
    "cartel": "carteles/262070-280x400.webp"
