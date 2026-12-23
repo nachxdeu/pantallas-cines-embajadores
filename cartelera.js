@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-23",
  "hasta": "2026-12-29",
- "actualizado": "2026-12-23T01:49",
+ "actualizado": "2026-12-23T07:39",
  "peliculas": [
   {
    "titulo": "You Can See Everything (Puedes verlo todo)",
@@ -961,7 +961,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1798369200,
-     "ventaComprobada": 1797986973
+     "ventaComprobada": 1798007947
     }
    ],
    "cartel": "carteles/262070-280x400.webp"
@@ -999,7 +999,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1798572600,
-     "ventaComprobada": 1797986997
+     "ventaComprobada": 1798007974
     }
    ],
    "cartel": "carteles/the-witch-239048309-large-280x400.jpg"
