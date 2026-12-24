@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-24",
  "hasta": "2026-12-30",
- "actualizado": "2026-12-24T07:39",
+ "actualizado": "2026-12-24T15:28",
  "peliculas": [
   {
    "titulo": "You Can See Everything (Puedes verlo todo)",
@@ -577,7 +577,7 @@ window.CARTELERA = {
     {
      "fecha": "2026-12-30",
      "hora": "22:35",
-     "sala": "Emb1",
+     "sala": "Emb2",
      "cine": "glorieta"
     }
    ],
@@ -783,12 +783,6 @@ window.CARTELERA = {
      "hora": "18:20",
      "sala": "Emb3",
      "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-30",
-     "hora": "22:35",
-     "sala": "Emb2",
-     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/wild-horse-nine-280x400.jpg"
@@ -944,21 +938,6 @@ window.CARTELERA = {
    "cartel": "carteles/lbn-ruinas-70x100-edit-003-280x400.jpg"
   },
   {
-   "titulo": "Wildwood (El bosque salvaje)",
-   "version": "Castellano",
-   "duracion": 130,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "12:00",
-     "sala": "RIO 6",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/jp00002u-280x400.jpg"
-  },
-  {
    "titulo": "Ruega por nosotras",
    "version": "Castellano",
    "duracion": 136,
@@ -972,27 +951,6 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/ruega-por-nosotras-406628296-large-2-280x400.jpg"
-  },
-  {
-   "titulo": "Charlie, el superperro",
-   "version": "Castellano",
-   "duracion": 91,
-   "edad": "tp",
-   "sesiones": [
-    {
-     "fecha": "2026-12-27",
-     "hora": "15:55",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-27",
-     "hora": "16:00",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/charlie-the-wonderdog-658110004-large-280x400.jpg"
   },
   {
    "titulo": "El mal padre",
@@ -1016,25 +974,40 @@ window.CARTELERA = {
    "cartel": "carteles/el-mal-padre-632788069-large-1-280x400.jpg"
   },
   {
-   "titulo": "La invasió dels bàrbars",
-   "version": "VOSE",
-   "duracion": 117,
-   "edad": "16",
+   "titulo": "Charlie, el superperro",
+   "version": "Castellano",
+   "duracion": 91,
+   "edad": "tp",
    "sesiones": [
     {
-     "fecha": "2026-12-26",
-     "hora": "12:00",
-     "sala": "RIO 6",
+     "fecha": "2026-12-27",
+     "hora": "15:55",
+     "sala": "RIO 4",
      "cine": "rio"
     },
     {
-     "fecha": "2026-12-26",
-     "hora": "17:20",
+     "fecha": "2026-12-27",
+     "hora": "16:00",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/charlie-the-wonderdog-658110004-large-280x400.jpg"
+  },
+  {
+   "titulo": "Wildwood (El bosque salvaje)",
+   "version": "Castellano",
+   "duracion": 130,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2026-12-29",
+     "hora": "12:00",
      "sala": "RIO 6",
      "cine": "rio"
     }
    ],
-   "cartel": "carteles/captura-de-pantalla-2026-03-16-a-las-14-56-34-280x400.png"
+   "cartel": "carteles/jp00002u-280x400.jpg"
   },
   {
    "titulo": "Iron Boy",
@@ -1052,34 +1025,64 @@ window.CARTELERA = {
    "cartel": "carteles/le-corset-464938699-large-280x400.jpg"
   },
   {
-   "titulo": "La ciudad de las estrellas (La La Land)",
+   "titulo": "La invasió dels bàrbars",
    "version": "VOSE",
-   "duracion": 127,
-   "edad": "tp",
+   "duracion": 117,
+   "edad": "16",
    "sesiones": [
     {
-     "fecha": "2026-12-29",
-     "hora": "22:30",
-     "sala": "Emb1",
-     "cine": "glorieta"
+     "fecha": "2026-12-26",
+     "hora": "12:00",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-26",
+     "hora": "17:20",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-27",
+     "hora": "12:00",
+     "sala": "RIO 6",
+     "cine": "rio"
     }
    ],
-   "cartel": "carteles/la-la-land-133356261-large-280x400.jpg"
+   "cartel": "carteles/captura-de-pantalla-2026-03-16-a-las-14-56-34-280x400.png"
   },
   {
-   "titulo": "2046",
-   "version": "VOSE",
-   "duracion": 128,
-   "edad": "12",
+   "titulo": "Las maestras de la República",
+   "version": "Castellano",
+   "duracion": 63,
+   "edad": "",
    "sesiones": [
     {
-     "fecha": "2026-12-28",
-     "hora": "22:35",
+     "fecha": "2026-12-26",
+     "hora": "15:45",
      "sala": "Emb1",
      "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-28",
+     "hora": "16:00",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-29",
+     "hora": "16:00",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "16:00",
+     "sala": "RIO 6",
+     "cine": "rio"
     }
    ],
-   "cartel": "carteles/2046-poster-280x400.jpg"
+   "cartel": "carteles/las-maestras-de-la-republica-737093307-large-280x400.jpg"
   },
   {
    "titulo": "El viaje de Chihiro",
@@ -1112,43 +1115,78 @@ window.CARTELERA = {
    "cartel": "carteles/ponyo-70x100cm-ok-280x400.jpg"
   },
   {
-   "titulo": "Las maestras de la República",
-   "version": "Castellano",
-   "duracion": 63,
-   "edad": "",
+   "titulo": "La ciudad de las estrellas (La La Land)",
+   "version": "VOSE",
+   "duracion": 127,
+   "edad": "tp",
    "sesiones": [
     {
-     "fecha": "2026-12-26",
-     "hora": "15:45",
+     "fecha": "2026-12-29",
+     "hora": "22:30",
      "sala": "Emb1",
      "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-27",
-     "hora": "12:00",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
+    }
+   ],
+   "cartel": "carteles/la-la-land-133356261-large-280x400.jpg"
+  },
+  {
+   "titulo": "2046",
+   "version": "VOSE",
+   "duracion": 128,
+   "edad": "12",
+   "sesiones": [
     {
      "fecha": "2026-12-28",
-     "hora": "16:00",
+     "hora": "22:35",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/2046-poster-280x400.jpg"
+  },
+  {
+   "titulo": "La bruja",
+   "version": "VOSE",
+   "duracion": 92,
+   "edad": "16",
+   "sesiones": [
+    {
+     "fecha": "2026-12-27",
+     "hora": "22:30",
      "sala": "Emb1",
      "cine": "glorieta"
     },
     {
      "fecha": "2026-12-29",
-     "hora": "16:00",
-     "sala": "Emb1",
-     "cine": "glorieta"
+     "hora": "20:30",
+     "sala": "RIO 4",
+     "cine": "rio",
+     "ultimasHasta": 1798572600,
+     "ventaComprobada": 1798122511
     },
     {
      "fecha": "2026-12-30",
-     "hora": "16:00",
-     "sala": "RIO 6",
+     "hora": "22:20",
+     "sala": "RIO 5",
      "cine": "rio"
     }
    ],
-   "cartel": "carteles/las-maestras-de-la-republica-737093307-large-280x400.jpg"
+   "cartel": "carteles/the-witch-239048309-large-280x400.jpg"
+  },
+  {
+   "titulo": "Close",
+   "version": "VOSE",
+   "duracion": 104,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "22:35",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/close-poster.jpg"
   },
   {
    "titulo": "Volver a soñar: La historia interminable",
@@ -1168,7 +1206,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1798282800,
-     "ventaComprobada": 1798094322
+     "ventaComprobada": 1798122460
     }
    ],
    "cartel": "carteles/51jsbvmspsl-ac-uf10001000-ql80-280x400.jpg"
@@ -1197,7 +1235,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1798369200,
-     "ventaComprobada": 1798094335
+     "ventaComprobada": 1798122477
     }
    ],
    "cartel": "carteles/262070-280x400.webp"
@@ -1216,35 +1254,6 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/carol-poster-280x400.jpg"
-  },
-  {
-   "titulo": "La bruja",
-   "version": "VOSE",
-   "duracion": 92,
-   "edad": "16",
-   "sesiones": [
-    {
-     "fecha": "2026-12-27",
-     "hora": "22:30",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-29",
-     "hora": "20:30",
-     "sala": "RIO 4",
-     "cine": "rio",
-     "ultimasHasta": 1798572600,
-     "ventaComprobada": 1798094366
-    },
-    {
-     "fecha": "2026-12-30",
-     "hora": "22:20",
-     "sala": "RIO 5",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/the-witch-239048309-large-280x400.jpg"
   },
   {
    "titulo": "Música en cine: Vida y Amigos",
