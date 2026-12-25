@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-25",
  "hasta": "2026-12-31",
- "actualizado": "2026-12-25T07:32",
+ "actualizado": "2026-12-25T15:15",
  "peliculas": [
   {
    "titulo": "You Can See Everything (Puedes verlo todo)",
@@ -1150,7 +1150,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1798572600,
-     "ventaComprobada": 1798180336
+     "ventaComprobada": 1798208111
     },
     {
      "fecha": "2026-12-30",
@@ -1194,7 +1194,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1798282800,
-     "ventaComprobada": 1798180290
+     "ventaComprobada": 1798208060
     }
    ],
    "cartel": "carteles/51jsbvmspsl-ac-uf10001000-ql80-280x400.jpg"
@@ -1223,7 +1223,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1798369200,
-     "ventaComprobada": 1798180305
+     "ventaComprobada": 1798208077
     }
    ],
    "cartel": "carteles/262070-280x400.webp"
