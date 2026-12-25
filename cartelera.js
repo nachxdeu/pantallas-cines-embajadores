@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-25",
  "hasta": "2026-12-31",
- "actualizado": "2026-12-25T15:15",
+ "actualizado": "2026-12-25T20:57",
  "peliculas": [
   {
    "titulo": "You Can See Everything (Puedes verlo todo)",
@@ -176,12 +176,6 @@ window.CARTELERA = {
      "cine": "glorieta"
     },
     {
-     "fecha": "2026-12-25",
-     "hora": "19:40",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
      "fecha": "2026-12-26",
      "hora": "11:50",
      "sala": "Emb2",
@@ -200,12 +194,6 @@ window.CARTELERA = {
      "cine": "glorieta"
     },
     {
-     "fecha": "2026-12-26",
-     "hora": "20:35",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
      "fecha": "2026-12-27",
      "hora": "15:45",
      "sala": "RIO 6",
@@ -218,12 +206,6 @@ window.CARTELERA = {
      "cine": "glorieta"
     },
     {
-     "fecha": "2026-12-27",
-     "hora": "20:20",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
      "fecha": "2026-12-28",
      "hora": "16:15",
      "sala": "RIO 4",
@@ -233,12 +215,6 @@ window.CARTELERA = {
      "fecha": "2026-12-28",
      "hora": "17:55",
      "sala": "RIO 6",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-28",
-     "hora": "20:15",
-     "sala": "RIO 5",
      "cine": "rio"
     },
     {
@@ -260,12 +236,6 @@ window.CARTELERA = {
      "cine": "glorieta"
     },
     {
-     "fecha": "2026-12-29",
-     "hora": "20:15",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
      "fecha": "2026-12-30",
      "hora": "16:40",
      "sala": "RIO 4",
@@ -276,12 +246,6 @@ window.CARTELERA = {
      "hora": "18:05",
      "sala": "Emb2",
      "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-30",
-     "hora": "20:30",
-     "sala": "RIO 5",
-     "cine": "rio"
     },
     {
      "fecha": "2026-12-31",
@@ -410,12 +374,6 @@ window.CARTELERA = {
      "fecha": "2026-12-25",
      "hora": "19:40",
      "sala": "RIO 6",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-25",
-     "hora": "22:15",
-     "sala": "RIO 5",
      "cine": "rio"
     },
     {
@@ -1150,7 +1108,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1798572600,
-     "ventaComprobada": 1798208111
+     "ventaComprobada": 1798228609
     },
     {
      "fecha": "2026-12-30",
@@ -1194,7 +1152,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1798282800,
-     "ventaComprobada": 1798208060
+     "ventaComprobada": 1798228567
     }
    ],
    "cartel": "carteles/51jsbvmspsl-ac-uf10001000-ql80-280x400.jpg"
@@ -1223,7 +1181,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1798369200,
-     "ventaComprobada": 1798208077
+     "ventaComprobada": 1798228581
     }
    ],
    "cartel": "carteles/262070-280x400.webp"
@@ -1238,7 +1196,9 @@ window.CARTELERA = {
      "fecha": "2026-12-28",
      "hora": "20:00",
      "sala": "RIO 4",
-     "cine": "rio"
+     "cine": "rio",
+     "ultimasHasta": 1798484400,
+     "ventaComprobada": 1798228600
     }
    ],
    "cartel": "carteles/carol-poster-280x400.jpg"
