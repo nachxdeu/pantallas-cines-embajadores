@@ -1,8 +1,8 @@
 // Generado automáticamente por actualizar_cartelera.py. No editar a mano.
 window.CARTELERA = {
- "fecha": "2026-12-25",
- "hasta": "2026-12-31",
- "actualizado": "2026-12-25T20:57",
+ "fecha": "2026-12-26",
+ "hasta": "2027-01-01",
+ "actualizado": "2026-12-26T00:52",
  "peliculas": [
   {
    "titulo": "You Can See Everything (Puedes verlo todo)",
@@ -10,24 +10,6 @@ window.CARTELERA = {
    "duracion": 174,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-25",
-     "hora": "17:25",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-25",
-     "hora": "20:35",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-25",
-     "hora": "22:00",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2026-12-26",
      "hora": "11:30",
@@ -38,7 +20,9 @@ window.CARTELERA = {
      "fecha": "2026-12-26",
      "hora": "11:45",
      "sala": "RIO 4",
-     "cine": "rio"
+     "cine": "rio",
+     "ultimasHasta": 1798281900,
+     "ventaComprobada": 1798242669
     },
     {
      "fecha": "2026-12-26",
@@ -170,12 +154,6 @@ window.CARTELERA = {
    "edad": "12",
    "sesiones": [
     {
-     "fecha": "2026-12-25",
-     "hora": "17:15",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-26",
      "hora": "11:50",
      "sala": "Emb2",
@@ -269,18 +247,6 @@ window.CARTELERA = {
    "edad": "12",
    "sesiones": [
     {
-     "fecha": "2026-12-25",
-     "hora": "20:00",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-25",
-     "hora": "22:05",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-26",
      "hora": "16:00",
      "sala": "Emb3",
@@ -364,18 +330,6 @@ window.CARTELERA = {
    "duracion": 145,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-25",
-     "hora": "17:45",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-25",
-     "hora": "19:40",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
     {
      "fecha": "2026-12-26",
      "hora": "17:40",
@@ -473,18 +427,6 @@ window.CARTELERA = {
    "edad": "16",
    "sesiones": [
     {
-     "fecha": "2026-12-25",
-     "hora": "19:40",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-25",
-     "hora": "22:30",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
-    {
      "fecha": "2026-12-26",
      "hora": "20:10",
      "sala": "Emb1",
@@ -566,12 +508,6 @@ window.CARTELERA = {
    "edad": "",
    "sesiones": [
     {
-     "fecha": "2026-12-25",
-     "hora": "17:40",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
-    {
      "fecha": "2026-12-26",
      "hora": "15:45",
      "sala": "RIO 4",
@@ -616,12 +552,6 @@ window.CARTELERA = {
    "duracion": 115,
    "edad": "7",
    "sesiones": [
-    {
-     "fecha": "2026-12-25",
-     "hora": "17:45",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2026-12-26",
      "hora": "20:20",
@@ -695,18 +625,6 @@ window.CARTELERA = {
    "edad": "16",
    "sesiones": [
     {
-     "fecha": "2026-12-25",
-     "hora": "17:15",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-25",
-     "hora": "22:30",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-26",
      "hora": "18:05",
      "sala": "Emb3",
@@ -766,12 +684,6 @@ window.CARTELERA = {
    "duracion": 82,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-25",
-     "hora": "20:35",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
     {
      "fecha": "2026-12-26",
      "hora": "15:45",
@@ -850,12 +762,6 @@ window.CARTELERA = {
    "duracion": 159,
    "edad": "16",
    "sesiones": [
-    {
-     "fecha": "2026-12-25",
-     "hora": "19:30",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2026-12-26",
      "hora": "17:45",
@@ -1108,7 +1014,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1798572600,
-     "ventaComprobada": 1798228609
+     "ventaComprobada": 1798242758
     },
     {
      "fecha": "2026-12-30",
@@ -1152,7 +1058,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1798282800,
-     "ventaComprobada": 1798228567
+     "ventaComprobada": 1798242677
     }
    ],
    "cartel": "carteles/51jsbvmspsl-ac-uf10001000-ql80-280x400.jpg"
@@ -1181,7 +1087,7 @@ window.CARTELERA = {
      "sala": "Emb1",
      "cine": "glorieta",
      "ultimasHasta": 1798369200,
-     "ventaComprobada": 1798228581
+     "ventaComprobada": 1798242727
     }
    ],
    "cartel": "carteles/262070-280x400.webp"
@@ -1198,7 +1104,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1798484400,
-     "ventaComprobada": 1798228600
+     "ventaComprobada": 1798242748
     }
    ],
    "cartel": "carteles/carol-poster-280x400.jpg"
