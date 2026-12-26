@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-26",
  "hasta": "2027-01-01",
- "actualizado": "2026-12-26T17:38",
+ "actualizado": "2026-12-26T21:25",
  "peliculas": [
   {
    "titulo": "You Can See Everything (Puedes verlo todo)",
@@ -167,9 +167,7 @@ window.CARTELERA = {
      "fecha": "2026-12-26",
      "hora": "18:10",
      "sala": "Emb2",
-     "cine": "glorieta",
-     "ultimasHasta": 1798305000,
-     "ventaComprobada": 1798303049
+     "cine": "glorieta"
     },
     {
      "fecha": "2026-12-27",
@@ -1081,7 +1079,9 @@ window.CARTELERA = {
      "fecha": "2026-12-27",
      "hora": "12:00",
      "sala": "Emb1",
-     "cine": "glorieta"
+     "cine": "glorieta",
+     "ultimasHasta": 1798369200,
+     "ventaComprobada": 1798316673
     }
    ],
    "cartel": "carteles/262070-280x400.webp"
