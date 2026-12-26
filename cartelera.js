@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-26",
  "hasta": "2027-01-01",
- "actualizado": "2026-12-26T00:52",
+ "actualizado": "2026-12-26T04:28",
  "peliculas": [
   {
    "titulo": "You Can See Everything (Puedes verlo todo)",
@@ -20,9 +20,7 @@ window.CARTELERA = {
      "fecha": "2026-12-26",
      "hora": "11:45",
      "sala": "RIO 4",
-     "cine": "rio",
-     "ultimasHasta": 1798281900,
-     "ventaComprobada": 1798242669
+     "cine": "rio"
     },
     {
      "fecha": "2026-12-26",
@@ -1012,9 +1010,7 @@ window.CARTELERA = {
      "fecha": "2026-12-29",
      "hora": "20:30",
      "sala": "RIO 4",
-     "cine": "rio",
-     "ultimasHasta": 1798572600,
-     "ventaComprobada": 1798242758
+     "cine": "rio"
     },
     {
      "fecha": "2026-12-30",
@@ -1056,9 +1052,7 @@ window.CARTELERA = {
      "fecha": "2026-12-26",
      "hora": "12:00",
      "sala": "Emb1",
-     "cine": "glorieta",
-     "ultimasHasta": 1798282800,
-     "ventaComprobada": 1798242677
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/51jsbvmspsl-ac-uf10001000-ql80-280x400.jpg"
@@ -1085,9 +1079,7 @@ window.CARTELERA = {
      "fecha": "2026-12-27",
      "hora": "12:00",
      "sala": "Emb1",
-     "cine": "glorieta",
-     "ultimasHasta": 1798369200,
-     "ventaComprobada": 1798242727
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/262070-280x400.webp"
@@ -1102,9 +1094,7 @@ window.CARTELERA = {
      "fecha": "2026-12-28",
      "hora": "20:00",
      "sala": "RIO 4",
-     "cine": "rio",
-     "ultimasHasta": 1798484400,
-     "ventaComprobada": 1798242748
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/carol-poster-280x400.jpg"
