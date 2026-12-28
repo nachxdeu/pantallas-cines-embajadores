@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-28",
  "hasta": "2027-01-03",
- "actualizado": "2026-12-28T03:03",
+ "actualizado": "2026-12-28T10:41",
  "peliculas": [
   {
    "titulo": "You Can See Everything (Puedes verlo todo)",
@@ -20,7 +20,9 @@ window.CARTELERA = {
      "fecha": "2026-12-28",
      "hora": "19:30",
      "sala": "Emb1",
-     "cine": "glorieta"
+     "cine": "glorieta",
+     "ultimasHasta": 1798482600,
+     "ventaComprobada": 1798450829
     },
     {
      "fecha": "2026-12-28",
@@ -38,7 +40,9 @@ window.CARTELERA = {
      "fecha": "2026-12-29",
      "hora": "19:25",
      "sala": "Emb1",
-     "cine": "glorieta"
+     "cine": "glorieta",
+     "ultimasHasta": 1798568700,
+     "ventaComprobada": 1798450851
     },
     {
      "fecha": "2026-12-29",
@@ -286,7 +290,7 @@ window.CARTELERA = {
      "sala": "Emb3",
      "cine": "glorieta",
      "ultimasHasta": 1798482300,
-     "ventaComprobada": 1798423350
+     "ventaComprobada": 1798450826
     },
     {
      "fecha": "2026-12-28",
@@ -549,7 +553,7 @@ window.CARTELERA = {
      "sala": "RIO 5",
      "cine": "rio",
      "ultimasHasta": 1798562700,
-     "ventaComprobada": 1798423373
+     "ventaComprobada": 1798450849
     }
    ],
    "cartel": "carteles/el-mal-padre-632788069-large-1-280x400.jpg"
@@ -668,7 +672,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1798572600,
-     "ventaComprobada": 1798423376
+     "ventaComprobada": 1798450857
     },
     {
      "fecha": "2026-12-30",
@@ -706,7 +710,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1798484400,
-     "ventaComprobada": 1798423354
+     "ventaComprobada": 1798450831
     }
    ],
    "cartel": "carteles/carol-poster-280x400.jpg"
@@ -723,7 +727,7 @@ window.CARTELERA = {
      "sala": "RIO 5",
      "cine": "rio",
      "ultimasHasta": 1798570800,
-     "ventaComprobada": 1798423374
+     "ventaComprobada": 1798450853
     }
    ],
    "cartel": "carteles/posternavidad-280x400.jpg"
