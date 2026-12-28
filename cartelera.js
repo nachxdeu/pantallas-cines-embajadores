@@ -1,8 +1,8 @@
 // Generado automáticamente por actualizar_cartelera.py. No editar a mano.
 window.CARTELERA = {
- "fecha": "2026-12-27",
- "hasta": "2027-01-02",
- "actualizado": "2026-12-27T23:05",
+ "fecha": "2026-12-28",
+ "hasta": "2027-01-03",
+ "actualizado": "2026-12-28T03:03",
  "peliculas": [
   {
    "titulo": "You Can See Everything (Puedes verlo todo)",
@@ -10,36 +10,6 @@ window.CARTELERA = {
    "duracion": 174,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-27",
-     "hora": "11:30",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-27",
-     "hora": "11:45",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-27",
-     "hora": "17:45",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-27",
-     "hora": "20:50",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-27",
-     "hora": "22:00",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2026-12-28",
      "hora": "11:45",
@@ -122,18 +92,6 @@ window.CARTELERA = {
    "edad": "12",
    "sesiones": [
     {
-     "fecha": "2026-12-27",
-     "hora": "15:45",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-27",
-     "hora": "18:05",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-28",
      "hora": "16:15",
      "sala": "RIO 4",
@@ -197,18 +155,6 @@ window.CARTELERA = {
    "edad": "12",
    "sesiones": [
     {
-     "fecha": "2026-12-27",
-     "hora": "16:00",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-27",
-     "hora": "20:25",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-28",
      "hora": "16:00",
      "sala": "Emb2",
@@ -268,18 +214,6 @@ window.CARTELERA = {
    "duracion": 145,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-27",
-     "hora": "17:40",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-27",
-     "hora": "20:20",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
     {
      "fecha": "2026-12-28",
      "hora": "17:40",
@@ -347,30 +281,12 @@ window.CARTELERA = {
    "edad": "16",
    "sesiones": [
     {
-     "fecha": "2026-12-27",
-     "hora": "17:45",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-27",
-     "hora": "20:05",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-27",
-     "hora": "22:30",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-28",
      "hora": "19:25",
      "sala": "Emb3",
      "cine": "glorieta",
      "ultimasHasta": 1798482300,
-     "ventaComprobada": 1798409085
+     "ventaComprobada": 1798423350
     },
     {
      "fecha": "2026-12-28",
@@ -418,12 +334,6 @@ window.CARTELERA = {
    "edad": "",
    "sesiones": [
     {
-     "fecha": "2026-12-27",
-     "hora": "15:45",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-28",
      "hora": "11:50",
      "sala": "RIO 5",
@@ -456,12 +366,6 @@ window.CARTELERA = {
    "duracion": 115,
    "edad": "7",
    "sesiones": [
-    {
-     "fecha": "2026-12-27",
-     "hora": "18:05",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
     {
      "fecha": "2026-12-28",
      "hora": "17:20",
@@ -517,12 +421,6 @@ window.CARTELERA = {
    "edad": "16",
    "sesiones": [
     {
-     "fecha": "2026-12-27",
-     "hora": "18:00",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-28",
      "hora": "17:10",
      "sala": "Emb3",
@@ -564,18 +462,6 @@ window.CARTELERA = {
    "duracion": 82,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-27",
-     "hora": "16:00",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-27",
-     "hora": "20:15",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2026-12-28",
      "hora": "16:00",
@@ -631,12 +517,6 @@ window.CARTELERA = {
    "edad": "16",
    "sesiones": [
     {
-     "fecha": "2026-12-27",
-     "hora": "20:30",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
      "fecha": "2026-12-28",
      "hora": "20:30",
      "sala": "RIO 5",
@@ -669,31 +549,10 @@ window.CARTELERA = {
      "sala": "RIO 5",
      "cine": "rio",
      "ultimasHasta": 1798562700,
-     "ventaComprobada": 1798409105
+     "ventaComprobada": 1798423373
     }
    ],
    "cartel": "carteles/el-mal-padre-632788069-large-1-280x400.jpg"
-  },
-  {
-   "titulo": "Charlie, el superperro",
-   "version": "Castellano",
-   "duracion": 91,
-   "edad": "tp",
-   "sesiones": [
-    {
-     "fecha": "2026-12-27",
-     "hora": "15:55",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-27",
-     "hora": "16:00",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/charlie-the-wonderdog-658110004-large-280x400.jpg"
   },
   {
    "titulo": "Wildwood (El bosque salvaje)",
@@ -724,21 +583,6 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/le-corset-464938699-large-280x400.jpg"
-  },
-  {
-   "titulo": "La invasió dels bàrbars",
-   "version": "VOSE",
-   "duracion": 117,
-   "edad": "16",
-   "sesiones": [
-    {
-     "fecha": "2026-12-27",
-     "hora": "12:00",
-     "sala": "RIO 6",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/captura-de-pantalla-2026-03-16-a-las-14-56-34-280x400.png"
   },
   {
    "titulo": "Las maestras de la República",
@@ -783,21 +627,6 @@ window.CARTELERA = {
    "cartel": "carteles/jpg0003e-280x400.jpg"
   },
   {
-   "titulo": "Ponyo en el acantilado",
-   "version": "Castellano",
-   "duracion": 100,
-   "edad": "tp",
-   "sesiones": [
-    {
-     "fecha": "2026-12-27",
-     "hora": "16:00",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/ponyo-70x100cm-ok-280x400.jpg"
-  },
-  {
    "titulo": "La ciudad de las estrellas (La La Land)",
    "version": "VOSE",
    "duracion": 127,
@@ -834,18 +663,12 @@ window.CARTELERA = {
    "edad": "16",
    "sesiones": [
     {
-     "fecha": "2026-12-27",
-     "hora": "22:30",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-29",
      "hora": "20:30",
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1798572600,
-     "ventaComprobada": 1798409108
+     "ventaComprobada": 1798423376
     },
     {
      "fecha": "2026-12-30",
@@ -872,33 +695,6 @@ window.CARTELERA = {
    "cartel": "carteles/close-poster.jpg"
   },
   {
-   "titulo": "Domingo de clásicos: ¡Qué bello es vivir!",
-   "version": "VOSE",
-   "duracion": 130,
-   "edad": "tp",
-   "sesiones": [
-    {
-     "fecha": "2026-12-27",
-     "hora": "11:45",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-27",
-     "hora": "11:50",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-27",
-     "hora": "12:00",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/262070-280x400.webp"
-  },
-  {
    "titulo": "Carol",
    "version": "VOSE",
    "duracion": 118,
@@ -910,7 +706,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1798484400,
-     "ventaComprobada": 1798409089
+     "ventaComprobada": 1798423354
     }
    ],
    "cartel": "carteles/carol-poster-280x400.jpg"
@@ -927,7 +723,7 @@ window.CARTELERA = {
      "sala": "RIO 5",
      "cine": "rio",
      "ultimasHasta": 1798570800,
-     "ventaComprobada": 1798409106
+     "ventaComprobada": 1798423374
     }
    ],
    "cartel": "carteles/posternavidad-280x400.jpg"
@@ -961,6 +757,21 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/big-fish-838287233-large-280x400.jpg"
+  },
+  {
+   "titulo": "Domingo de clásicos: Cuando Harry encontró a Sally",
+   "version": "VOSE",
+   "duracion": 96,
+   "edad": "tp",
+   "sesiones": [
+    {
+     "fecha": "2027-01-03",
+     "hora": "12:00",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/when-harry-met-sally-141523594-large-280x400.jpg"
   }
  ]
 };
