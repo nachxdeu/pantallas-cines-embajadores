@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-29",
  "hasta": "2027-01-04",
- "actualizado": "2026-12-29T12:19",
+ "actualizado": "2026-12-29T19:56",
  "peliculas": [
   {
    "titulo": "Perfectos conocidos",
@@ -26,6 +26,12 @@ window.CARTELERA = {
      "fecha": "2027-01-01",
      "hora": "22:15",
      "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-02",
+     "hora": "12:00",
+     "sala": "Emb3",
      "cine": "glorieta"
     },
     {
@@ -89,7 +95,7 @@ window.CARTELERA = {
      "cine": "glorieta"
     }
    ],
-   "cartel": "carteles/perfectos-conocidos-285143599-large-280x400.jpg"
+   "cartel": "carteles/01-280x400.jpg"
   },
   {
    "titulo": "Angry Birds 3: La película",
@@ -101,6 +107,18 @@ window.CARTELERA = {
      "fecha": "2027-01-01",
      "hora": "17:55",
      "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-01",
+     "hora": "19:40",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-02",
+     "hora": "11:50",
+     "sala": "Emb2",
      "cine": "glorieta"
     },
     {
@@ -116,6 +134,18 @@ window.CARTELERA = {
      "cine": "rio"
     },
     {
+     "fecha": "2027-01-02",
+     "hora": "20:10",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-03",
+     "hora": "11:50",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
      "fecha": "2027-01-03",
      "hora": "16:00",
      "sala": "Emb1",
@@ -125,6 +155,12 @@ window.CARTELERA = {
      "fecha": "2027-01-03",
      "hora": "18:00",
      "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-03",
+     "hora": "19:55",
+     "sala": "Emb3",
      "cine": "glorieta"
     },
     {
@@ -138,6 +174,12 @@ window.CARTELERA = {
      "hora": "18:30",
      "sala": "RIO 4",
      "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-04",
+     "hora": "19:40",
+     "sala": "Emb3",
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/3621ee85532eae4d962caa459d8a80a1-280x400.webp"
@@ -203,7 +245,7 @@ window.CARTELERA = {
      "cine": "glorieta"
     }
    ],
-   "cartel": "carteles/coward-key-art-digi-troop-es-es-os-1deeneroencines-scaled-1-280x400.jpg"
+   "cartel": "carteles/images-1-280x400.jpeg"
   },
   {
    "titulo": "Ink. El escándalo es noticia",
@@ -353,15 +395,15 @@ window.CARTELERA = {
      "fecha": "2026-12-29",
      "hora": "19:25",
      "sala": "Emb1",
-     "cine": "glorieta",
-     "ultimasHasta": 1798568700,
-     "ventaComprobada": 1798542967
+     "cine": "glorieta"
     },
     {
      "fecha": "2026-12-29",
      "hora": "21:45",
      "sala": "Emb3",
-     "cine": "glorieta"
+     "cine": "glorieta",
+     "ultimasHasta": 1798577100,
+     "ventaComprobada": 1798570512
     },
     {
      "fecha": "2026-12-30",
@@ -413,6 +455,12 @@ window.CARTELERA = {
     },
     {
      "fecha": "2027-01-02",
+     "hora": "11:45",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-02",
      "hora": "17:00",
      "sala": "RIO 6",
      "cine": "rio"
@@ -421,6 +469,12 @@ window.CARTELERA = {
      "fecha": "2027-01-02",
      "hora": "20:20",
      "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-03",
+     "hora": "11:45",
+     "sala": "RIO 5",
      "cine": "rio"
     },
     {
@@ -456,7 +510,7 @@ window.CARTELERA = {
      "sala": "Emb2",
      "cine": "glorieta",
      "ultimasHasta": 1798571700,
-     "ventaComprobada": 1798542973
+     "ventaComprobada": 1798570509
     },
     {
      "fecha": "2026-12-29",
@@ -639,9 +693,7 @@ window.CARTELERA = {
      "fecha": "2026-12-29",
      "hora": "17:20",
      "sala": "Emb1",
-     "cine": "glorieta",
-     "ultimasHasta": 1798561200,
-     "ventaComprobada": 1798542954
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/succedera-questa-notte-975758125-large-280x400.jpg"
@@ -746,9 +798,7 @@ window.CARTELERA = {
      "fecha": "2026-12-29",
      "hora": "18:20",
      "sala": "RIO 4",
-     "cine": "rio",
-     "ultimasHasta": 1798564800,
-     "ventaComprobada": 1798542963
+     "cine": "rio"
     },
     {
      "fecha": "2026-12-30",
@@ -880,27 +930,10 @@ window.CARTELERA = {
      "fecha": "2026-12-29",
      "hora": "16:45",
      "sala": "Emb3",
-     "cine": "glorieta",
-     "ultimasHasta": 1798559100,
-     "ventaComprobada": 1798542952
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/wild-horse-nine-280x400.jpg"
-  },
-  {
-   "titulo": "Wildwood (El bosque salvaje)",
-   "version": "Castellano",
-   "duracion": 130,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "12:00",
-     "sala": "RIO 6",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/jp00002u-280x400.jpg"
   },
   {
    "titulo": "La bola negra",
@@ -927,6 +960,12 @@ window.CARTELERA = {
      "cine": "rio"
     },
     {
+     "fecha": "2027-01-02",
+     "hora": "11:50",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
      "fecha": "2027-01-03",
      "hora": "20:25",
      "sala": "RIO 6",
@@ -934,6 +973,21 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/lbn-ruinas-70x100-edit-003-280x400.jpg"
+  },
+  {
+   "titulo": "Wildwood (El bosque salvaje)",
+   "version": "Castellano",
+   "duracion": 130,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2026-12-29",
+     "hora": "12:00",
+     "sala": "RIO 6",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/jp00002u-280x400.jpg"
   },
   {
    "titulo": "El mal padre",
@@ -945,9 +999,7 @@ window.CARTELERA = {
      "fecha": "2026-12-29",
      "hora": "17:45",
      "sala": "RIO 5",
-     "cine": "rio",
-     "ultimasHasta": 1798562700,
-     "ventaComprobada": 1798542958
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/el-mal-padre-632788069-large-1-280x400.jpg"
@@ -990,6 +1042,12 @@ window.CARTELERA = {
      "hora": "18:10",
      "sala": "Emb2",
      "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-03",
+     "hora": "12:00",
+     "sala": "RIO 6",
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/captura-de-pantalla-2026-03-16-a-las-14-56-34-280x400.png"
@@ -1023,6 +1081,27 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/jpg0003e-280x400.jpg"
+  },
+  {
+   "titulo": "¡Qué bello es vivir!",
+   "version": "VOSE",
+   "duracion": 130,
+   "edad": "tp",
+   "sesiones": [
+    {
+     "fecha": "2027-01-02",
+     "hora": "12:00",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-03",
+     "hora": "11:45",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/262070-280x400.webp"
   },
   {
    "titulo": "El faro",
@@ -1072,7 +1151,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1798572600,
-     "ventaComprobada": 1798542976
+     "ventaComprobada": 1798570511
     },
     {
      "fecha": "2026-12-30",
@@ -1110,24 +1189,7 @@ window.CARTELERA = {
      "sala": "RIO 5",
      "cine": "rio",
      "ultimasHasta": 1798570800,
-     "ventaComprobada": 1798542969
-    }
-   ],
-   "cartel": "carteles/posternavidad-280x400.jpg"
-  },
-  {
-   "titulo": "Música en cine: Vida y Amigos",
-   "version": "Castellano",
-   "duracion": 120,
-   "edad": "",
-   "sesiones": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "20:00",
-     "sala": "RIO 5",
-     "cine": "rio",
-     "ultimasHasta": 1798570800,
-     "ventaComprobada": 1798542971
+     "ventaComprobada": 1798570507
     }
    ],
    "cartel": "carteles/posternavidad-280x400.jpg"
