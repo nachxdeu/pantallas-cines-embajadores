@@ -1,8 +1,8 @@
 // Generado automáticamente por actualizar_cartelera.py. No editar a mano.
 window.CARTELERA = {
- "fecha": "2026-12-28",
- "hasta": "2027-01-03",
- "actualizado": "2026-12-28T21:24",
+ "fecha": "2026-12-29",
+ "hasta": "2027-01-04",
+ "actualizado": "2026-12-29T04:11",
  "peliculas": [
   {
    "titulo": "You Can See Everything (Puedes verlo todo)",
@@ -10,26 +10,6 @@ window.CARTELERA = {
    "duracion": 174,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-28",
-     "hora": "11:45",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-28",
-     "hora": "19:30",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-28",
-     "hora": "21:45",
-     "sala": "Emb3",
-     "cine": "glorieta",
-     "ultimasHasta": 1798490700,
-     "ventaComprobada": 1798489408
-    },
     {
      "fecha": "2026-12-29",
      "hora": "11:45",
@@ -40,9 +20,7 @@ window.CARTELERA = {
      "fecha": "2026-12-29",
      "hora": "19:25",
      "sala": "Emb1",
-     "cine": "glorieta",
-     "ultimasHasta": 1798568700,
-     "ventaComprobada": 1798489427
+     "cine": "glorieta"
     },
     {
      "fecha": "2026-12-29",
@@ -96,18 +74,6 @@ window.CARTELERA = {
    "edad": "12",
    "sesiones": [
     {
-     "fecha": "2026-12-28",
-     "hora": "16:15",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-28",
-     "hora": "17:55",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
-    {
      "fecha": "2026-12-29",
      "hora": "11:50",
      "sala": "RIO 5",
@@ -159,18 +125,6 @@ window.CARTELERA = {
    "edad": "12",
    "sesiones": [
     {
-     "fecha": "2026-12-28",
-     "hora": "16:00",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-28",
-     "hora": "18:10",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-30",
      "hora": "16:00",
      "sala": "Emb2",
@@ -207,9 +161,7 @@ window.CARTELERA = {
      "fecha": "2026-12-29",
      "hora": "17:20",
      "sala": "Emb1",
-     "cine": "glorieta",
-     "ultimasHasta": 1798561200,
-     "ventaComprobada": 1798489416
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/succedera-questa-notte-975758125-large-280x400.jpg"
@@ -220,18 +172,6 @@ window.CARTELERA = {
    "duracion": 145,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-28",
-     "hora": "17:40",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-28",
-     "hora": "20:20",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
     {
      "fecha": "2026-12-29",
      "hora": "19:00",
@@ -287,18 +227,6 @@ window.CARTELERA = {
    "edad": "16",
    "sesiones": [
     {
-     "fecha": "2026-12-28",
-     "hora": "19:25",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-28",
-     "hora": "22:00",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-29",
      "hora": "20:15",
      "sala": "Emb2",
@@ -338,12 +266,6 @@ window.CARTELERA = {
    "edad": "",
    "sesiones": [
     {
-     "fecha": "2026-12-28",
-     "hora": "11:50",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
      "fecha": "2026-12-29",
      "hora": "15:45",
      "sala": "RIO 5",
@@ -371,18 +293,10 @@ window.CARTELERA = {
    "edad": "7",
    "sesiones": [
     {
-     "fecha": "2026-12-28",
-     "hora": "17:20",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2026-12-29",
      "hora": "18:20",
      "sala": "RIO 4",
-     "cine": "rio",
-     "ultimasHasta": 1798564800,
-     "ventaComprobada": 1798489423
+     "cine": "rio"
     },
     {
      "fecha": "2026-12-30",
@@ -406,12 +320,6 @@ window.CARTELERA = {
    "edad": "7",
    "sesiones": [
     {
-     "fecha": "2026-12-28",
-     "hora": "16:00",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
-    {
      "fecha": "2026-12-30",
      "hora": "11:50",
      "sala": "RIO 5",
@@ -426,12 +334,6 @@ window.CARTELERA = {
    "duracion": 118,
    "edad": "16",
    "sesiones": [
-    {
-     "fecha": "2026-12-28",
-     "hora": "17:10",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2026-12-30",
      "hora": "18:20",
@@ -468,18 +370,6 @@ window.CARTELERA = {
    "duracion": 82,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-28",
-     "hora": "16:00",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-28",
-     "hora": "20:15",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2026-12-30",
      "hora": "16:00",
@@ -523,12 +413,6 @@ window.CARTELERA = {
    "edad": "16",
    "sesiones": [
     {
-     "fecha": "2026-12-28",
-     "hora": "20:30",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
      "fecha": "2026-12-30",
      "hora": "20:35",
      "sala": "Emb3",
@@ -553,9 +437,7 @@ window.CARTELERA = {
      "fecha": "2026-12-29",
      "hora": "17:45",
      "sala": "RIO 5",
-     "cine": "rio",
-     "ultimasHasta": 1798562700,
-     "ventaComprobada": 1798489418
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/el-mal-padre-632788069-large-1-280x400.jpg"
@@ -576,32 +458,11 @@ window.CARTELERA = {
    "cartel": "carteles/jp00002u-280x400.jpg"
   },
   {
-   "titulo": "Iron Boy",
-   "version": "Castellano",
-   "duracion": 90,
-   "edad": "7",
-   "sesiones": [
-    {
-     "fecha": "2026-12-28",
-     "hora": "12:00",
-     "sala": "RIO 6",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/le-corset-464938699-large-280x400.jpg"
-  },
-  {
    "titulo": "Las maestras de la República",
    "version": "Castellano",
    "duracion": 63,
    "edad": "",
    "sesiones": [
-    {
-     "fecha": "2026-12-28",
-     "hora": "16:00",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2026-12-29",
      "hora": "16:00",
@@ -648,21 +509,6 @@ window.CARTELERA = {
    "cartel": "carteles/la-la-land-133356261-large-280x400.jpg"
   },
   {
-   "titulo": "2046",
-   "version": "VOSE",
-   "duracion": 128,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2026-12-28",
-     "hora": "22:35",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/2046-poster-280x400.jpg"
-  },
-  {
    "titulo": "La bruja",
    "version": "VOSE",
    "duracion": 92,
@@ -672,9 +518,7 @@ window.CARTELERA = {
      "fecha": "2026-12-29",
      "hora": "20:30",
      "sala": "RIO 4",
-     "cine": "rio",
-     "ultimasHasta": 1798572600,
-     "ventaComprobada": 1798489431
+     "cine": "rio"
     },
     {
      "fecha": "2026-12-30",
@@ -701,19 +545,19 @@ window.CARTELERA = {
    "cartel": "carteles/close-poster.jpg"
   },
   {
-   "titulo": "Carol",
-   "version": "VOSE",
-   "duracion": 118,
-   "edad": "12",
+   "titulo": "Música en cine: Vida y Amigos",
+   "version": "Castellano",
+   "duracion": 120,
+   "edad": "",
    "sesiones": [
     {
-     "fecha": "2026-12-28",
+     "fecha": "2026-12-29",
      "hora": "20:00",
-     "sala": "RIO 4",
+     "sala": "RIO 5",
      "cine": "rio"
     }
    ],
-   "cartel": "carteles/carol-poster-280x400.jpg"
+   "cartel": "carteles/posternavidad-280x400.jpg"
   },
   {
    "titulo": "Música en cine: Vida y Amigos",
@@ -725,9 +569,7 @@ window.CARTELERA = {
      "fecha": "2026-12-29",
      "hora": "20:00",
      "sala": "RIO 5",
-     "cine": "rio",
-     "ultimasHasta": 1798570800,
-     "ventaComprobada": 1798489429
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/posternavidad-280x400.jpg"
@@ -776,6 +618,21 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/when-harry-met-sally-141523594-large-280x400.jpg"
+  },
+  {
+   "titulo": "El faro",
+   "version": "VOSE",
+   "duracion": 110,
+   "edad": "",
+   "sesiones": [
+    {
+     "fecha": "2027-01-04",
+     "hora": "20:30",
+     "sala": "RIO 4",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/the-lighthouse-520059004-large-280x400.jpg"
   }
  ]
 };
