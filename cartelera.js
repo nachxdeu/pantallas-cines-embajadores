@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-30",
  "hasta": "2027-01-05",
- "actualizado": "2026-12-30T16:02",
+ "actualizado": "2026-12-30T22:14",
  "peliculas": [
   {
    "titulo": "Perfectos conocidos",
@@ -410,17 +410,13 @@ window.CARTELERA = {
      "fecha": "2026-12-30",
      "hora": "17:00",
      "sala": "Emb1",
-     "cine": "glorieta",
-     "ultimasHasta": 1798646400,
-     "ventaComprobada": 1798642815
+     "cine": "glorieta"
     },
     {
      "fecha": "2026-12-30",
      "hora": "19:00",
      "sala": "RIO 4",
-     "cine": "rio",
-     "ultimasHasta": 1798653600,
-     "ventaComprobada": 1798642824
+     "cine": "rio"
     },
     {
      "fecha": "2026-12-30",
@@ -657,9 +653,7 @@ window.CARTELERA = {
      "fecha": "2026-12-30",
      "hora": "16:15",
      "sala": "Emb3",
-     "cine": "glorieta",
-     "ultimasHasta": 1798643700,
-     "ventaComprobada": 1798642811
+     "cine": "glorieta"
     },
     {
      "fecha": "2026-12-31",
@@ -950,9 +944,7 @@ window.CARTELERA = {
      "fecha": "2026-12-30",
      "hora": "18:20",
      "sala": "Emb3",
-     "cine": "glorieta",
-     "ultimasHasta": 1798651200,
-     "ventaComprobada": 1798642822
+     "cine": "glorieta"
     },
     {
      "fecha": "2026-12-31",
@@ -979,9 +971,7 @@ window.CARTELERA = {
      "fecha": "2026-12-30",
      "hora": "20:35",
      "sala": "Emb3",
-     "cine": "glorieta",
-     "ultimasHasta": 1798659300,
-     "ventaComprobada": 1798642834
+     "cine": "glorieta"
     },
     {
      "fecha": "2026-12-31",
@@ -1157,7 +1147,7 @@ window.CARTELERA = {
      "sala": "RIO 5",
      "cine": "rio",
      "ultimasHasta": 1798665600,
-     "ventaComprobada": 1798642839
+     "ventaComprobada": 1798665198
     },
     {
      "fecha": "2027-01-02",
@@ -1192,7 +1182,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1799091000,
-     "ventaComprobada": 1798642902
+     "ventaComprobada": 1798665256
     }
    ],
    "cartel": "carteles/the-lighthouse-520059004-large-280x400.jpg"
