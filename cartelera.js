@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-30",
  "hasta": "2027-01-05",
- "actualizado": "2026-12-30T01:24",
+ "actualizado": "2026-12-30T08:08",
  "peliculas": [
   {
    "titulo": "Perfectos conocidos",
@@ -334,7 +334,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1798653600,
-     "ventaComprobada": 1798590161
+     "ventaComprobada": 1798614411
     },
     {
      "fecha": "2026-12-30",
@@ -819,7 +819,7 @@ window.CARTELERA = {
      "sala": "Emb3",
      "cine": "glorieta",
      "ultimasHasta": 1798659300,
-     "ventaComprobada": 1798590172
+     "ventaComprobada": 1798614422
     },
     {
      "fecha": "2026-12-31",
@@ -968,7 +968,7 @@ window.CARTELERA = {
      "sala": "RIO 5",
      "cine": "rio",
      "ultimasHasta": 1798665600,
-     "ventaComprobada": 1798590178
+     "ventaComprobada": 1798614429
     }
    ],
    "cartel": "carteles/the-witch-239048309-large-280x400.jpg"
@@ -989,7 +989,9 @@ window.CARTELERA = {
      "fecha": "2027-01-04",
      "hora": "20:30",
      "sala": "RIO 4",
-     "cine": "rio"
+     "cine": "rio",
+     "ultimasHasta": 1799091000,
+     "ventaComprobada": 1798614495
     }
    ],
    "cartel": "carteles/the-lighthouse-520059004-large-280x400.jpg"
