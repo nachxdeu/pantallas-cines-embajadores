@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-30",
  "hasta": "2027-01-05",
- "actualizado": "2026-12-30T08:08",
+ "actualizado": "2026-12-30T16:02",
  "peliculas": [
   {
    "titulo": "Perfectos conocidos",
@@ -53,10 +53,10 @@ window.CARTELERA = {
      "cine": "glorieta"
     },
     {
-     "fecha": "2027-01-02",
-     "hora": "22:30",
-     "sala": "Emb1",
-     "cine": "glorieta"
+     "fecha": "2027-01-03",
+     "hora": "12:00",
+     "sala": "RIO 4",
+     "cine": "rio"
     },
     {
      "fecha": "2027-01-03",
@@ -84,14 +84,38 @@ window.CARTELERA = {
     },
     {
      "fecha": "2027-01-04",
-     "hora": "20:20",
-     "sala": "Emb3",
+     "hora": "20:15",
+     "sala": "Emb2",
      "cine": "glorieta"
     },
     {
-     "fecha": "2027-01-04",
-     "hora": "22:35",
+     "fecha": "2027-01-05",
+     "hora": "16:00",
      "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "18:00",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "18:10",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "20:15",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "22:15",
+     "sala": "Emb3",
      "cine": "glorieta"
     }
    ],
@@ -183,6 +207,18 @@ window.CARTELERA = {
     },
     {
      "fecha": "2027-01-05",
+     "hora": "12:00",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "16:00",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-05",
      "hora": "18:30",
      "sala": "Emb3",
      "cine": "glorieta"
@@ -249,6 +285,33 @@ window.CARTELERA = {
      "hora": "22:35",
      "sala": "Emb1",
      "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "19:55",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "22:30",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/coward-107175817-large-280x400.jpg"
+  },
+  {
+   "titulo": "Cobarde",
+   "version": "Castellano",
+   "duracion": 120,
+   "edad": "16",
+   "sesiones": [
+    {
+     "fecha": "2027-01-05",
+     "hora": "17:25",
+     "sala": "RIO 6",
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/coward-107175817-large-280x400.jpg"
@@ -306,9 +369,30 @@ window.CARTELERA = {
      "hora": "22:30",
      "sala": "Emb3",
      "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "20:00",
+     "sala": "Emb3",
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/poster-ink-esp3-no-billing-block-1-1-280x400.jpg"
+  },
+  {
+   "titulo": "Ink. El escándalo es noticia",
+   "version": "Castellano",
+   "duracion": 116,
+   "edad": "16",
+   "sesiones": [
+    {
+     "fecha": "2027-01-05",
+     "hora": "17:45",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/poster-ink-esp3-no-billing-block-1-280x400.jpg"
   },
   {
    "titulo": "You Can See Everything (Puedes verlo todo)",
@@ -326,7 +410,9 @@ window.CARTELERA = {
      "fecha": "2026-12-30",
      "hora": "17:00",
      "sala": "Emb1",
-     "cine": "glorieta"
+     "cine": "glorieta",
+     "ultimasHasta": 1798646400,
+     "ventaComprobada": 1798642815
     },
     {
      "fecha": "2026-12-30",
@@ -334,7 +420,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1798653600,
-     "ventaComprobada": 1798614411
+     "ventaComprobada": 1798642824
     },
     {
      "fecha": "2026-12-30",
@@ -407,6 +493,18 @@ window.CARTELERA = {
      "hora": "19:30",
      "sala": "Emb1",
      "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "11:45",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "20:10",
+     "sala": "RIO 4",
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/puedes-verlo-todo-poster-espana-fecha-baja-scaled-1-280x400.jpg"
@@ -489,7 +587,7 @@ window.CARTELERA = {
     {
      "fecha": "2026-12-31",
      "hora": "18:00",
-     "sala": "Emb1",
+     "sala": "Emb3",
      "cine": "glorieta"
     },
     {
@@ -530,7 +628,19 @@ window.CARTELERA = {
     },
     {
      "fecha": "2027-01-04",
-     "hora": "20:15",
+     "hora": "22:35",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "20:20",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "22:35",
      "sala": "Emb2",
      "cine": "glorieta"
     }
@@ -547,12 +657,14 @@ window.CARTELERA = {
      "fecha": "2026-12-30",
      "hora": "16:15",
      "sala": "Emb3",
-     "cine": "glorieta"
+     "cine": "glorieta",
+     "ultimasHasta": 1798643700,
+     "ventaComprobada": 1798642811
     },
     {
      "fecha": "2026-12-31",
      "hora": "16:00",
-     "sala": "Emb1",
+     "sala": "Emb3",
      "cine": "glorieta"
     },
     {
@@ -628,6 +740,27 @@ window.CARTELERA = {
    "cartel": "carteles/succedera-questa-notte-975758125-large-280x400.jpg"
   },
   {
+   "titulo": "Sucederá esta noche",
+   "version": "Castellano",
+   "duracion": 103,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2027-01-05",
+     "hora": "16:00",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "18:05",
+     "sala": "RIO 4",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/succedera-questa-notte-975758125-large-280x400.jpg"
+  },
+  {
    "titulo": "Dune: Parte Tres",
    "version": "VOSE",
    "duracion": 145,
@@ -692,6 +825,12 @@ window.CARTELERA = {
      "hora": "20:35",
      "sala": "RIO 5",
      "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "20:30",
+     "sala": "RIO 5",
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/dune-parte-tres-280x400.jpg"
@@ -737,36 +876,15 @@ window.CARTELERA = {
      "hora": "16:00",
      "sala": "RIO 5",
      "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/p-eldirector-1-280x400.jpg"
-  },
-  {
-   "titulo": "Wild Horse Nine",
-   "version": "VOSE",
-   "duracion": 118,
-   "edad": "16",
-   "sesiones": [
-    {
-     "fecha": "2026-12-30",
-     "hora": "18:20",
-     "sala": "Emb3",
-     "cine": "glorieta"
     },
     {
-     "fecha": "2026-12-31",
-     "hora": "18:05",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-01",
-     "hora": "22:25",
-     "sala": "RIO 6",
+     "fecha": "2027-01-05",
+     "hora": "18:15",
+     "sala": "RIO 5",
      "cine": "rio"
     }
    ],
-   "cartel": "carteles/wild-horse-nine-280x400.jpg"
+   "cartel": "carteles/p-eldirector-1-280x400.jpg"
   },
   {
    "titulo": "Fatherland",
@@ -789,7 +907,7 @@ window.CARTELERA = {
     {
      "fecha": "2026-12-31",
      "hora": "15:45",
-     "sala": "Emb3",
+     "sala": "Emb1",
      "cine": "glorieta"
     },
     {
@@ -808,6 +926,50 @@ window.CARTELERA = {
    "cartel": "carteles/images-1-280x400.jpeg"
   },
   {
+   "titulo": "Fatherland",
+   "version": "Castellano",
+   "duracion": 82,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2027-01-05",
+     "hora": "16:00",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/images-280x400.jpeg"
+  },
+  {
+   "titulo": "Wild Horse Nine",
+   "version": "VOSE",
+   "duracion": 118,
+   "edad": "16",
+   "sesiones": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "18:20",
+     "sala": "Emb3",
+     "cine": "glorieta",
+     "ultimasHasta": 1798651200,
+     "ventaComprobada": 1798642822
+    },
+    {
+     "fecha": "2026-12-31",
+     "hora": "18:05",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-01",
+     "hora": "22:25",
+     "sala": "RIO 6",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/wild-horse-nine-280x400.jpg"
+  },
+  {
    "titulo": "La bola negra",
    "version": "Castellano",
    "duracion": 159,
@@ -819,7 +981,7 @@ window.CARTELERA = {
      "sala": "Emb3",
      "cine": "glorieta",
      "ultimasHasta": 1798659300,
-     "ventaComprobada": 1798614422
+     "ventaComprobada": 1798642834
     },
     {
      "fecha": "2026-12-31",
@@ -844,30 +1006,30 @@ window.CARTELERA = {
      "hora": "20:25",
      "sala": "RIO 6",
      "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "11:50",
+     "sala": "RIO 5",
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/lbn-ruinas-70x100-edit-003-280x400.jpg"
   },
   {
-   "titulo": "Las maestras de la República",
+   "titulo": "El mal padre",
    "version": "Castellano",
-   "duracion": 63,
-   "edad": "",
+   "duracion": 120,
+   "edad": "16",
    "sesiones": [
     {
-     "fecha": "2026-12-30",
+     "fecha": "2027-01-05",
      "hora": "16:00",
-     "sala": "RIO 6",
+     "sala": "RIO 5",
      "cine": "rio"
-    },
-    {
-     "fecha": "2027-01-04",
-     "hora": "16:00",
-     "sala": "Emb1",
-     "cine": "glorieta"
     }
    ],
-   "cartel": "carteles/las-maestras-de-la-republica-737093307-large-280x400.jpg"
+   "cartel": "carteles/el-mal-padre-632788069-large-1-280x400.jpg"
   },
   {
    "titulo": "La invasió dels bàrbars",
@@ -889,6 +1051,33 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/captura-de-pantalla-2026-03-16-a-las-14-56-34-280x400.png"
+  },
+  {
+   "titulo": "Las maestras de la República",
+   "version": "Castellano",
+   "duracion": 63,
+   "edad": "",
+   "sesiones": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "16:00",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-04",
+     "hora": "16:00",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "16:00",
+     "sala": "RIO 6",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/las-maestras-de-la-republica-737093307-large-280x400.jpg"
   },
   {
    "titulo": "Desmadre en la granja",
@@ -968,7 +1157,13 @@ window.CARTELERA = {
      "sala": "RIO 5",
      "cine": "rio",
      "ultimasHasta": 1798665600,
-     "ventaComprobada": 1798614429
+     "ventaComprobada": 1798642839
+    },
+    {
+     "fecha": "2027-01-02",
+     "hora": "22:30",
+     "sala": "Emb1",
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/the-witch-239048309-large-280x400.jpg"
@@ -987,11 +1182,17 @@ window.CARTELERA = {
     },
     {
      "fecha": "2027-01-04",
+     "hora": "20:20",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-04",
      "hora": "20:30",
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1799091000,
-     "ventaComprobada": 1798614495
+     "ventaComprobada": 1798642902
     }
    ],
    "cartel": "carteles/the-lighthouse-520059004-large-280x400.jpg"
@@ -1005,7 +1206,7 @@ window.CARTELERA = {
     {
      "fecha": "2026-12-31",
      "hora": "17:30",
-     "sala": "Emb3",
+     "sala": "Emb1",
      "cine": "glorieta"
     }
    ],
