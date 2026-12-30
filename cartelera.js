@@ -1,8 +1,8 @@
 // Generado automáticamente por actualizar_cartelera.py. No editar a mano.
 window.CARTELERA = {
- "fecha": "2026-12-29",
- "hasta": "2027-01-04",
- "actualizado": "2026-12-29T19:56",
+ "fecha": "2026-12-30",
+ "hasta": "2027-01-05",
+ "actualizado": "2026-12-30T01:24",
  "peliculas": [
   {
    "titulo": "Perfectos conocidos",
@@ -180,6 +180,12 @@ window.CARTELERA = {
      "hora": "19:40",
      "sala": "Emb3",
      "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "18:30",
+     "sala": "Emb3",
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/3621ee85532eae4d962caa459d8a80a1-280x400.webp"
@@ -245,7 +251,7 @@ window.CARTELERA = {
      "cine": "glorieta"
     }
    ],
-   "cartel": "carteles/images-1-280x400.jpeg"
+   "cartel": "carteles/coward-107175817-large-280x400.jpg"
   },
   {
    "titulo": "Ink. El escándalo es noticia",
@@ -302,82 +308,7 @@ window.CARTELERA = {
      "cine": "glorieta"
     }
    ],
-   "cartel": "carteles/ink-418903422-large-280x400.jpg"
-  },
-  {
-   "titulo": "Jumanji: Mundo abierto",
-   "version": "Castellano",
-   "duracion": 126,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "11:50",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-29",
-     "hora": "16:00",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-29",
-     "hora": "17:55",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-30",
-     "hora": "16:40",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-30",
-     "hora": "18:05",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-31",
-     "hora": "11:50",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-31",
-     "hora": "15:45",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-01",
-     "hora": "17:10",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2027-01-02",
-     "hora": "15:45",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2027-01-03",
-     "hora": "16:00",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2027-01-04",
-     "hora": "18:15",
-     "sala": "RIO 5",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/jumanji-open-world-203222351-large-280x400.jpg"
+   "cartel": "carteles/poster-ink-esp3-no-billing-block-1-1-280x400.jpg"
   },
   {
    "titulo": "You Can See Everything (Puedes verlo todo)",
@@ -385,26 +316,6 @@ window.CARTELERA = {
    "duracion": 174,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "11:45",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2026-12-29",
-     "hora": "19:25",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-29",
-     "hora": "21:45",
-     "sala": "Emb3",
-     "cine": "glorieta",
-     "ultimasHasta": 1798577100,
-     "ventaComprobada": 1798570512
-    },
     {
      "fecha": "2026-12-30",
      "hora": "11:45",
@@ -421,7 +332,9 @@ window.CARTELERA = {
      "fecha": "2026-12-30",
      "hora": "19:00",
      "sala": "RIO 4",
-     "cine": "rio"
+     "cine": "rio",
+     "ultimasHasta": 1798653600,
+     "ventaComprobada": 1798590161
     },
     {
      "fecha": "2026-12-30",
@@ -499,25 +412,68 @@ window.CARTELERA = {
    "cartel": "carteles/puedes-verlo-todo-poster-espana-fecha-baja-scaled-1-280x400.jpg"
   },
   {
+   "titulo": "Jumanji: Mundo abierto",
+   "version": "Castellano",
+   "duracion": 126,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "16:40",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2026-12-30",
+     "hora": "18:05",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-31",
+     "hora": "11:50",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-31",
+     "hora": "15:45",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-01",
+     "hora": "17:10",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-02",
+     "hora": "15:45",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-03",
+     "hora": "16:00",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-04",
+     "hora": "18:15",
+     "sala": "RIO 5",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/jumanji-open-world-203222351-large-280x400.jpg"
+  },
+  {
    "titulo": "Club Kid",
    "version": "VOSE",
    "duracion": 126,
    "edad": "16",
    "sesiones": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "20:15",
-     "sala": "Emb2",
-     "cine": "glorieta",
-     "ultimasHasta": 1798571700,
-     "ventaComprobada": 1798570509
-    },
-    {
-     "fecha": "2026-12-29",
-     "hora": "22:35",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2026-12-30",
      "hora": "20:10",
@@ -587,12 +543,6 @@ window.CARTELERA = {
    "duracion": 90,
    "edad": "",
    "sesiones": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "15:45",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
     {
      "fecha": "2026-12-30",
      "hora": "16:15",
@@ -678,38 +628,11 @@ window.CARTELERA = {
    "cartel": "carteles/succedera-questa-notte-975758125-large-280x400.jpg"
   },
   {
-   "titulo": "Sucederá esta noche",
-   "version": "Castellano",
-   "duracion": 103,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "15:50",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-29",
-     "hora": "17:20",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/succedera-questa-notte-975758125-large-280x400.jpg"
-  },
-  {
    "titulo": "Dune: Parte Tres",
    "version": "VOSE",
    "duracion": 145,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "19:00",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2026-12-30",
      "hora": "17:45",
@@ -774,32 +697,11 @@ window.CARTELERA = {
    "cartel": "carteles/dune-parte-tres-280x400.jpg"
   },
   {
-   "titulo": "Dune: Parte Tres",
-   "version": "Castellano",
-   "duracion": 145,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "17:40",
-     "sala": "RIO 6",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/dune-parte-tres-280x400.jpg"
-  },
-  {
    "titulo": "El director",
    "version": "Castellano",
    "duracion": 115,
    "edad": "7",
    "sesiones": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "18:20",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
     {
      "fecha": "2026-12-30",
      "hora": "20:25",
@@ -838,6 +740,33 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/p-eldirector-1-280x400.jpg"
+  },
+  {
+   "titulo": "Wild Horse Nine",
+   "version": "VOSE",
+   "duracion": 118,
+   "edad": "16",
+   "sesiones": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "18:20",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2026-12-31",
+     "hora": "18:05",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-01",
+     "hora": "22:25",
+     "sala": "RIO 6",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/wild-horse-nine-280x400.jpg"
   },
   {
    "titulo": "Fatherland",
@@ -879,63 +808,6 @@ window.CARTELERA = {
    "cartel": "carteles/images-1-280x400.jpeg"
   },
   {
-   "titulo": "Fatherland",
-   "version": "Castellano",
-   "duracion": 82,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "16:00",
-     "sala": "RIO 6",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/images-280x400.jpeg"
-  },
-  {
-   "titulo": "Wild Horse Nine",
-   "version": "VOSE",
-   "duracion": 118,
-   "edad": "16",
-   "sesiones": [
-    {
-     "fecha": "2026-12-30",
-     "hora": "18:20",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-31",
-     "hora": "18:05",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-01",
-     "hora": "22:25",
-     "sala": "RIO 6",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/wild-horse-nine-280x400.jpg"
-  },
-  {
-   "titulo": "Wild Horse Nine",
-   "version": "Castellano",
-   "duracion": 118,
-   "edad": "16",
-   "sesiones": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "16:45",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/wild-horse-nine-280x400.jpg"
-  },
-  {
    "titulo": "La bola negra",
    "version": "Castellano",
    "duracion": 159,
@@ -945,7 +817,9 @@ window.CARTELERA = {
      "fecha": "2026-12-30",
      "hora": "20:35",
      "sala": "Emb3",
-     "cine": "glorieta"
+     "cine": "glorieta",
+     "ultimasHasta": 1798659300,
+     "ventaComprobada": 1798590172
     },
     {
      "fecha": "2026-12-31",
@@ -975,47 +849,11 @@ window.CARTELERA = {
    "cartel": "carteles/lbn-ruinas-70x100-edit-003-280x400.jpg"
   },
   {
-   "titulo": "Wildwood (El bosque salvaje)",
-   "version": "Castellano",
-   "duracion": 130,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "12:00",
-     "sala": "RIO 6",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/jp00002u-280x400.jpg"
-  },
-  {
-   "titulo": "El mal padre",
-   "version": "Castellano",
-   "duracion": 120,
-   "edad": "16",
-   "sesiones": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "17:45",
-     "sala": "RIO 5",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/el-mal-padre-632788069-large-1-280x400.jpg"
-  },
-  {
    "titulo": "Las maestras de la República",
    "version": "Castellano",
    "duracion": 63,
    "edad": "",
    "sesiones": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "16:00",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2026-12-30",
      "hora": "16:00",
@@ -1104,6 +942,38 @@ window.CARTELERA = {
    "cartel": "carteles/262070-280x400.webp"
   },
   {
+   "titulo": "Close",
+   "version": "VOSE",
+   "duracion": 104,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "22:35",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/close-poster.jpg"
+  },
+  {
+   "titulo": "La bruja",
+   "version": "VOSE",
+   "duracion": 92,
+   "edad": "16",
+   "sesiones": [
+    {
+     "fecha": "2026-12-30",
+     "hora": "22:20",
+     "sala": "RIO 5",
+     "cine": "rio",
+     "ultimasHasta": 1798665600,
+     "ventaComprobada": 1798590178
+    }
+   ],
+   "cartel": "carteles/the-witch-239048309-large-280x400.jpg"
+  },
+  {
    "titulo": "El faro",
    "version": "VOSE",
    "duracion": 110,
@@ -1123,76 +993,6 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/the-lighthouse-520059004-large-280x400.jpg"
-  },
-  {
-   "titulo": "La ciudad de las estrellas (La La Land)",
-   "version": "VOSE",
-   "duracion": 127,
-   "edad": "tp",
-   "sesiones": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "22:30",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/la-la-land-133356261-large-280x400.jpg"
-  },
-  {
-   "titulo": "La bruja",
-   "version": "VOSE",
-   "duracion": 92,
-   "edad": "16",
-   "sesiones": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "20:30",
-     "sala": "RIO 4",
-     "cine": "rio",
-     "ultimasHasta": 1798572600,
-     "ventaComprobada": 1798570511
-    },
-    {
-     "fecha": "2026-12-30",
-     "hora": "22:20",
-     "sala": "RIO 5",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/the-witch-239048309-large-280x400.jpg"
-  },
-  {
-   "titulo": "Close",
-   "version": "VOSE",
-   "duracion": 104,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2026-12-30",
-     "hora": "22:35",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/close-poster.jpg"
-  },
-  {
-   "titulo": "Música en cine: Vida y Amigos",
-   "version": "Castellano",
-   "duracion": 120,
-   "edad": "",
-   "sesiones": [
-    {
-     "fecha": "2026-12-29",
-     "hora": "20:00",
-     "sala": "RIO 5",
-     "cine": "rio",
-     "ultimasHasta": 1798570800,
-     "ventaComprobada": 1798570507
-    }
-   ],
-   "cartel": "carteles/posternavidad-280x400.jpg"
   },
   {
    "titulo": "Concierto de fin de año (En directo desde la Filarmónica de Berlín)",
