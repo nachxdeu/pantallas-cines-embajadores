@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-31",
  "hasta": "2027-01-06",
- "actualizado": "2026-12-31T02:47",
+ "actualizado": "2026-12-31T09:40",
  "peliculas": [
   {
    "titulo": "Perfectos conocidos",
@@ -1141,7 +1141,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1799091000,
-     "ventaComprobada": 1798681600
+     "ventaComprobada": 1798706412
     }
    ],
    "cartel": "carteles/the-lighthouse-520059004-large-280x400.jpg"
