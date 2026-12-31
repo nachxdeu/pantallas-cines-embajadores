@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2026-12-31",
  "hasta": "2027-01-06",
- "actualizado": "2026-12-31T17:50",
+ "actualizado": "2026-12-31T23:21",
  "peliculas": [
   {
    "titulo": "Angry Birds 3: La película",
@@ -135,7 +135,7 @@ window.CARTELERA = {
     },
     {
      "fecha": "2027-01-02",
-     "hora": "20:20",
+     "hora": "20:15",
      "sala": "Emb2",
      "cine": "glorieta"
     },
@@ -1099,7 +1099,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1799091000,
-     "ventaComprobada": 1798735820
+     "ventaComprobada": 1798755674
     }
    ],
    "cartel": "carteles/the-lighthouse-520059004-large-280x400.jpg"
