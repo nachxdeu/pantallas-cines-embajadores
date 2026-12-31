@@ -2,8 +2,95 @@
 window.CARTELERA = {
  "fecha": "2026-12-31",
  "hasta": "2027-01-06",
- "actualizado": "2026-12-31T09:40",
+ "actualizado": "2026-12-31T17:50",
  "peliculas": [
+  {
+   "titulo": "Angry Birds 3: La película",
+   "version": "Castellano",
+   "duracion": 97,
+   "edad": "tp",
+   "sesiones": [
+    {
+     "fecha": "2027-01-01",
+     "hora": "17:55",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-02",
+     "hora": "11:50",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-02",
+     "hora": "16:00",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-02",
+     "hora": "18:15",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-03",
+     "hora": "11:50",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-03",
+     "hora": "16:00",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-03",
+     "hora": "18:00",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-04",
+     "hora": "16:00",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-04",
+     "hora": "18:30",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "12:00",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "16:00",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-06",
+     "hora": "16:00",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-06",
+     "hora": "18:10",
+     "sala": "RIO 4",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/3621ee85532eae4d962caa459d8a80a1-280x400.webp"
+  },
   {
    "titulo": "Perfectos conocidos",
    "version": "Castellano",
@@ -19,13 +106,13 @@ window.CARTELERA = {
     {
      "fecha": "2027-01-01",
      "hora": "20:00",
-     "sala": "Emb1",
+     "sala": "Emb2",
      "cine": "glorieta"
     },
     {
      "fecha": "2027-01-01",
      "hora": "22:15",
-     "sala": "Emb1",
+     "sala": "Emb2",
      "cine": "glorieta"
     },
     {
@@ -36,20 +123,20 @@ window.CARTELERA = {
     },
     {
      "fecha": "2027-01-02",
-     "hora": "16:00",
+     "hora": "15:45",
      "sala": "Emb2",
      "cine": "glorieta"
     },
     {
      "fecha": "2027-01-02",
      "hora": "18:00",
-     "sala": "Emb1",
+     "sala": "Emb2",
      "cine": "glorieta"
     },
     {
      "fecha": "2027-01-02",
-     "hora": "20:15",
-     "sala": "Emb1",
+     "hora": "20:20",
+     "sala": "Emb2",
      "cine": "glorieta"
     },
     {
@@ -72,8 +159,8 @@ window.CARTELERA = {
     },
     {
      "fecha": "2027-01-03",
-     "hora": "20:10",
-     "sala": "Emb1",
+     "hora": "20:20",
+     "sala": "Emb2",
      "cine": "glorieta"
     },
     {
@@ -102,12 +189,6 @@ window.CARTELERA = {
     },
     {
      "fecha": "2027-01-05",
-     "hora": "18:10",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-05",
      "hora": "20:15",
      "sala": "Emb1",
      "cine": "glorieta"
@@ -132,135 +213,102 @@ window.CARTELERA = {
     },
     {
      "fecha": "2027-01-06",
-     "hora": "20:15",
-     "sala": "Emb1",
+     "hora": "20:25",
+     "sala": "Emb2",
      "cine": "glorieta"
     }
    ],
    "cartel": "carteles/01-280x400.jpg"
   },
   {
-   "titulo": "Angry Birds 3: La película",
-   "version": "Castellano",
-   "duracion": 97,
-   "edad": "tp",
+   "titulo": "Ink. El escándalo es noticia",
+   "version": "VOSE",
+   "duracion": 116,
+   "edad": "16",
    "sesiones": [
     {
      "fecha": "2027-01-01",
-     "hora": "17:55",
+     "hora": "19:55",
      "sala": "Emb1",
      "cine": "glorieta"
     },
     {
      "fecha": "2027-01-01",
-     "hora": "19:40",
-     "sala": "Emb3",
+     "hora": "22:10",
+     "sala": "Emb1",
      "cine": "glorieta"
     },
     {
      "fecha": "2027-01-02",
-     "hora": "11:50",
-     "sala": "Emb2",
+     "hora": "20:25",
+     "sala": "Emb1",
      "cine": "glorieta"
     },
     {
      "fecha": "2027-01-02",
-     "hora": "16:00",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2027-01-02",
-     "hora": "18:15",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2027-01-02",
-     "hora": "20:10",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-03",
-     "hora": "11:50",
+     "hora": "22:30",
      "sala": "Emb2",
      "cine": "glorieta"
     },
     {
      "fecha": "2027-01-03",
-     "hora": "16:00",
+     "hora": "20:15",
      "sala": "Emb1",
      "cine": "glorieta"
     },
     {
      "fecha": "2027-01-03",
+     "hora": "22:30",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-04",
      "hora": "18:00",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-03",
-     "hora": "19:55",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-04",
-     "hora": "16:00",
      "sala": "Emb2",
      "cine": "glorieta"
     },
     {
      "fecha": "2027-01-04",
-     "hora": "18:30",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2027-01-04",
-     "hora": "19:40",
+     "hora": "22:30",
      "sala": "Emb3",
      "cine": "glorieta"
     },
     {
      "fecha": "2027-01-05",
-     "hora": "12:00",
-     "sala": "RIO 4",
-     "cine": "rio"
+     "hora": "20:00",
+     "sala": "Emb3",
+     "cine": "glorieta"
     },
     {
-     "fecha": "2027-01-05",
-     "hora": "16:00",
+     "fecha": "2027-01-06",
+     "hora": "20:15",
      "sala": "Emb1",
      "cine": "glorieta"
     },
     {
-     "fecha": "2027-01-05",
-     "hora": "18:30",
-     "sala": "Emb3",
+     "fecha": "2027-01-06",
+     "hora": "22:35",
+     "sala": "Emb2",
      "cine": "glorieta"
-    },
+    }
+   ],
+   "cartel": "carteles/poster-ink-esp3-no-billing-block-1-1-280x400.jpg"
+  },
+  {
+   "titulo": "Ink. El escándalo es noticia",
+   "version": "Castellano",
+   "duracion": 116,
+   "edad": "16",
+   "sesiones": [
     {
-     "fecha": "2027-01-06",
-     "hora": "16:00",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2027-01-06",
-     "hora": "18:10",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2027-01-06",
-     "hora": "20:05",
+     "fecha": "2027-01-05",
+     "hora": "17:45",
      "sala": "Emb3",
      "cine": "glorieta"
     }
    ],
-   "cartel": "carteles/3621ee85532eae4d962caa459d8a80a1-280x400.webp"
+   "cartel": "carteles/poster-ink-esp3-no-billing-block-1-280x400.jpg"
   },
   {
    "titulo": "Cobarde",
@@ -363,96 +411,6 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/coward-107175817-large-280x400.jpg"
-  },
-  {
-   "titulo": "Ink. El escándalo es noticia",
-   "version": "VOSE",
-   "duracion": 116,
-   "edad": "16",
-   "sesiones": [
-    {
-     "fecha": "2027-01-01",
-     "hora": "19:45",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-01",
-     "hora": "22:00",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-02",
-     "hora": "20:25",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-02",
-     "hora": "22:35",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-03",
-     "hora": "20:15",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-03",
-     "hora": "22:30",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-04",
-     "hora": "18:00",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-04",
-     "hora": "22:30",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-05",
-     "hora": "20:00",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-06",
-     "hora": "20:25",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-06",
-     "hora": "22:35",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/poster-ink-esp3-no-billing-block-1-1-280x400.jpg"
-  },
-  {
-   "titulo": "Ink. El escándalo es noticia",
-   "version": "Castellano",
-   "duracion": 116,
-   "edad": "16",
-   "sesiones": [
-    {
-     "fecha": "2027-01-05",
-     "hora": "17:45",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/poster-ink-esp3-no-billing-block-1-280x400.jpg"
   },
   {
    "titulo": "You Can See Everything (Puedes verlo todo)",
@@ -1063,7 +1021,7 @@ window.CARTELERA = {
     {
      "fecha": "2027-01-02",
      "hora": "18:10",
-     "sala": "Emb2",
+     "sala": "Emb1",
      "cine": "glorieta"
     },
     {
@@ -1110,7 +1068,7 @@ window.CARTELERA = {
    "sesiones": [
     {
      "fecha": "2027-01-02",
-     "hora": "22:30",
+     "hora": "22:35",
      "sala": "Emb1",
      "cine": "glorieta"
     }
@@ -1125,7 +1083,7 @@ window.CARTELERA = {
    "sesiones": [
     {
      "fecha": "2027-01-03",
-     "hora": "22:25",
+     "hora": "22:30",
      "sala": "Emb1",
      "cine": "glorieta"
     },
@@ -1141,7 +1099,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1799091000,
-     "ventaComprobada": 1798706412
+     "ventaComprobada": 1798735820
     }
    ],
    "cartel": "carteles/the-lighthouse-520059004-large-280x400.jpg"
