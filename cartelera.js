@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2027-01-01",
  "hasta": "2027-01-07",
- "actualizado": "2027-01-01T03:56",
+ "actualizado": "2027-01-01T11:55",
  "peliculas": [
   {
    "titulo": "Angry Birds 3: La película",
@@ -360,6 +360,21 @@ window.CARTELERA = {
   },
   {
    "titulo": "Cobarde",
+   "version": "Castellano",
+   "duracion": 120,
+   "edad": "16",
+   "sesiones": [
+    {
+     "fecha": "2027-01-05",
+     "hora": "17:25",
+     "sala": "RIO 6",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/coward-107175817-large-280x400.jpg"
+  },
+  {
+   "titulo": "Cobarde",
    "version": "VOSE",
    "duracion": 120,
    "edad": "16",
@@ -451,21 +466,6 @@ window.CARTELERA = {
     {
      "fecha": "2027-01-07",
      "hora": "22:30",
-     "sala": "RIO 6",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/coward-107175817-large-280x400.jpg"
-  },
-  {
-   "titulo": "Cobarde",
-   "version": "Castellano",
-   "duracion": 120,
-   "edad": "16",
-   "sesiones": [
-    {
-     "fecha": "2027-01-05",
-     "hora": "17:25",
      "sala": "RIO 6",
      "cine": "rio"
     }
@@ -570,51 +570,6 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/puedes-verlo-todo-poster-espana-fecha-baja-scaled-1-280x400.jpg"
-  },
-  {
-   "titulo": "Jumanji: Mundo abierto",
-   "version": "Castellano",
-   "duracion": 126,
-   "edad": "12",
-   "sesiones": [
-    {
-     "fecha": "2027-01-01",
-     "hora": "17:10",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2027-01-02",
-     "hora": "15:45",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2027-01-03",
-     "hora": "16:00",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2027-01-04",
-     "hora": "18:15",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2027-01-06",
-     "hora": "15:45",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2027-01-07",
-     "hora": "15:45",
-     "sala": "RIO 5",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/jumanji-open-world-203222351-large-280x400.jpg"
   },
   {
    "titulo": "Club Kid",
@@ -741,6 +696,51 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/hexed-990647858-large-280x400.jpg"
+  },
+  {
+   "titulo": "Jumanji: Mundo abierto",
+   "version": "Castellano",
+   "duracion": 126,
+   "edad": "12",
+   "sesiones": [
+    {
+     "fecha": "2027-01-01",
+     "hora": "17:10",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-02",
+     "hora": "15:45",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-03",
+     "hora": "16:00",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-04",
+     "hora": "18:15",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-06",
+     "hora": "15:45",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "15:45",
+     "sala": "RIO 5",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/jumanji-open-world-203222351-large-280x400.jpg"
   },
   {
    "titulo": "Sucederá esta noche",
@@ -1180,7 +1180,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1799091000,
-     "ventaComprobada": 1798772091
+     "ventaComprobada": 1798800897
     }
    ],
    "cartel": "carteles/the-lighthouse-520059004-large-280x400.jpg"
