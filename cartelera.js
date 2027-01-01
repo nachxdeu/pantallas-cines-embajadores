@@ -1,8 +1,8 @@
 // Generado automáticamente por actualizar_cartelera.py. No editar a mano.
 window.CARTELERA = {
- "fecha": "2026-12-31",
- "hasta": "2027-01-06",
- "actualizado": "2026-12-31T23:21",
+ "fecha": "2027-01-01",
+ "hasta": "2027-01-07",
+ "actualizado": "2027-01-01T03:56",
  "peliculas": [
   {
    "titulo": "Angry Birds 3: La película",
@@ -85,6 +85,24 @@ window.CARTELERA = {
     {
      "fecha": "2027-01-06",
      "hora": "18:10",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "12:00",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "16:00",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "18:15",
      "sala": "RIO 4",
      "cine": "rio"
     }
@@ -216,6 +234,24 @@ window.CARTELERA = {
      "hora": "20:25",
      "sala": "Emb2",
      "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "15:45",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "18:00",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "20:10",
+     "sala": "Emb2",
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/01-280x400.jpg"
@@ -289,6 +325,18 @@ window.CARTELERA = {
     {
      "fecha": "2027-01-06",
      "hora": "22:35",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "20:25",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "22:30",
      "sala": "Emb2",
      "cine": "glorieta"
     }
@@ -393,6 +441,18 @@ window.CARTELERA = {
      "hora": "22:30",
      "sala": "RIO 6",
      "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "20:05",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "22:30",
+     "sala": "RIO 6",
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/coward-107175817-large-280x400.jpg"
@@ -418,18 +478,6 @@ window.CARTELERA = {
    "duracion": 174,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-31",
-     "hora": "11:45",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-31",
-     "hora": "17:10",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
     {
      "fecha": "2027-01-01",
      "hora": "17:00",
@@ -507,6 +555,18 @@ window.CARTELERA = {
      "hora": "20:15",
      "sala": "RIO 4",
      "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "17:00",
+     "sala": "RIO 6",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "20:20",
+     "sala": "RIO 4",
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/puedes-verlo-todo-poster-espana-fecha-baja-scaled-1-280x400.jpg"
@@ -517,18 +577,6 @@ window.CARTELERA = {
    "duracion": 126,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-31",
-     "hora": "11:50",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2026-12-31",
-     "hora": "15:45",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2027-01-01",
      "hora": "17:10",
@@ -558,6 +606,12 @@ window.CARTELERA = {
      "hora": "15:45",
      "sala": "RIO 5",
      "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "15:45",
+     "sala": "RIO 5",
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/jumanji-open-world-203222351-large-280x400.jpg"
@@ -568,12 +622,6 @@ window.CARTELERA = {
    "duracion": 126,
    "edad": "16",
    "sesiones": [
-    {
-     "fecha": "2026-12-31",
-     "hora": "18:00",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2027-01-01",
      "hora": "20:05",
@@ -639,6 +687,18 @@ window.CARTELERA = {
      "hora": "22:35",
      "sala": "RIO 5",
      "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "20:15",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "22:35",
+     "sala": "RIO 5",
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/club-kid-poester-globos-de-oro-baja-1-280x400.jpg"
@@ -649,12 +709,6 @@ window.CARTELERA = {
    "duracion": 90,
    "edad": "",
    "sesiones": [
-    {
-     "fecha": "2026-12-31",
-     "hora": "16:00",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2027-01-02",
      "hora": "15:55",
@@ -678,6 +732,12 @@ window.CARTELERA = {
      "hora": "16:00",
      "sala": "Emb1",
      "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "16:00",
+     "sala": "Emb1",
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/hexed-990647858-large-280x400.jpg"
@@ -688,12 +748,6 @@ window.CARTELERA = {
    "duracion": 103,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-31",
-     "hora": "16:00",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
     {
      "fecha": "2027-01-01",
      "hora": "17:40",
@@ -720,6 +774,12 @@ window.CARTELERA = {
     },
     {
      "fecha": "2027-01-06",
+     "hora": "17:25",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-07",
      "hora": "17:25",
      "sala": "Emb3",
      "cine": "glorieta"
@@ -754,12 +814,6 @@ window.CARTELERA = {
    "duracion": 145,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-31",
-     "hora": "17:30",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
     {
      "fecha": "2027-01-01",
      "hora": "19:20",
@@ -813,6 +867,12 @@ window.CARTELERA = {
      "hora": "22:15",
      "sala": "Emb3",
      "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "19:25",
+     "sala": "Emb3",
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/dune-parte-tres-280x400.jpg"
@@ -823,12 +883,6 @@ window.CARTELERA = {
    "duracion": 115,
    "edad": "7",
    "sesiones": [
-    {
-     "fecha": "2026-12-31",
-     "hora": "18:05",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
     {
      "fecha": "2027-01-01",
      "hora": "17:30",
@@ -864,6 +918,12 @@ window.CARTELERA = {
      "hora": "18:10",
      "sala": "Emb2",
      "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "18:05",
+     "sala": "RIO 5",
+     "cine": "rio"
     }
    ],
    "cartel": "carteles/p-eldirector-1-280x400.jpg"
@@ -874,12 +934,6 @@ window.CARTELERA = {
    "duracion": 82,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2026-12-31",
-     "hora": "15:45",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2027-01-02",
      "hora": "15:50",
@@ -894,6 +948,12 @@ window.CARTELERA = {
     },
     {
      "fecha": "2027-01-06",
+     "hora": "15:45",
+     "sala": "Emb3",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-07",
      "hora": "15:45",
      "sala": "Emb3",
      "cine": "glorieta"
@@ -923,12 +983,6 @@ window.CARTELERA = {
    "edad": "16",
    "sesiones": [
     {
-     "fecha": "2026-12-31",
-     "hora": "18:05",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2027-01-01",
      "hora": "22:25",
      "sala": "RIO 6",
@@ -943,12 +997,6 @@ window.CARTELERA = {
    "duracion": 159,
    "edad": "16",
    "sesiones": [
-    {
-     "fecha": "2026-12-31",
-     "hora": "11:45",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2027-01-01",
      "hora": "22:10",
@@ -972,6 +1020,18 @@ window.CARTELERA = {
      "hora": "11:50",
      "sala": "RIO 5",
      "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "11:45",
+     "sala": "RIO 5",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "22:15",
+     "sala": "Emb3",
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/lbn-ruinas-70x100-edit-003-280x400.jpg"
@@ -1035,6 +1095,12 @@ window.CARTELERA = {
      "hora": "18:05",
      "sala": "RIO 5",
      "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "18:10",
+     "sala": "Emb1",
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/captura-de-pantalla-2026-03-16-a-las-14-56-34-280x400.png"
@@ -1059,6 +1125,21 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/262070-280x400.webp"
+  },
+  {
+   "titulo": "The Doom Generation",
+   "version": "VOSE",
+   "duracion": 85,
+   "edad": "18",
+   "sesiones": [
+    {
+     "fecha": "2027-01-07",
+     "hora": "22:35",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    }
+   ],
+   "cartel": "carteles/the-doom-generation-101719930-large-280x400.jpg"
   },
   {
    "titulo": "La bruja",
@@ -1099,7 +1180,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1799091000,
-     "ventaComprobada": 1798755674
+     "ventaComprobada": 1798772091
     }
    ],
    "cartel": "carteles/the-lighthouse-520059004-large-280x400.jpg"
@@ -1118,21 +1199,6 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/s-l1200-280x400.jpg"
-  },
-  {
-   "titulo": "Concierto de fin de año (En directo desde la Filarmónica de Berlín)",
-   "version": "VOSE",
-   "duracion": 120,
-   "edad": "tp",
-   "sesiones": [
-    {
-     "fecha": "2026-12-31",
-     "hora": "17:30",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    }
-   ],
-   "cartel": "carteles/cartel-baja-filarmonica-berlin-280x400.jpeg"
   },
   {
    "titulo": "Volver a soñar: Big fish",
