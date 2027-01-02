@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2027-01-02",
  "hasta": "2027-01-08",
- "actualizado": "2027-01-02T01:18",
+ "actualizado": "2027-01-02T07:42",
  "peliculas": [
   {
    "titulo": "Angry Birds 3: La película",
@@ -1063,7 +1063,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1799091000,
-     "ventaComprobada": 1798849072
+     "ventaComprobada": 1798872099
     }
    ],
    "cartel": "carteles/the-lighthouse-520059004-large-280x400.jpg"
