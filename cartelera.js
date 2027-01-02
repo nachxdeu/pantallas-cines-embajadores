@@ -2,7 +2,7 @@
 window.CARTELERA = {
  "fecha": "2027-01-02",
  "hasta": "2027-01-08",
- "actualizado": "2027-01-02T07:42",
+ "actualizado": "2027-01-02T15:08",
  "peliculas": [
   {
    "titulo": "Angry Birds 3: La película",
@@ -165,7 +165,7 @@ window.CARTELERA = {
     },
     {
      "fecha": "2027-01-04",
-     "hora": "20:15",
+     "hora": "20:20",
      "sala": "Emb2",
      "cine": "glorieta"
     },
@@ -185,12 +185,6 @@ window.CARTELERA = {
      "fecha": "2027-01-05",
      "hora": "20:15",
      "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-05",
-     "hora": "22:15",
-     "sala": "Emb3",
      "cine": "glorieta"
     },
     {
@@ -282,9 +276,9 @@ window.CARTELERA = {
     },
     {
      "fecha": "2027-01-06",
-     "hora": "20:15",
-     "sala": "Emb1",
-     "cine": "glorieta"
+     "hora": "20:20",
+     "sala": "RIO 5",
+     "cine": "rio"
     },
     {
      "fecha": "2027-01-06",
@@ -294,8 +288,8 @@ window.CARTELERA = {
     },
     {
      "fecha": "2027-01-07",
-     "hora": "20:25",
-     "sala": "Emb1",
+     "hora": "20:15",
+     "sala": "Emb2",
      "cine": "glorieta"
     },
     {
@@ -318,24 +312,15 @@ window.CARTELERA = {
      "hora": "17:45",
      "sala": "Emb3",
      "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "18:05",
+     "sala": "Emb2",
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/poster-ink-esp3-no-billing-block-1-280x400.jpg"
-  },
-  {
-   "titulo": "Cobarde",
-   "version": "Castellano",
-   "duracion": 120,
-   "edad": "16",
-   "sesiones": [
-    {
-     "fecha": "2027-01-05",
-     "hora": "17:25",
-     "sala": "RIO 6",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/coward-107175817-large-280x400.jpg"
   },
   {
    "titulo": "Cobarde",
@@ -425,6 +410,21 @@ window.CARTELERA = {
    "cartel": "carteles/coward-107175817-large-280x400.jpg"
   },
   {
+   "titulo": "Cobarde",
+   "version": "Castellano",
+   "duracion": 120,
+   "edad": "16",
+   "sesiones": [
+    {
+     "fecha": "2027-01-05",
+     "hora": "17:25",
+     "sala": "RIO 6",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/coward-107175817-large-280x400.jpg"
+  },
+  {
    "titulo": "You Can See Everything (Puedes verlo todo)",
    "version": "VOSE",
    "duracion": 174,
@@ -440,13 +440,17 @@ window.CARTELERA = {
      "fecha": "2027-01-02",
      "hora": "17:00",
      "sala": "RIO 6",
-     "cine": "rio"
+     "cine": "rio",
+     "ultimasHasta": 1798905600,
+     "ventaComprobada": 1798898811
     },
     {
      "fecha": "2027-01-02",
      "hora": "20:20",
      "sala": "RIO 4",
-     "cine": "rio"
+     "cine": "rio",
+     "ultimasHasta": 1798917600,
+     "ventaComprobada": 1798898832
     },
     {
      "fecha": "2027-01-03",
@@ -521,7 +525,9 @@ window.CARTELERA = {
      "fecha": "2027-01-02",
      "hora": "20:15",
      "sala": "RIO 5",
-     "cine": "rio"
+     "cine": "rio",
+     "ultimasHasta": 1798917300,
+     "ventaComprobada": 1798898830
     },
     {
      "fecha": "2027-01-02",
@@ -549,6 +555,12 @@ window.CARTELERA = {
     },
     {
      "fecha": "2027-01-04",
+     "hora": "20:15",
+     "sala": "Emb2",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-04",
      "hora": "22:35",
      "sala": "Emb2",
      "cine": "glorieta"
@@ -567,15 +579,9 @@ window.CARTELERA = {
     },
     {
      "fecha": "2027-01-06",
-     "hora": "20:20",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2027-01-06",
-     "hora": "22:35",
-     "sala": "RIO 5",
-     "cine": "rio"
+     "hora": "20:10",
+     "sala": "Emb1",
+     "cine": "glorieta"
     },
     {
      "fecha": "2027-01-07",
@@ -881,6 +887,21 @@ window.CARTELERA = {
    "cartel": "carteles/images-280x400.jpeg"
   },
   {
+   "titulo": "Wild Horse Nine",
+   "version": "VOSE",
+   "duracion": 118,
+   "edad": "16",
+   "sesiones": [
+    {
+     "fecha": "2027-01-06",
+     "hora": "22:35",
+     "sala": "RIO 5",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/wild-horse-nine-280x400.jpg"
+  },
+  {
    "titulo": "La bola negra",
    "version": "Castellano",
    "duracion": 159,
@@ -1017,7 +1038,7 @@ window.CARTELERA = {
    "sesiones": [
     {
      "fecha": "2027-01-07",
-     "hora": "22:35",
+     "hora": "22:30",
      "sala": "Emb1",
      "cine": "glorieta"
     }
@@ -1033,6 +1054,12 @@ window.CARTELERA = {
     {
      "fecha": "2027-01-02",
      "hora": "22:35",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-07",
+     "hora": "20:30",
      "sala": "Emb1",
      "cine": "glorieta"
     }
@@ -1063,7 +1090,13 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1799091000,
-     "ventaComprobada": 1798872099
+     "ventaComprobada": 1798898871
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "22:15",
+     "sala": "Emb3",
+     "cine": "glorieta"
     }
    ],
    "cartel": "carteles/the-lighthouse-520059004-large-280x400.jpg"
