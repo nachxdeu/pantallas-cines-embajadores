@@ -1,8 +1,8 @@
 // Generado automáticamente por actualizar_cartelera.py. No editar a mano.
 window.CARTELERA = {
- "fecha": "2027-01-01",
- "hasta": "2027-01-07",
- "actualizado": "2027-01-01T19:50",
+ "fecha": "2027-01-02",
+ "hasta": "2027-01-08",
+ "actualizado": "2027-01-02T01:18",
  "peliculas": [
   {
    "titulo": "Angry Birds 3: La película",
@@ -10,12 +10,6 @@ window.CARTELERA = {
    "duracion": 97,
    "edad": "tp",
    "sesiones": [
-    {
-     "fecha": "2027-01-01",
-     "hora": "17:55",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2027-01-02",
      "hora": "11:50",
@@ -115,26 +109,6 @@ window.CARTELERA = {
    "duracion": 112,
    "edad": "16",
    "sesiones": [
-    {
-     "fecha": "2027-01-01",
-     "hora": "17:10",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-01",
-     "hora": "20:00",
-     "sala": "Emb2",
-     "cine": "glorieta",
-     "ultimasHasta": 1798830000,
-     "ventaComprobada": 1798829331
-    },
-    {
-     "fecha": "2027-01-01",
-     "hora": "22:15",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2027-01-02",
      "hora": "12:00",
@@ -265,18 +239,6 @@ window.CARTELERA = {
    "edad": "16",
    "sesiones": [
     {
-     "fecha": "2027-01-01",
-     "hora": "19:55",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-01",
-     "hora": "22:10",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2027-01-02",
      "hora": "20:25",
      "sala": "Emb1",
@@ -382,18 +344,6 @@ window.CARTELERA = {
    "edad": "16",
    "sesiones": [
     {
-     "fecha": "2027-01-01",
-     "hora": "19:45",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2027-01-01",
-     "hora": "22:35",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
      "fecha": "2027-01-02",
      "hora": "20:05",
      "sala": "RIO 6",
@@ -481,18 +431,6 @@ window.CARTELERA = {
    "edad": "12",
    "sesiones": [
     {
-     "fecha": "2027-01-01",
-     "hora": "17:00",
-     "sala": "RIO 6",
-     "cine": "rio"
-    },
-    {
-     "fecha": "2027-01-01",
-     "hora": "19:30",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
      "fecha": "2027-01-02",
      "hora": "11:45",
      "sala": "RIO 6",
@@ -579,14 +517,6 @@ window.CARTELERA = {
    "duracion": 126,
    "edad": "16",
    "sesiones": [
-    {
-     "fecha": "2027-01-01",
-     "hora": "20:05",
-     "sala": "RIO 6",
-     "cine": "rio",
-     "ultimasHasta": 1798830300,
-     "ventaComprobada": 1798829333
-    },
     {
      "fecha": "2027-01-02",
      "hora": "20:15",
@@ -708,12 +638,6 @@ window.CARTELERA = {
    "edad": "12",
    "sesiones": [
     {
-     "fecha": "2027-01-01",
-     "hora": "17:10",
-     "sala": "RIO 4",
-     "cine": "rio"
-    },
-    {
      "fecha": "2027-01-02",
      "hora": "15:45",
      "sala": "RIO 5",
@@ -752,12 +676,6 @@ window.CARTELERA = {
    "duracion": 103,
    "edad": "12",
    "sesiones": [
-    {
-     "fecha": "2027-01-01",
-     "hora": "17:40",
-     "sala": "Emb2",
-     "cine": "glorieta"
-    },
     {
      "fecha": "2027-01-02",
      "hora": "17:30",
@@ -819,18 +737,6 @@ window.CARTELERA = {
    "edad": "12",
    "sesiones": [
     {
-     "fecha": "2027-01-01",
-     "hora": "19:20",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-01",
-     "hora": "22:10",
-     "sala": "Emb3",
-     "cine": "glorieta"
-    },
-    {
      "fecha": "2027-01-02",
      "hora": "19:30",
      "sala": "Emb3",
@@ -887,12 +793,6 @@ window.CARTELERA = {
    "duracion": 115,
    "edad": "7",
    "sesiones": [
-    {
-     "fecha": "2027-01-01",
-     "hora": "17:30",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
     {
      "fecha": "2027-01-02",
      "hora": "18:05",
@@ -981,32 +881,11 @@ window.CARTELERA = {
    "cartel": "carteles/images-280x400.jpeg"
   },
   {
-   "titulo": "Wild Horse Nine",
-   "version": "VOSE",
-   "duracion": 118,
-   "edad": "16",
-   "sesiones": [
-    {
-     "fecha": "2027-01-01",
-     "hora": "22:25",
-     "sala": "RIO 6",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/wild-horse-nine-280x400.jpg"
-  },
-  {
    "titulo": "La bola negra",
    "version": "Castellano",
    "duracion": 159,
    "edad": "16",
    "sesiones": [
-    {
-     "fecha": "2027-01-01",
-     "hora": "22:10",
-     "sala": "RIO 5",
-     "cine": "rio"
-    },
     {
      "fecha": "2027-01-02",
      "hora": "11:50",
@@ -1056,27 +935,6 @@ window.CARTELERA = {
    "cartel": "carteles/el-mal-padre-632788069-large-1-280x400.jpg"
   },
   {
-   "titulo": "Las maestras de la República",
-   "version": "Castellano",
-   "duracion": 63,
-   "edad": "",
-   "sesiones": [
-    {
-     "fecha": "2027-01-04",
-     "hora": "16:00",
-     "sala": "Emb1",
-     "cine": "glorieta"
-    },
-    {
-     "fecha": "2027-01-05",
-     "hora": "16:00",
-     "sala": "RIO 6",
-     "cine": "rio"
-    }
-   ],
-   "cartel": "carteles/las-maestras-de-la-republica-737093307-large-280x400.jpg"
-  },
-  {
    "titulo": "La invasió dels bàrbars",
    "version": "VOSE",
    "duracion": 117,
@@ -1108,6 +966,27 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/captura-de-pantalla-2026-03-16-a-las-14-56-34-280x400.png"
+  },
+  {
+   "titulo": "Las maestras de la República",
+   "version": "Castellano",
+   "duracion": 63,
+   "edad": "",
+   "sesiones": [
+    {
+     "fecha": "2027-01-04",
+     "hora": "16:00",
+     "sala": "Emb1",
+     "cine": "glorieta"
+    },
+    {
+     "fecha": "2027-01-05",
+     "hora": "16:00",
+     "sala": "RIO 6",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/las-maestras-de-la-republica-737093307-large-280x400.jpg"
   },
   {
    "titulo": "¡Qué bello es vivir!",
@@ -1184,7 +1063,7 @@ window.CARTELERA = {
      "sala": "RIO 4",
      "cine": "rio",
      "ultimasHasta": 1799091000,
-     "ventaComprobada": 1798829388
+     "ventaComprobada": 1798849072
     }
    ],
    "cartel": "carteles/the-lighthouse-520059004-large-280x400.jpg"
@@ -1218,6 +1097,27 @@ window.CARTELERA = {
     }
    ],
    "cartel": "carteles/big-fish-838287233-large-280x400.jpg"
+  },
+  {
+   "titulo": "Licántropo",
+   "version": "VOSE",
+   "duracion": 120,
+   "edad": "18",
+   "sesiones": [
+    {
+     "fecha": "2027-01-08",
+     "hora": "20:10",
+     "sala": "RIO 4",
+     "cine": "rio"
+    },
+    {
+     "fecha": "2027-01-08",
+     "hora": "22:30",
+     "sala": "RIO 4",
+     "cine": "rio"
+    }
+   ],
+   "cartel": "carteles/a5c586742ea8f293a94784dfcf925be0-280x400.jpg"
   },
   {
    "titulo": "Domingo de clásicos: Cuando Harry encontró a Sally",
